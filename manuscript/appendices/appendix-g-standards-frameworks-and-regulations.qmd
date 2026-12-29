@@ -12,7 +12,7 @@ the next edition. The full citations are in the References.
 | [NIST SP 800-145]{source=nist-sp-800-145} | The NIST Definition of Cloud Computing | 1, 5, 7 |
 | [ISO/IEC 22123-1:2023]{source=iso-iec-22123-1} | Information Technology — Cloud Computing — Part 1: Vocabulary | 1 |
 | [ISO/IEC 19086-1:2016]{source=iso-iec-19086-1} | Information Technology — Cloud Computing — Service Level Agreement (SLA) Framework — Part 1: Overview and Concepts | 4 |
-| [ISO/IEC 27017:2015]{source=iso-iec-27017} | Information Technology — Security Techniques — Code of Practice for Information Security Controls Based on ISO/IEC 27002 for Cloud Services | 3 |
+| [ISO/IEC 27017:2026]{source=iso-iec-27017} | Information Security, Cybersecurity and Privacy Protection — Information Security Controls Based on ISO/IEC 27002 for Cloud Services | 3 |
 | [ISO/IEC 27018:2025]{source=iso-iec-27018} | Information Security, Cybersecurity and Privacy Protection — Code of Practice for Protection of PII in Public Clouds Acting as PII Processors | 3 |
 | [EN 50600]{source=en-50600} | Information Technology — Data Centre Facilities and Infrastructures | 6 |
 | [ANSI/TIA-942-C]{source=ansi-tia-942} | Telecommunications Infrastructure Standard for Data Centers | 6 |

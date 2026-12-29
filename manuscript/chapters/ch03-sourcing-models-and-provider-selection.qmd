@@ -420,7 +420,7 @@ compliance and sovereignty.
 **Purpose.** They make sure the provider fits the enterprise's risk appetite.
 
 **What it includes.** Track record of outages and how they were handled. Security certifications,
-such as [ISO/IEC 27001:2022]{source=iso-iec-27001}, [ISO/IEC 27017:2015]{source=iso-iec-27017} and
+such as [ISO/IEC 27001:2022]{source=iso-iec-27001}, [ISO/IEC 27017:2026]{source=iso-iec-27017} and
 [ISO/IEC 27018:2025]{source=iso-iec-27018}, and attestation reports. Answers to the [Cloud Controls
 Matrix]{source=cloud-security-alliance-cloud-controls-matrix} questionnaire. Jurisdiction of the
 provider and its parent. Sub-processors. Financial health. Commitments under the Digital Operational
@@ -666,7 +666,7 @@ is due before the following renewal, three years later.
   assessing suppliers.
 - [Cloud Controls Matrix]{source=cloud-security-alliance-cloud-controls-matrix} and its
   questionnaire: a common basis for provider due diligence.
-- [ISO/IEC 27017:2015]{source=iso-iec-27017}, *Code of Practice for Information Security Controls
-  Based on ISO/IEC 27002 for Cloud Services*.
+- [ISO/IEC 27017:2026]{source=iso-iec-27017}, *Information Security, Cybersecurity and Privacy
+  Protection — Information Security Controls Based on ISO/IEC 27002 for Cloud Services*.
 - [ISO/IEC 27018:2025]{source=iso-iec-27018}, *Code of Practice for Protection of PII in Public
   Clouds Acting as PII Processors*.
