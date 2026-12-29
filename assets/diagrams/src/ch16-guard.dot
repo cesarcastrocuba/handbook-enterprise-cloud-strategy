@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; p [class="focal", label="Preventive: block\nbefore creation"]; d [label="Detective: find\nafter creation"]; c [label="Corrective: fix\nautomatically"]; r [label="Reports and\nexceptions"]; p -> r; d -> c; c -> r;
+}

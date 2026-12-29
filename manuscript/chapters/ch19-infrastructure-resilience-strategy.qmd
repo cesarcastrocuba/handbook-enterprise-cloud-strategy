@@ -505,10 +505,10 @@ Decide how tier 1 regional failover is tested.
 
 ## 19.6 Worked Example — A Region Outage on a Saturday {#sec-region-outage-saturday}
 
-**Context and constraints.** On a Saturday in November of year 3, the retailer's primary cloud
-region lost part of its storage and compute services for about seven hours. Tier 1 services were
-designed to fail over to the second EU region within 4 hours. Stores could sell offline for 2 hours.
-It was one of the busiest trading days before the holiday season.
+**Context and constraints.** On a November Saturday in year 3, the retailer's primary cloud region
+partly failed for about seven hours. Tier 1 services were designed to fail over to the second EU
+region within 4 hours. Stores could sell offline for 2 hours. It was one of the busiest trading days
+before the holiday season.
 
 **Response.** The on-call platform engineer declared a major incident 18 minutes after the first
 alerts. The incident commander decided to fail over tier 1 services after 45 minutes, when the

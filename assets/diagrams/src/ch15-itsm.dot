@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; i [label="Incident and\nproblem"]; c [class="focal", label="Change: standard\nchanges automated"]; r [label="Request:\nself-service"]; s [label="Service catalogue\nand levels"]; i -> s; c -> s; r -> s;
+}

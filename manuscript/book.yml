@@ -23,6 +23,10 @@ chapters:
   - chapters/ch17-sovereignty-regulation-and-data-residency.qmd
   - chapters/ch18-concentration-exit-and-provider-risk.qmd
   - chapters/ch19-infrastructure-resilience-strategy.qmd
+  - chapters/ch20-infrastructure-standards-and-lifecycle.qmd
+  - chapters/ch21-sustainable-infrastructure.qmd
+  - chapters/ch22-ai-and-accelerated-infrastructure-strategy.qmd
+  - chapters/ch23-measuring-and-evolving-the-estate.qmd
 back:
   - back-matter/conclusions.qmd
 appendices:

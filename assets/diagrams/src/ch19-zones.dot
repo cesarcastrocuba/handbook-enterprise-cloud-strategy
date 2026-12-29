@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; z [label="Zone failure:\nmulti-zone design"]; r [label="Region failure:\nsecond region"]; s [class="focal", label="Global service or\ncontrol plane failure"]; p [label="Provider failure:\nexit plan, offline modes"]; z -> r; r -> s; s -> p;
+}

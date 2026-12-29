@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; a [label="Anchors: WAN contract\nyear 2, exit month 30"]; t [class="focal", label="Target: SD-WAN,\nbreakout, hubs"]; w [label="Wave 3 needs\nnew WAN in month 9"]; x [label="Fix: 60 stores early,\nwave 3 split"]; a -> t; t -> w [style=dashed]; w -> x [style=dashed];
+}

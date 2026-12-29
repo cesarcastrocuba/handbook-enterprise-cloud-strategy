@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; m [label="Monthly:\noperations and cost"]; q [class="focal", label="Quarterly:\nscorecard review"]; y [label="Yearly:\nstrategy and roadmap"]; r [label="Renewals and\nmajor events"]; m -> q; q -> y; r -> y [style=dotted];
+}

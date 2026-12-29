@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; r [label="Organization root"]; s [label="Shared: network,\nlogs, security"]; p [class="focal", label="Production"]; n [label="Non-production"]; x [label="Sandbox"]; c [label="Payment-related"]; r -> s; r -> p; r -> n; r -> x; r -> c;
+}

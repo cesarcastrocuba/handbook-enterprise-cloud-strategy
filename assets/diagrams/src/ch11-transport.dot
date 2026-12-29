@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; m [label="Private circuits\n(MPLS): carrier-managed,\nguaranteed"]; b [class="focal", label="Business internet:\nfibre or broadband"]; c [label="Cellular: 4G and 5G,\nbackup or primary"]; s [label="Satellite: remote\nsites, backup"]; m -> b [label="cost, capacity"]; b -> c [style=dotted]; c -> s [style=dotted];
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; t [label="Tender:\nthree lots"]; a [class="focal", label="Aggregator plus\nnational carriers"]; c [label="Multi-network\ncellular SIMs"]; l [label="Fibre lead times\n90+ days in two\ncountries"]; x [label="Fix: cellular as\nprimary until fibre"]; t -> a; t -> c; a -> l [style=dashed]; l -> x [style=dashed]; c -> x [style=dashed];
+}

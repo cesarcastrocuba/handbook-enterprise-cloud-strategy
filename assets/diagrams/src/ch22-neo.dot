@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; h [label="Hyperscaler\naccelerator regions"]; n [class="focal", label="Specialized GPU\nclouds"]; s [label="Sovereign and\nEuropean AI capacity"]; p [label="Public research\nand AI factories"]; h -> n [style=dotted]; n -> s [style=dotted]; s -> p [style=dotted];
+}

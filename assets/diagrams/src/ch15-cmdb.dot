@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; c [label="Infrastructure\nas code"]; d [label="Cloud APIs and\ndiscovery"]; p [label="Pipelines:\nchange records"]; r [class="focal", label="Configuration records\nand inventory"]; c -> r; d -> r; p -> r;
+}

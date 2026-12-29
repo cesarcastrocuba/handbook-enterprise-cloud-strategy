@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; b [label="Branch and store"]; c [label="Campus and office"]; d [label="Data centre and\ncolocation hub"]; l [class="focal", label="Cloud networks"]; i [label="Internet and\nsecurity edge"]; b -> d [label="WAN"]; c -> d; d -> l [label="interconnect"]; b -> i; c -> i; i -> l [style=dotted];
+}

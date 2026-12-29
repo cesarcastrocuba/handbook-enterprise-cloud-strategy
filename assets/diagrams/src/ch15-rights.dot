@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; b [label="Board and CIO:\nstrategy, providers,\nlarge commitments"]; d [class="focal", label="Design authority:\nstandards, exceptions,\nplacement"]; p [label="Platform teams:\nfoundations,\nguardrails"]; t [label="Product teams:\nworkload design\nwithin guardrails"]; b -> d; d -> p; p -> t;
+}

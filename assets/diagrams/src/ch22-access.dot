@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; a [label="Applications\nand agents"]; g [class="focal", label="AI platform\ngateway"]; c1 [label="Primary cloud\nmodel catalogue"]; c2 [label="Developer\nenterprise service"]; o [label="Self-hosted\nopen-weight models"]; a -> g; g -> c1; g -> c2; g -> o;
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; h1 [label="Hub A\n(colocation)"]; h2 [label="Hub B\n(colocation or DC)"]; c1 [label="Provider edge\nlocation 1"]; c2 [label="Provider edge\nlocation 2"]; r [class="focal", label="Cloud region:\ntransit hub"]; h1 -> c1; h1 -> c2 [style=dotted]; h2 -> c2; c1 -> r; c2 -> r;
+}

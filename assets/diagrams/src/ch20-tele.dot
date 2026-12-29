@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; a [label="Standard agents\nor collectors"]; f [class="focal", label="Open formats:\nmetrics, logs,\ntraces"]; t [label="Common tools:\nmonitoring, security,\ninventory"]; a -> f; f -> t;
+}

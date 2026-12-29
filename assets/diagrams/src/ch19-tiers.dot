@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; b [label="Important business\nservices and\nimpact tolerances"]; t [class="focal", label="Resilience tiers\nwith targets"]; d [label="Standard designs\nper tier"]; s [label="Shared dependencies\nat highest tier served"]; b -> t; t -> d; t -> s;
+}

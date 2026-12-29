@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; r [label="Radio units\non site"]; c [class="focal", label="Core network:\non site or\nin the cloud"]; s [label="Spectrum: local\nlicence or operator"]; d [label="Devices with\nSIM or eSIM"]; d -> r; r -> c; s -> r [style=dotted];
+}

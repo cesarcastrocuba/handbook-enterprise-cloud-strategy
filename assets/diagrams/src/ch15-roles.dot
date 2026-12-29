@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; d [label="Data centre and\nserver roles"]; t [label="Training and\nrotation"]; p [class="focal", label="Platform engineering,\nautomation, reliability,\ncloud networking"]; f [label="FinOps, security\nengineering"]; d -> t; t -> p; t -> f;
+}

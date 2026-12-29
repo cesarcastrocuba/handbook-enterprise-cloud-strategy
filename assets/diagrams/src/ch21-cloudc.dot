@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; p [label="Provider reports\nper customer"]; r [label="Region choice:\ngrid intensity"]; u [label="Efficient use:\nrightsizing, scaling"]; e [class="focal", label="Cloud\nemissions"]; p -> e; r -> e; u -> e;
+}

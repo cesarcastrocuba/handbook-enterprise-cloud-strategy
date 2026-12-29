@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; e [label="EU rules"]; c [label="Country rules and
+}

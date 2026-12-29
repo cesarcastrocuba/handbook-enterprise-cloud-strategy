@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=LR; a [label="Assess before\ncontract"]; c [label="Contract\nterms"]; m [class="focal", label="Monitor during\nthe relationship"]; e [label="Exit at\nthe end"]; a -> c; c -> m; m -> e;
+}

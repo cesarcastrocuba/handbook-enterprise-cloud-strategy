@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; l [label="Backup links"]; p [label="Backup power"]; o [label="Offline\napplications"]; m [class="focal", label="Manual procedures\nand communication"]; l -> m; p -> m; o -> m;
+}

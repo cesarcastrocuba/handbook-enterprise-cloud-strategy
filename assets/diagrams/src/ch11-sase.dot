@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; w [label="SD-WAN:\nconnectivity"]; s [label="Security service edge:\nweb, SaaS, private\napp access"]; z [class="focal", label="SASE: one policy\nfor users and sites"]; u [label="Users anywhere"]; t [label="Sites"]; w -> z; s -> z; u -> z; t -> z;
+}

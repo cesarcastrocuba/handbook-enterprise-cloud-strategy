@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; r [label="Register: 7\ntier 1 providers"]; p [class="focal", label="19 exit plans"]; d [label="Daily exports to\nregional provider"]; t [label="Rebuild test:\norder platform"]; f [label="Secrets service\nprovider-specific"]; x [label="Fix: portable secrets\nstore in design"]; r -> p; p -> d; d -> t; t -> f [style=dashed]; f -> x [style=dashed];
+}

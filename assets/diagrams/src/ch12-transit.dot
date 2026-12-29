@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; o [label="Interconnects,\nSD-WAN gateways"]; t [class="focal", label="Transit hub"]; i [label="Inspection:\nfirewalls"]; s [label="Shared services:\nDNS, identity"]; w1 [label="Workload\nnetworks"]; o -> t; t -> i; t -> s; t -> w1;
+}

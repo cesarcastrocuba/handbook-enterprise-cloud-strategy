@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; o [label="Today: all traffic\nthrough the data\ncentre"]; t [class="focal", label="Target: sites to\ninternet and cloud\ndirectly, inspected"]; z [label="Access by identity,\nnot location"]; h [label="Hubs in colocation\nand cloud"]; o -> t; t -> z; t -> h;
+}

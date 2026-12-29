@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=LR; b [label="Buy fewer,\nmore durable"]; e [class="focal", label="Extend life"]; r [label="Reuse inside\nor resell"]; c [label="Recycle\nresponsibly"]; b -> e; e -> r; r -> c;
+}
