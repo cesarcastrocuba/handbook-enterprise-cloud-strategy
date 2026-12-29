@@ -605,16 +605,16 @@ in the process for the recovery and analytics scenarios.
 | Exit (15 %) | Improved by new clauses | Similar | Strong; open-source services |
 
 **Decision.** The retailer stayed with the incumbent. The competition improved the offer. Effective
-rates fell by about 22 % for the same bill. The commitment matched the migration plan, with the
+rates fell by about 22 % for the same usage. The commitment matched the migration plan, with the
 right to shift amounts between services. The provider agreed to twelve months of exit assistance and
 at least twelve months' notice of service retirements. The European provider was kept on file for a
 later decision on the recovery vault.
 
 ![Figure 3.6 — The selection of year 0: the competition improved the incumbent's terms, and the commitment almost went unused. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch03-selection.png){#fig-3-6 width="27%"}
 
-**Failure scenario.** The commitment was sized to the migration plan, which assumed waves two and
-three would finish in year 1. Wave three slipped by five months because of the store network work
-(Chapter 11). Year 1 use fell about 0.9 million euros short of the minimum, as Chapter 4 describes.
+**Failure scenario.** The commitment was sized to the migration plan, which had wave three starting
+in month 9 and spend rising through year 1. Wave three slipped by five months because the new store
+network reached most stores later than the wave needed (Chapters 10 and 11). Year 1 use fell about 0.9 million euros short of the minimum, as Chapter 4 describes.
 Without a clause to move unused commitment into the next year, that amount would have been lost. The
 negotiators had insisted on that clause only because a proof of concept had already taken two weeks
 longer than planned.

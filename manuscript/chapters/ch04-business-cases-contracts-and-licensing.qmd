@@ -604,7 +604,7 @@ options from the migration forecast, with sensitivity to a six-month delay.
 | Option | Committed over three years | Discount | Expected unused if six months late |
 | :--- | :--- | :--- | :--- |
 | Full forecast | ~47 million euros | Highest | ~3.5 million euros |
-| Confident minimum (80 %) | ~38 million euros | About 2 points lower | Nil |
+| Confident minimum (80 %) | ~38 million euros | About 2 points lower | Nil over three years (yearly gaps carried over) |
 | No commitment | None | None | Nil |
 
 **Decision.** The retailer committed about 38 million euros over three years, with yearly minimums
@@ -621,7 +621,7 @@ move to standard instances. A licence review found that this would double their 
 dedicated hosts with existing licences, the other was replatformed to a managed open-source database
 in wave three.
 
-**Failure scenario.** Wave three slipped by five months, because the new store network was late
+**Failure scenario.** Wave three slipped by five months, because the new store network reached most stores later than the wave needed
 (Chapters 9 and 11). In year 1 the retailer used about 9.1 million euros against a minimum of 10
 million. The carry-over clause moved the gap to year 2, and no money was lost.
 

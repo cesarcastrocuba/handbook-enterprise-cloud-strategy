@@ -133,8 +133,8 @@
         }
       ],
       "index": "https://github.com/cesarcastrocuba/docforge-enterprise-cloud-strategy/releases/latest/download/cases-index.json",
-      "index_sha256": "f83f18f4afcc8d1fe1f147abb0d798527e712860fde8986f0047ca5d6bccad70",
-      "release_url": "https://github.com/cesarcastrocuba/docforge-enterprise-cloud-strategy/releases/download/v1.0.0/",
+      "index_sha256": "c270b40601361a64c50b1c7319b2121651c55b227b9091dab94e9705670e5ff1",
+      "release_url": "https://github.com/cesarcastrocuba/docforge-enterprise-cloud-strategy/releases/download/v1.0.2/",
       "repository": "https://github.com/cesarcastrocuba/docforge-enterprise-cloud-strategy",
       "site": "https://cesarcastrocuba.github.io/docforge-enterprise-cloud-strategy/",
       "title": "Enterprise cloud strategy cases"
@@ -156,6 +156,11 @@
       "number": "18",
       "title": "18. Sourcing Models and Vendors",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-ai-governance/manuscript/chapters/ch18-sourcing-models-and-vendors.html#sec-sourcing-models-vendors"
+    },
+    "AIG:7": {
+      "number": "7",
+      "title": "7. AI in the Business Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-ai-governance/manuscript/chapters/ch07-ai-in-the-business-architecture.html#sec-ai-business-architecture"
     },
     "AIS:4": {
       "number": "4",

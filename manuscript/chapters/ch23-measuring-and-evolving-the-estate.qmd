@@ -282,7 +282,8 @@ troubleshooting skills. Sharing prompts and lessons.
 mistakes. Training keeps judgment strong.
 
 **Example.** The retailer's operations team used an assistant to summarize incidents and draft
-runbook updates. A read-only agent ran diagnostics on alerts; changes stayed with engineers.
+runbook updates. From year 2 a read-only agent ran diagnostics on alerts in production. In year 3 it
+could also take six approved actions in shared clusters; other changes stayed with engineers.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 The confident fix. An assistant suggests a routing change during an incident. The engineer applies
@@ -473,9 +474,9 @@ Decide how to track signals.
 
 ## 23.6 Worked Example — The Infrastructure Scorecard after Three Years {#sec-scorecard-three-years}
 
-**Context and constraints.** In year 3 the executive committee asked whether the infrastructure
-strategy had delivered what the year 0 business case promised. The data centre exit was due in month
-30 and had just completed. The board wanted one page.
+**Context and constraints.** In January of year 4 the executive committee asked whether the
+infrastructure strategy had delivered what the year 0 business case promised. The data centre exit
+had been completed in month 30. The board wanted one page for its three-year report.
 
 **Approach.** The infrastructure strategy owner and finance built a scorecard of 12 indicators with
 year 0 baselines and year 3 values.
@@ -496,19 +497,20 @@ year 0 baselines and year 3 values.
 | Modernization | Applications on retiring technology | 23 | 6 |
 
 **Decisions.** The committee accepted the results and set year 4 targets. It approved the yearly
-review's proposals: keep the primary provider, deepen the second provider for the sovereign
-workloads, and review AI capacity quarterly.
+review's proposals: keep the primary provider, deepen the European provider for the sovereign
+workloads, and keep the quarterly AI capacity review. Retirements, SaaS consolidation and the ERP's
+retirement had cut the portfolio by about 29 applications.
 
 ![Figure 23.6 — Scorecard after three years: most targets met; the indicator that was misleading and its fix. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch23-score3.png){#fig-23-6 width="51%"}
 
-**Failure scenario.** In the first board report, total infrastructure cost appeared 12 % higher than
+**Failure scenario.** In the three-year report to the board, total infrastructure cost appeared 12 % higher than
 in year 0. A board member asked why the cloud programme had raised costs. Online orders had grown by
 about 30 % in the same period. The report had led with total cost instead of cost per order. The fix
 made cost per order the headline, with total cost and volume beside it.
 
 **Outcome.** The board read the corrected scorecard as a success. Cost per order fell by about 14 %,
 and resilience and security improved measurably. Emissions per order fell by about 45 %. The
-scorecard became the standard quarterly report.
+scorecard kept the new headline in every quarterly report.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Measuring and Evolving the Estate"}
 - [ ] The scorecard has about a dozen outcome indicators across cost, resilience, security, agility,

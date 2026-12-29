@@ -1,3 +1,3 @@
 digraph G { rankdir=LR;
- rankdir=TB; t [label="Training: large,\nbursty, rare"]; f [label="Fine-tuning:\nmoderate, periodic"]; i [class="focal", label="Inference: steady,\ngrowing, latency-\nsensitive"]; e [label="Edge inference:\nmany small devices"]; t -> i [style=dotted]; f -> i; e -> i [style=dotted];
+ rankdir=TB; t [label="Training: bursty,\nhours to weeks;\nrent clusters"]; f [label="Fine-tuning: periodic,\nhours to days;\nmanaged or short rental"]; i [class="focal", label="Inference: steady,\ngrowing, latency-\nsensitive; services\nor reserved"]; e [label="Edge inference:\nstore kit accelerators;\nfleet model updates"];
 }

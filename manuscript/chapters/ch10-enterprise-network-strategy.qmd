@@ -536,7 +536,7 @@ contract's allowed reductions, and split wave 3 (Chapter 9).
 
 **Outcome.** The network strategy fitted on three pages plus a roadmap. By the end of year 2, all
 stores used the new WAN and local breakout. Network and telecom costs fell from about 9 million to
-about 7.6 million euros a year, while internet capacity per store rose fourfold.
+about 7.6 million euros a year. Capacity per store rose at least fivefold (Chapter 11).
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Enterprise Network Strategy"}
 - [ ] The network is described as a catalogue of services with owners and service levels.

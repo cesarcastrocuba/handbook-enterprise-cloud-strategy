@@ -34,7 +34,7 @@ infrastructure strategy secures the capacity and terms underneath.
 
 AI demand comes in different shapes. This section describes them and how to forecast them.
 
-![Figure 22.1 — Kinds of AI demand and their infrastructure profile](../../assets/diagrams/rendered/ch22-demand.png){#fig-22-1 width="79%"}
+![Figure 22.1 — Kinds of AI demand and their infrastructure profile](../../assets/diagrams/rendered/ch22-demand.png){#fig-22-1 width="95%"}
 
 ### 22.1.1 Training
 
@@ -44,7 +44,7 @@ for hours to weeks.
 **Purpose.** It is the most capacity-intensive AI workload.
 
 **What it includes.** Large clusters of accelerators with fast interconnects. High-throughput
-storage for data sets. Runs that last days to weeks. Bursty demand: intense during runs, idle
+storage for data sets. Runs that last hours to weeks. Bursty demand: intense during runs, idle
 between. Few enterprises train foundation models; most train smaller models for forecasting, vision
 or recommendation.
 
@@ -105,7 +105,7 @@ adoption speed. Reviews quarterly, because demand and technology change fast.
 useful than one precise number.
 
 **Example.** The retailer's AI portfolio in year 2 had three workloads that needed planned capacity:
-a contact centre assistant for 230 agents, a demand forecasting model retrained weekly, and video
+an agent copilot for the 230 contact centre agents, a demand forecasting model retrained weekly, and video
 analytics for queue detection in stores.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -196,12 +196,15 @@ capacity.
 **What it includes.** Model services for most inference with standard models. Reserved or
 provisioned throughput for steady high-volume inference. On-demand or spot for training and
 fine-tuning. Owned accelerators only for proven, very steady, large demand or strict control needs.
-Edge accelerators in site kits. Reviewed as costs and technology change.
+Edge accelerators in site kits. Reviewed as costs and technology change. To decide whether to own,
+compare the full cost per accelerator-hour: purchase over three years, power, space, staff and idle
+time. Set it against reserved and on-demand prices. Owning pays only above the utilization where
+these lines cross. The enterprise records that utilization and checks actual use against it.
 
 **Why it is needed.** One channel for everything is either too expensive or too risky. Matching per
 workload optimizes the whole.
 
-**Example.** The retailer's contact centre assistant used a model service through its gateway.
+**Example.** The retailer's agent copilot used a model service through its gateway.
 Demand forecasting trained weekly on spot capacity with checkpoints. Video analytics ran on
 accelerators built into the store kit.
 
@@ -226,7 +229,7 @@ Decide the channel for a steady, high-volume inference workload.
 New providers specialize in accelerated compute, and some offer sovereign AI capacity. This section
 covers them.
 
-![Figure 22.3 — Sources of accelerated capacity beyond the primary cloud](../../assets/diagrams/rendered/ch22-neo.png){#fig-22-3 width="27%"}
+![Figure 22.3 — Sources of accelerated capacity beyond the primary cloud](../../assets/diagrams/rendered/ch22-neo.png){#fig-22-3 width="90%"}
 
 ### 22.3.1 Specialized GPU Clouds
 
@@ -261,7 +264,10 @@ control, by providers or public initiatives.
 
 **What it includes.** European providers offering accelerators. Sovereign partitions of hyperscalers
 with AI services (Chapter 17). Public AI factories and supercomputing centres open to companies
-under conditions. Model availability in each.
+under conditions. Model availability in each. As of December 2026, the EuroHPC Joint Undertaking
+oversees 19 AI Factories and is selecting AI Gigafactories. The proposed [Cloud and AI Development
+Act]{source=european-commission-2026-proposal-cloud-ai} would create data centre acceleration zones
+(Chapter 17). Both may widen sovereign capacity after 2027.
 
 **Why it is needed.** Sovereign AI capacity is growing but limited. Workloads that need it must plan
 earlier.
@@ -517,9 +523,10 @@ Decide where to run a steady inference workload with customer data.
 
 ## 22.6 Worked Example — Capacity for Three AI Workloads {#sec-capacity-three-ai-workloads}
 
-**Context and constraints.** In year 2 the retailer moved three AI workloads to production: a
-contact centre assistant for 230 agents, weekly retraining of its demand forecasting model, and
-queue detection from store cameras. Customer data in the assistant needed EU processing. The store
+**Context and constraints.** In year 2 the retailer moved three AI workloads to production: an
+agent copilot for the 230 contact centre agents ({AIG:7}), weekly retraining of its demand
+forecasting model, and queue detection from store cameras. Customer data in the copilot needed EU
+processing. The store
 kit (Chapter 8) had a small accelerator.
 
 **Approach.** The AI platform owner and the head of cloud platform planned capacity per workload and
@@ -527,24 +534,25 @@ channel.
 
 | Workload | Demand | Channel | Siting |
 | :--- | :--- | :--- | :--- |
-| Contact centre assistant | ~2.6 million contacts a year; peaks in December | Model service in primary cloud catalogue with provisioned throughput for the base, on-demand for peaks | EU region, private endpoint, through gateway |
-| Demand forecasting | Weekly retraining, about 6 hours on 8 accelerators | Spot capacity with checkpoints; reserved block in peak season | Primary region, next to the data platform |
-| Queue detection | 220 stores, cameras at checkouts | Accelerator in store kit; small model updated monthly | Edge; only counts sent centrally |
+| Agent copilot | ~2.6 million contacts a year handled by agents; peaks in December | Model service in primary cloud catalogue with provisioned throughput for the base, on-demand for peaks | EU region, private endpoint, through gateway |
+| Demand forecasting | Weekly retraining, about 6 hours on 8 accelerators | Spot capacity with checkpoints; weekly reserved blocks in peak season | Primary region, next to the data platform |
+| Queue detection | Stores with the kit (about 150 in year 2, all 220 in year 3), cameras at checkouts | Accelerator in store kit; small model updated monthly | Edge; only counts sent centrally |
 
 **Decisions.** No accelerators were bought. Provisioned throughput covered about 70 % of expected
-assistant load. A reserved capacity block secured retraining in the four weeks before Christmas,
+copilot load. Four weekly capacity blocks of 8 accelerators secured retraining before Christmas,
 when spot capacity was scarce.
 
 ![Figure 22.6 — Capacity for three AI workloads: channel per workload, and the December quota problem. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch22-ai3.png){#fig-22-6 width="90%"}
 
-**Failure scenario.** In the second week of December, on-demand requests for the assistant hit the
+**Failure scenario.** In the second week of December, on-demand requests for the copilot hit the
 regional quota at peak hours. Responses slowed and some agents worked without suggestions for about
 two hours. The fix raised the quota, which took five days, and added a route through the gateway to
 the same model in the second EU region.
 
-**Outcome.** The three workloads ran within budget for the year. The assistant's unit cost per
+**Outcome.** The three workloads ran within budget for the year. The copilot's unit cost per
 contact fell by about a third after the team moved summarization to a smaller model. Forecasting
-retraining never missed a weekly run. The capacity review became quarterly.
+retraining never missed a weekly run. The quarterly capacity review added quota headroom per region
+as a standing item.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — AI and Accelerated Infrastructure Strategy"}
 - [ ] AI demand is forecast from the AI portfolio, by workload type, and reviewed quarterly.
@@ -586,3 +594,5 @@ retraining never missed a weekly run. The capacity review became quarterly.
 - *Enterprise Architecture Handbook*, Chapter 22 (Enterprise AI Strategy and Governance) ({EA:22}).
 - *AI Systems Architecture Handbook*, Chapter 4 (Model Selection and Sourcing) ({AIS:4}), Section
   4.4 on hosted, self-hosted and edge models.
+- *Cloud and Network Architecture Handbook*, Chapter 8 (Infrastructure for AI Accelerators and Agent
+  Sandboxes): accelerator clusters and sandboxes in solution designs.
