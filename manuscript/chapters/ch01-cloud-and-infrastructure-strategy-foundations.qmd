@@ -380,9 +380,10 @@ to twelve principles.
 **Why it is needed.** Principle lists grow until nobody reads them. A regular cleanup keeps them
 useful and signals that the strategy is alive.
 
-**Example.** The retailer adopted seven infrastructure principles in year 0. "Cloud by default" had
-14 exceptions in its first year, nine of them for store systems that needed to run without the
-network. The infrastructure group added an edge principle in year 1 and the exceptions fell to five.
+**Example.** The retailer adopted seven infrastructure principles in year 0. The design authority's
+first review found that "cloud by default" would need 14 exceptions, nine of them for store systems
+that had to run without the network. The infrastructure group added an edge principle before
+approval, and five exceptions remained in year 1.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Principles without implications. The set reads well but says nothing about what teams must do.
@@ -658,7 +659,8 @@ only systems with a retirement date. All stores run the standard kit, and recove
 **Failure scenario.** The design authority's first review found a gap. "Cloud by default" would push
 store systems to the cloud, but stores had to keep selling for two hours without the network. Nine
 store applications would have needed exceptions. The group added an edge principle: systems that
-serve a site's operation run on the site and synchronize with the cloud. The exceptions disappeared.
+serve a site's operation run on the site and synchronize with the cloud. The store exceptions
+disappeared.
 
 **Outcome.** The board approved the strategy in its January meeting. The document had four pages,
 one target diagram and three appendices: the inventory summary, the standards catalogue and the

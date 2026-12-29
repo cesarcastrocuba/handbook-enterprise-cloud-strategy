@@ -530,8 +530,8 @@ provider better five years later, or the reverse. Regular review keeps decisions
 constant churn.
 
 **Example.** The retailer's placement policy fitted on two pages. It named five defaults, four tests
-and the approval route for exceptions. In year 1, 14 of 150 applications had exceptions, of which 9
-were store systems.
+and the approval route for exceptions. Without the edge principle, 14 of 150 applications would have
+needed exceptions, 9 of them store systems. In year 1, five exceptions remained.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Policy without records. The policy exists, but placements are decided in meetings and never
