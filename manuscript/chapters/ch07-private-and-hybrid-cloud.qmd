@@ -226,7 +226,8 @@ Incidents and availability. User satisfaction.
 cloud, is hard to defend. Measures make the comparison visible and guide decisions.
 
 **Example.** The retailer chose not to build a private cloud. Fewer than 60 workloads would stay on
-premises after year 3, mostly the ERP and warehouse systems in colocation. Simple virtualization
+premises after year 3, mostly warehouse systems in colocation; the ERP stayed only until its
+retirement in year 3. Simple virtualization
 with automation served them.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -556,8 +557,9 @@ colocation. After migrations, fewer than 60 workloads would remain on premises.
 
 **Decision.** The retailer cut hosts to the minimum and negotiated a one-year renewal for the data
 centre hosts only, at about 1.2 million euros. The colocation estate moved to a hyperconverged
-cluster with another hypervisor in year 1. Data centre workloads left through the migration waves;
-the few still there in year 2 moved to the new cluster first.
+cluster with another hypervisor in year 1. Data centre workloads left through the migration waves,
+which ran through year 2. The renewal was extended in short steps for the hosts still needed until
+the last data centre server left in month 29.
 
 ![Figure 7.6 — Leaving the virtualization contract: short renewal, early move of the remaining estate. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch07-leave.png){#fig-7-6 width="54%"}
 
@@ -566,8 +568,9 @@ that the backup tool did not support the new hypervisor's snapshots. Moving woul
 virtual machines without application-consistent backups. The team paused, replaced the backup tool
 in two months, and moved in month 7.
 
-**Outcome.** Over three years the retailer paid about 1.8 million euros in virtualization licences
-instead of 5.7 million. It ran one hypervisor from year 2. The pause showed that tool replacement,
+**Outcome.** The first renewal and the new hypervisor cost about 1.8 million euros in licences,
+instead of 5.7 million for a three-year renewal. Short extensions for a shrinking number of data
+centre hosts came on top. The retailer ran one hypervisor from month 29. The pause showed that tool replacement,
 not image conversion, set the pace of hypervisor moves.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Private and Hybrid Cloud"}

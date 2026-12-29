@@ -523,7 +523,8 @@ Decide approval for new accounts.
 ## 16.6 Worked Example — A Landing Zone for 42 Accounts Becomes One for 120 {#sec-landing-zone-42-to-120}
 
 **Context and constraints.** At the end of wave 1 the retailer had 42 accounts in its primary cloud,
-including the 31 hand-built ones, now cleaned up ({EA:14}). The migration waves (Chapter 9) would
+including the 31 hand-built ones ({EA:14}). Those 31 were imported into code in years 1 and 2. The
+migration waves (Chapter 9) would
 add workloads from about 100 more applications, and the second provider's analytics platform would
 move in year 2. Payment-related systems needed the strictest controls.
 
@@ -536,7 +537,7 @@ policies.
 | Accounts | 42 | 120 |
 | Hierarchy | Five groups, 9 accounts at root (fixed) | Five groups plus one for AI workloads with special data |
 | Identity | Federated; 61 standing administrators | Just-in-time privilege; no human long-lived keys |
-| Guardrails | 21 preventive on about half | 34 preventive, 60 detective on all, as code |
+| Guardrails | 21 preventive on about half | 34 preventive on 98 % of accounts, 60 detective on all, as code |
 | Vending | Manual, 2-3 weeks | Pipeline: under 1 hour non-production, 1 day production |
 | Versions | None | Quarterly releases; 95 % of accounts on current version |
 
@@ -551,7 +552,8 @@ to storage. It was rolled out to all accounts at once. Batch jobs in 14 accounts
 client and failed overnight, delaying replenishment by two hours. Releases were then staged: sandbox
 and non-production first, production a week later, with detective mode before prevention.
 
-**Outcome.** By year 3 the landing zone served 120 accounts, all under guardrails, with 95 % on the
+**Outcome.** By year 3 the landing zone served 120 accounts, 98 % of them under all preventive
+guardrails, with 95 % on the
 current version. Security findings per account fell by about 70 %, and audit evidence for cloud
 controls came from code and policy reports.
 

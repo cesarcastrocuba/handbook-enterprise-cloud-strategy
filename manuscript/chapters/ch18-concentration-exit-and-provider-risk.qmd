@@ -521,11 +521,11 @@ entity.
 | Register | 7 tier 1 providers with services, business services and exit references |
 | Exit strategy | Triggers, approach per kind of exit, owner, yearly review |
 | Exit plans | 19 plans; stressed exit target 4 weeks for order, stock and payment; planned exit 9 months |
-| Data | Daily open-format exports to storage at a regional provider, separate credentials |
-| Target | Regional provider with managed Kubernetes and open-source databases; minimal landing zone in code |
+| Data | Daily open-format exports to storage at a European provider, separate credentials |
+| Target | European provider with managed Kubernetes and open-source databases; minimal landing zone in code |
 | Tests | Yearly data restore for all 19; one service rebuild per year, rotating |
 
-**Decisions.** The regional provider was contracted for a minimal standing environment and storage.
+**Decisions.** The European provider was contracted for a minimal standing environment and storage.
 The order platform was rebuilt there in year 2 as the first rebuild test.
 
 ![Figure 18.6 — The exit plan: register, plans, data path and tests. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch18-exitplan.png){#fig-18-6 width="26%"}

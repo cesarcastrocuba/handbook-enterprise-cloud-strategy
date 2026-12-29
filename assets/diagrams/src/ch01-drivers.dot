@@ -1,3 +1,3 @@
 digraph G { rankdir=LR;
- rankdir=TB; g [label="Business goals:\nonline growth,\nstock accuracy"]; ra [label="Risk appetite and\nregulation"]; c [label="Constraints:\nbudget, skills,\ncontracts"]; o [class="focal", label="Infrastructure\nobjectives with\nmeasures"]; d [label="Five core\ndecisions"]; g -> o; ra -> o; c -> o; o -> d;
+ rankdir=TB; g [label="Business goals:\nonline growth,\ndelivery and stock,\ncost per order"]; ra [label="Risk appetite and\nregulation"]; c [label="Constraints:\nbudget, skills,\ncontracts"]; o [class="focal", label="Infrastructure\nobjectives with\nmeasures"]; d [label="Five core\ndecisions"]; g -> o; ra -> o; c -> o; o -> d;
 }

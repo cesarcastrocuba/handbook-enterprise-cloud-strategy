@@ -1,3 +1,3 @@
 digraph G { rankdir=LR;
- rankdir=TB; o [label="Six objectives\nwith measures"]; d [class="focal", label="Five decisions:\nplacement, sourcing,\nconnectivity, model, risk"]; p [label="Seven principles"]; t [label="Target: 75 %\nin cloud, no owned\ndata centre"]; g [label="Review: stores\nneed offline\noperation"]; f [label="Fix: edge principle\nand store kit"]; o -> d; d -> p; d -> t; p -> g [style=dashed]; g -> f [style=dashed];
+ rankdir=TB; o [label="Six objectives\nwith measures"]; d [class="focal", label="Five decisions:\nplacement, sourcing,\nconnectivity, model, risk"]; p [label="Seven principles,\nthen eight"]; t [label="Target: 75 %\nin cloud, no owned\ndata centre"]; g [label="Review: stores\nneed offline\noperation"]; f [label="Fix: edge principle\nand store kit"]; o -> d; d -> p; d -> t; p -> g [style=dashed]; g -> f [style=dashed];
 }

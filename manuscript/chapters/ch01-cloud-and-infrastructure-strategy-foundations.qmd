@@ -203,7 +203,7 @@ usually four to seven. Each names its owner.
 | Driver | Objective | Measure |
 | :--- | :--- | :--- |
 | Double online sales in three years | Elastic capacity for peaks | Peak week served without capacity incidents |
-| Operational resilience regulation | Recovery within impact tolerances | Share of important services passing recovery tests |
+| NIS2 continuity obligations and board impact tolerances | Recovery within impact tolerances | Share of important services passing recovery tests |
 | Cost pressure on margins | Lower infrastructure cost per order | Infrastructure cost per online order |
 | Faster delivery of digital services | Environments on demand | Lead time for a new environment |
 | Sustainability reporting | Lower emissions of the estate | Technology emissions per order |
@@ -267,8 +267,9 @@ maintainable.
 
 **Example.** The retailer's business strategy had three goals: double online sales, compete on
 delivery reliability and stock availability, and cut IT cost per order by a fifth. The
-infrastructure group translated them into five objectives with measures. The operational resilience
-regulation added a sixth: every important business service recovers within its impact tolerance.
+infrastructure group translated them into five objectives with measures. NIS2 required business
+continuity and disaster recovery measures. The board set an impact tolerance for each important
+business service, which added a sixth objective: every such service recovers within its tolerance.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Starting from technology. The infrastructure team writes a strategy around moving everything to the
@@ -380,10 +381,10 @@ to twelve principles.
 **Why it is needed.** Principle lists grow until nobody reads them. A regular cleanup keeps them
 useful and signals that the strategy is alive.
 
-**Example.** The retailer adopted seven infrastructure principles in year 0. The design authority's
+**Example.** The retailer drafted seven infrastructure principles in year 0. The design authority's
 first review found that "cloud by default" would need 14 exceptions, nine of them for store systems
 that had to run without the network. The infrastructure group added an edge principle before
-approval, and five exceptions remained in year 1.
+approval, so the board approved eight. Five exceptions remained in year 1.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Principles without implications. The set reads well but says nothing about what teams must do.
@@ -622,13 +623,13 @@ ran an owned primary data centre and a colocation secondary site. About 35 % of 
 public cloud, and a second provider hosted one analytics platform. The 220 stores had their own
 small racks, linked by a wide-area network on private circuits. Infrastructure cost about 41 million
 euros a year, without staff. The enterprise architecture programme had decided to leave the owned
-data centre within three years ({EA:14}). The operational resilience regulation required each
-important business service to recover within its impact tolerance. The CIO asked the chief architect
+data centre within three years ({EA:14}). NIS2 required business continuity and disaster recovery
+measures. The board set an impact tolerance for each important business service. The CIO asked the chief architect
 and the head of cloud platform for an infrastructure strategy within ten weeks, before the budget
 cycle.
 
 **Approach.** The group gathered inputs in four weeks: the business strategy, the risk appetite
-statements approved by the board, the inventory (Chapter 2), contract dates and cost figures. It
+statements approved by the board, a first inventory extract (Chapter 2), contract dates and cost figures. It
 interviewed twelve leaders from business units, operations and finance. It wrote the five core
 decisions first, then the principles, then the target state.
 
@@ -643,7 +644,7 @@ decisions first, then the principles, then the target state.
 **Decisions.** Placement: customer-facing and analytical workloads in the primary public cloud;
 store systems on a standard edge kit; the remaining hosting in colocation until each system is
 retired or migrated. Sourcing: one primary cloud provider with exit plans for important services;
-the second provider kept only for the analytics platform. Connectivity: replace store circuits with
+the second provider kept for the analytics platform until its contract ends in year 2. Connectivity: replace store circuits with
 internet transport under software-defined control, with dedicated links from colocation to the
 primary cloud. Operating model: platform teams run shared infrastructure as products with
 charge-back. Risk posture: concentration on the primary provider accepted; important services keep
@@ -651,7 +652,8 @@ tested exit plans and recover from a separate recovery vault.
 
 ![Figure 1.6 — The retailer's infrastructure strategy on one page, and the store gap found in review. Dashed arrows: the gap and its fix](../../assets/diagrams/rendered/ch01-strategy.png){#fig-1-6 width="52%"}
 
-**Principles and target.** Seven principles, each with implications (Section 1.3). The target state
+**Principles and target.** Seven draft principles, each with implications (Section 1.3); review
+added an eighth, the edge principle. The target state
 for year 3 has about 75 % of workloads in public cloud and no owned data centre. Colocation holds
 only systems with a retirement date. All stores run the standard kit, and recovery is tested for all
 23 important-service applications.
@@ -664,8 +666,8 @@ disappeared.
 
 **Outcome.** The board approved the strategy in its January meeting. The document had four pages,
 one target diagram and three appendices: the inventory summary, the standards catalogue and the
-roadmap. Its six objectives became the infrastructure scorecard, first reported a year later
-(Chapter 23).
+roadmap. Its six objectives became the infrastructure scorecard, reported quarterly and to the
+board each year from year 1 (Chapter 23).
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Cloud and Infrastructure Strategy Foundations"}
 - [ ] The strategy names its scope, including networks, edge sites and shared services.

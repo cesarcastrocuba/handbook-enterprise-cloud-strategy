@@ -71,12 +71,13 @@ server images became four.
 
 In year 3, the data centre closed in month 30. A partial region outage on a Saturday tested the
 resilience tiers; online ordering came back within its tolerance, but the stores stayed offline
-longer than designed. Technology emissions per online order fell by about 45 %. The scorecard showed
-cost per order down by about 14 % while orders grew by about 30 %.
+longer than designed. Technology emissions per online order fell by about 45 %. The three-year
+scorecard, reported in January of year 4, showed cost per order down by about 14 % while orders grew
+by about 30 %.
 
 Each step had a failure: a price-label server switched off as unclaimed, and a commitment sized to a
 migration plan that slipped. Payment terminals held an old address instead of a name. A quota was
-hit at peak hour, and a first board report led with the wrong number. Most of the rules in this book
+hit at peak hour, and the three-year board report led with the wrong number. Most of the rules in this book
 came from one of them.
 
 ## Putting the Handbook to Work

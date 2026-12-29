@@ -521,8 +521,8 @@ reskilling plans.
 
 | Element | Year 0 | Year 3 |
 | :--- | :--- | :--- |
-| Teams | One cloud team of 11 | Four platform teams (cloud foundation, network, edge, data) and a governance group of 3 |
-| Accounts | 31, built by hand | 120, vended through the landing zone in under an hour |
+| Teams | One cloud team of 11 | Five infrastructure teams (cloud foundation, Kubernetes platform, network, store and edge, observability and tooling) and a governance group of 3 |
+| Accounts | 31, built by hand | 120, vended through the landing zone: under an hour for non-production, one day for production |
 | Changes | Weekly board for all | 80 % automated standard changes |
 | Records | Configuration database 19 % short | Generated from code and discovery, gap under 2 % |
 | People | 14 data centre and server staff | 11 in platform, migration and edge roles |
@@ -538,7 +538,8 @@ cloud incidents. A night database failover went unacknowledged for 70 minutes. T
 gap, and the escalation reached the old cloud team, which no longer owned it. The fix added a
 reliability team as second line and audited all rotas monthly.
 
-**Outcome.** By year 3, account creation took under an hour, change lead times fell from days to
+**Outcome.** By year 3, account creation took under an hour for non-production and one day for
+production, change lead times fell from days to
 hours, and audit evidence came from pipelines. Eleven former data centre and server staff held new
 roles; three left with agreed packages.
 

@@ -277,7 +277,8 @@ checks between stages.
 
 **Purpose.** It limits the effect of a bad change.
 
-**What it includes.** Rings: lab, pilot sites, a region, all sites. Health checks after each ring.
+**What it includes.** Rings: a lab, pilot sites, then the other sites in waves, for example by
+country. Health checks after each ring.
 Automatic pause on failure. Rollback plans. Windows that avoid trading hours and peak seasons.
 
 **Why it is needed.** A change pushed to every site at once can stop every store at once. Rings turn
@@ -419,7 +420,7 @@ are about half the technology footprint of many enterprises.
 
 **Example.** The retailer managed about 5,400 laptops and desktops, 2,900 store handhelds and 1,300
 tills. Its virtual desktops served 600 call centre and contractor users from the primary data
-centre.
+centre. The exit plan replaced them with a cloud desktop service in wave 4.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Virtual desktops for everyone. The enterprise moves all office staff to virtual desktops to simplify

@@ -525,7 +525,7 @@ retailer's board asked: "Is our data safe from foreign governments, and could a 
 stop our business?"
 
 About 75 % of workloads were heading to one hyperscaler (Chapter 3). The retailer was an important
-entity under NIS2. Two countries' pharmacy concessions held health data.
+entity under NIS2 through its food distribution activities ({SEC:22}). Two countries' pharmacy concessions held health data.
 
 **Approach.** The chief architect, the data protection officer and the general counsel ran the
 assessment in six weeks. They split the question into two: data access, and continuity.

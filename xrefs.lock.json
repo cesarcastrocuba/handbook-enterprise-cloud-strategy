@@ -1,12 +1,12 @@
 {
   "books": {
     "AIE": {
-      "edition": "1.9.2",
+      "edition": "1.10.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-ai-software-engineering/",
       "slug": "ai-software-engineering-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-ai-software-engineering/releases/download/v1.9.2/book-source.zip",
-      "source_sha256": "f2091943aac5db83d76d4fdc05b8ff174773b2a7e5608687b8c2ac8f6026b5bd",
-      "tag": "v1.9.2"
+      "source": "https://github.com/cesarcastrocuba/handbook-ai-software-engineering/releases/download/v1.10.0/book-source.zip",
+      "source_sha256": "5c57f97b0f3278169864811ad83352dd2491f4f4ee8b321adbe01da86739e7c9",
+      "tag": "v1.10.0"
     },
     "AIG": {
       "edition": "1.8.1",
@@ -17,12 +17,12 @@
       "tag": "v1.8.1"
     },
     "AIS": {
-      "edition": "1.8.1",
+      "edition": "1.9.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-ai-systems-architecture/",
       "slug": "ai-systems-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/releases/download/v1.8.1/book-source.zip",
-      "source_sha256": "002ee8086904c64471ea7be35dce7ae7c99bf9e2cb5a47f820841ddcb4f49af1",
-      "tag": "v1.8.1"
+      "source": "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/releases/download/v1.9.0/book-source.zip",
+      "source_sha256": "41ff2e5a2e1f94e6a7d0d9e8755def46002209ba86deaad25971f4ebdbf34c3d",
+      "tag": "v1.9.0"
     },
     "DA": {
       "edition": "1.0.1",
@@ -33,28 +33,28 @@
       "tag": "v1.0.1"
     },
     "EA": {
-      "edition": "1.10.2",
+      "edition": "1.11.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/",
       "slug": "enterprise-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.2/book-source.zip",
-      "source_sha256": "70571d5a2aae68ff2c0fcfae61d8834206eada23c5fd28175f14b6961f4b1a63",
-      "tag": "v1.10.2"
+      "source": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.11.0/book-source.zip",
+      "source_sha256": "a58996603898e66c2f50542e14d542c294b84215577aa323a73ae12e99bb8a5c",
+      "tag": "v1.11.0"
     },
     "SA": {
-      "edition": "6.13.2",
+      "edition": "6.14.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/",
       "slug": "solutions-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.13.2/book-source.zip",
-      "source_sha256": "72cf24705a423d68c8e1214a455a250dac135c798c6041f8f2307254efaf39b9",
-      "tag": "v6.13.2"
+      "source": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.14.0/book-source.zip",
+      "source_sha256": "937f7ea2bc369fc6a0dcff55b2dd7c6e41d26e64f47a0649a56dcafd16c36bca",
+      "tag": "v6.14.0"
     },
     "SEC": {
-      "edition": "1.13.2",
+      "edition": "1.14.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-security-architecture/",
       "slug": "security-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.2/book-source.zip",
-      "source_sha256": "f7bbf62c8b7ddb255e6e98f9e3b7a4d55b1a0d63d08da3775f38f0034a0185f9",
-      "tag": "v1.13.2"
+      "source": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.14.0/book-source.zip",
+      "source_sha256": "4dc8ca7655c4278a5b84cc96fe78c6755354f77ec691e4f11afe64fc4ad9186f",
+      "tag": "v1.14.0"
     }
   },
   "companions": [
@@ -69,7 +69,7 @@
           ],
           "slug": "datacentre-exit",
           "title": "Closing the primary data centre and leaving a virtualization contract",
-          "url": "https://cesarcastrocuba.github.io/docforge-solutions-architecture/site/datacentre-exit/index.html"
+          "url": "https://cesarcastrocuba.github.io/docforge-enterprise-cloud-strategy/site/datacentre-exit/index.html"
         },
         {
           "sections": [
@@ -81,7 +81,7 @@
           ],
           "slug": "exit-region-outage",
           "title": "An exit plan the auditors accepted, and a region outage on a Saturday",
-          "url": "https://cesarcastrocuba.github.io/docforge-solutions-architecture/site/exit-region-outage/index.html"
+          "url": "https://cesarcastrocuba.github.io/docforge-enterprise-cloud-strategy/site/exit-region-outage/index.html"
         },
         {
           "sections": [
@@ -92,7 +92,7 @@
           ],
           "slug": "infrastructure-strategy",
           "title": "An infrastructure strategy on four pages and a place for 150 applications",
-          "url": "https://cesarcastrocuba.github.io/docforge-solutions-architecture/site/infrastructure-strategy/index.html"
+          "url": "https://cesarcastrocuba.github.io/docforge-enterprise-cloud-strategy/site/infrastructure-strategy/index.html"
         },
         {
           "sections": [
@@ -103,7 +103,7 @@
           ],
           "slug": "landing-zone-sovereignty",
           "title": "A landing zone that grows from 42 to 120 accounts, and a two-page answer on sovereignty",
-          "url": "https://cesarcastrocuba.github.io/docforge-solutions-architecture/site/landing-zone-sovereignty/index.html"
+          "url": "https://cesarcastrocuba.github.io/docforge-enterprise-cloud-strategy/site/landing-zone-sovereignty/index.html"
         },
         {
           "sections": [
@@ -117,7 +117,7 @@
           ],
           "slug": "provider-commitment",
           "title": "Choosing the primary provider again and a three-year commitment without lock-in",
-          "url": "https://cesarcastrocuba.github.io/docforge-solutions-architecture/site/provider-commitment/index.html"
+          "url": "https://cesarcastrocuba.github.io/docforge-enterprise-cloud-strategy/site/provider-commitment/index.html"
         },
         {
           "sections": [
@@ -129,12 +129,12 @@
           ],
           "slug": "store-network",
           "title": "A new WAN for 220 stores, two colocation hubs and addresses that no longer overlap",
-          "url": "https://cesarcastrocuba.github.io/docforge-solutions-architecture/site/store-network/index.html"
+          "url": "https://cesarcastrocuba.github.io/docforge-enterprise-cloud-strategy/site/store-network/index.html"
         }
       ],
       "index": "https://github.com/cesarcastrocuba/docforge-enterprise-cloud-strategy/releases/latest/download/cases-index.json",
-      "index_sha256": "f83f18f4afcc8d1fe1f147abb0d798527e712860fde8986f0047ca5d6bccad70",
-      "release_url": "https://github.com/cesarcastrocuba/docforge-enterprise-cloud-strategy/releases/download/v1.0.0/",
+      "index_sha256": "012fa4ac773f2c8a69c3ba21c0bd90722bc07e6cd43e96e6fa55dadb1587cd74",
+      "release_url": "https://github.com/cesarcastrocuba/docforge-enterprise-cloud-strategy/releases/download/v1.0.4/",
       "repository": "https://github.com/cesarcastrocuba/docforge-enterprise-cloud-strategy",
       "site": "https://cesarcastrocuba.github.io/docforge-enterprise-cloud-strategy/",
       "title": "Enterprise cloud strategy cases"
@@ -156,6 +156,11 @@
       "number": "18",
       "title": "18. Sourcing Models and Vendors",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-ai-governance/manuscript/chapters/ch18-sourcing-models-and-vendors.html#sec-sourcing-models-vendors"
+    },
+    "AIG:7": {
+      "number": "7",
+      "title": "7. AI in the Business Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-ai-governance/manuscript/chapters/ch07-ai-in-the-business-architecture.html#sec-ai-business-architecture"
     },
     "AIS:4": {
       "number": "4",

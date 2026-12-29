@@ -618,7 +618,7 @@ Decide how to handle assets that nobody claims.
 **Context and constraints.** The infrastructure strategy (Chapter 1) needed a baseline before the
 board meeting. The configuration management database listed 1,540 instances, but the head of cloud
 platform doubted its numbers. Three groups held the facts: data centre operations, the cloud
-platform team and store technology. Eight weeks were available.
+platform team and store technology. Ten weeks were available.
 
 **Approach.** The team combined four sources: hypervisor managers in halls B and C, the cloud
 provider's asset inventory, the store management system and the configuration management database.
@@ -640,7 +640,8 @@ register had 63 infrastructure contracts; three cloud accounts were paid by busi
 
 ![Figure 2.6 — Four sources reconciled into one inventory, and the restart of a needed server. Dashed arrows: the failure path](../../assets/diagrams/rendered/ch02-inventory.png){#fig-2-6 width="84%"}
 
-**Failure scenario.** Of the 22 unclaimed instances switched off, three were needed. One was the
+**Failure scenario.** After notice, owners claimed 49 of the 71 instances. The other 22 were
+switched off, and three of them were needed. One was the
 server that sent price labels to store printers each night. Stores opened with old labels in one
 country, and staff relabelled shelves by hand. The server was restarted within a day and assigned to
 store technology. The team then added a rule: before shutdown, flows from the instance are checked,

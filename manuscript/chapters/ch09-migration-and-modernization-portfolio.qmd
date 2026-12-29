@@ -572,7 +572,8 @@ it moved in wave 4. Every rehosted application got a modernization review date w
 ![Figure 9.6 — Waves two to four: one hard group per wave, with the store network dependency. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch09-waves6.png){#fig-9-6 width="45%"}
 
 **Failure scenario.** Wave 3 moved store-facing services whose traffic would come from stores over
-the new WAN. The SD-WAN rollout (Chapter 11) was five months late. Moving the services without it
+the new WAN. Most stores would reach the new WAN only when the old contract ended (Chapter 10), long
+after wave 3 needed it. Moving the services without it
 would have sent store traffic through the data centre's internet links, which lacked capacity. The
 programme split wave 3: services used by stores already on the new WAN moved first, and the rest
 waited five months. This is the delay that tested the commitment's carry-over clause (Chapter 4).

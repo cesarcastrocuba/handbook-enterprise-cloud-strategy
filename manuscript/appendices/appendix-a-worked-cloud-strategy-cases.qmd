@@ -53,7 +53,7 @@ year, staff excluded.
 | Group | Failures | Lesson |
 | :--- | :--- | :--- |
 | Unknown dependencies | Price-label server switched off as unclaimed (2); store backup system found in month 26 (6); terminals with a hard-coded address (13) | Inventories must include owners and flows, and names beat addresses |
-| Plans that slipped | Commitment sized to a migration plan that slipped (3, 4); SD-WAN late for wave 3 (9, 10); fibre lead times (14); payment processor link late (12) | Flexibility clauses, early network work and temporary paths |
+| Plans that slipped | Commitment sized to a migration plan that slipped (3, 4); new WAN reached most stores after wave 3 needed it (9, 10); fibre lead times (14); payment processor link late (12) | Flexibility clauses, early network work and temporary paths |
 | Edge autonomy | Price-label application placed in the cloud (5); one day of cached prices (8); stores offline beyond design (19) | Test autonomy per function and cache enough for the longest outage |
 | Tools and platforms | Backup tool lacking snapshot support (7); secrets tied to one provider (18); stateful services that could not be redeployed (20) | Check supporting tools and hidden dependencies before moves |
 | Change at scale | Policy rolled out to all accounts at once (16); on-call gap after the reorganization (15) | Stage releases and test the operating model |
@@ -74,7 +74,7 @@ year, staff excluded.
 | Cloud commitment | About 38 million euros over three years; yearly minimums of 10, 13 and 15 million; carry-over once | 4 |
 | Placement of 150 applications | 105 public cloud, 27 SaaS, 7 edge, 3 colocation, 8 retired | 5 |
 | Primary data centre | Built 2009; PUE 1.9; closed in month 30; about 6.8 million euros a year of facility costs stopped | 6 |
-| Virtualization | Renewal 2.7 times; about 1.8 million euros paid over three years instead of 5.7 | 7 |
+| Virtualization | Renewal 2.7 times; about 1.8 million euros for a one-year renewal and the new hypervisor instead of 5.7, plus short host extensions to month 29 | 7 |
 | Store kit | One small node, two in the 12 largest stores; field visits about 310 to 90 a month | 8 |
 | Migration waves | Wave 2: 38 applications; wave 3: 46; wave 4: 39; SaaS track 13 | 9 |
 | Network and telecom | About 9 million euros a year, to about 7.6 million by the end of year 2 | 10, 11 |
@@ -86,7 +86,7 @@ year, staff excluded.
 | Region outage | Year 3; tier 1 in the second region after 2 hours 50 minutes; stores offline 3 hours 20 minutes | 19 |
 | Base images | 17 server images to 4; 41 container images to 6 | 20 |
 | Emissions per online order | About 45 % lower by year 3 | 21, 23 |
-| AI workloads | Contact centre assistant, demand forecasting, queue detection; no accelerators bought | 22 |
+| AI workloads | Agent copilot, demand forecasting, queue detection; no accelerators bought | 22 |
 | Cost per online order | About 14 % lower by year 3, with orders up about 30 % | 23 |
 
 : Canonical facts of the reference scenario in this book
@@ -103,7 +103,7 @@ year, staff excluded.
 | 6 | Closing the primary data centre | The store backup system was found in month 26 |
 | 7 | Leaving a virtualization contract | The backup tool lacked snapshot support for the new hypervisor |
 | 8 | A standard kit for 220 stores | Tills sold at old prices for 90 minutes |
-| 9 | Planning waves two to four | Wave 3 depended on a late SD-WAN rollout |
+| 9 | Planning waves two to four | Wave 3 needed a WAN that reached most stores five months later |
 | 10 | A network strategy for nine countries | The strategy missed the dependency between WAN and wave 3 |
 | 11 | Replacing the store MPLS network | Cellular signal too weak in 9 of 40 stores |
 | 12 | One network hub for two clouds and a data centre | The payment processor's link came late |
@@ -116,7 +116,7 @@ year, staff excluded.
 | 19 | A region outage on a Saturday | Stores stayed offline beyond their design |
 | 20 | Four base images instead of seventeen | 23 stateful services could not be redeployed |
 | 21 | Halving the emissions of the estate | AI workloads added about 6 % to the footprint |
-| 22 | Capacity for three AI workloads | The assistant hit a regional quota in December |
-| 23 | The infrastructure scorecard after three years | The first board report led with total cost |
+| 22 | Capacity for three AI workloads | The copilot hit a regional quota in December |
+| 23 | The infrastructure scorecard after three years | The three-year board report led with total cost |
 
 : Worked examples and their failures by chapter

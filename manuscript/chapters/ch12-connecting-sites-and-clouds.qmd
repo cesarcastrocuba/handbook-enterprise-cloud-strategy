@@ -24,7 +24,7 @@ building one network hub for two clouds and a data centre.
 
 ::: {.callout-tip appearance="simple" icon=false title="Key Takeaway"}
 Hubs in colocation, near carriers and cloud on-ramps, connect sites, clouds and partners. Each cloud
-has a transit hub in its network landing zone. Dedicated interconnects carry important traffic, in
+region in use has a transit hub in the network landing zone. Dedicated interconnects carry important traffic, in
 pairs for resilience, with internet tunnels as backup. People and partners reach applications by
 identity, not by joining the network.
 :::
@@ -44,7 +44,8 @@ enterprise's network and a cloud provider's network, outside the public internet
 **Purpose.** It gives predictable bandwidth and latency, and lower data transfer charges for large
 volumes.
 
-**What it includes.** Physical ports at the provider's edge locations, from 1 to 100 Gbit/s or more.
+**What it includes.** Physical ports at the provider's edge locations, from 1 Gbit/s to 400 Gbit/s
+at some providers.
 Hosted connections through partners at smaller sizes. Routing between the enterprise and the
 provider's networks. Lower charges for data leaving the cloud over the interconnect than over the
 internet, at many providers. Encryption options, which are not always on by default.
@@ -252,6 +253,7 @@ Decide how to connect to clouds and partners after the data centre closes.
 | Own hubs in colocation | Several clouds, many partners, existing colocation | Control and short paths; equipment and operations |
 | Cloud exchange through a colocation provider | Flexible needs, wish to add clouds quickly | Fast changes; port and connection fees |
 | Network-as-a-service only | No colocation and small network team | No equipment; another provider dependence |
+| Provider-managed global network | Many regions, and possibly sites, in one provider | Simple routing; stronger lock-in to that provider |
 :::
 
 ## 12.3 Transit Hubs and Network Landing Zones {#sec-transit-network-landing-zones}
@@ -270,7 +272,9 @@ networks, shared services and external links.
 
 **What it includes.** Hub-and-spoke routing between virtual networks. Attachment points for
 interconnects and SD-WAN gateways. Route tables per environment and sensitivity. Integration with
-inspection. One hub per region, connected between regions.
+inspection. One hub per region, connected between regions. Providers also offer managed global
+networks that join regions, and sometimes sites, under one policy. They simplify routing but deepen
+dependence on one provider's backbone.
 
 **Why it is needed.** Without a hub, each new network needs connections to many others, and routes
 become unmanageable. A hub keeps routing simple as accounts grow.
@@ -315,7 +319,8 @@ storage and AI models, over private addresses rather than public endpoints.
 
 **What it includes.** Private endpoints in workload networks. DNS that resolves service names to
 private addresses. Policies that block public access to the services. Private access for model
-endpoints of AI services. The *Cloud and Network Architecture Handbook* covers the designs.
+endpoints of AI services. The *Cloud and Network Architecture Handbook*, Chapter 11 (Connectivity
+Patterns), covers the designs.
 
 **Why it is needed.** Platform services with public endpoints are a frequent source of data
 exposure. Private access, with public access disabled, removes that path.
@@ -330,7 +335,8 @@ enterprise's web shop, apps and APIs.
 **What it includes.** Content delivery networks and global load balancing in front of cloud regions.
 Web application firewalls and protection against distributed denial of service, designed with
 security ({SEC:11}). Public DNS with health-based routing. Origins reachable only from the delivery
-network. The *Cloud and Network Architecture Handbook* designs this per solution.
+network. The *Cloud and Network Architecture Handbook*, Chapter 13 (DNS, CDN and Edge), designs this
+per solution.
 
 **Why it is needed.** Ingress is where outages and attacks meet customers first. Deciding its
 services and providers at enterprise level avoids one design per project.
@@ -399,7 +405,8 @@ some providers as a managed service.
 by both providers. Limited availability by region and provider pair.
 
 **Why it is needed.** Direct links simplify multicloud networks where offered. Coverage is still
-limited, so designs need a fallback.
+limited, so designs need a fallback. In 2026 several providers adopted a shared specification for
+cross-cloud links. Check which provider pairs are generally available, not in preview.
 
 ### 12.4.3 Multicloud Network Platforms
 
@@ -596,7 +603,8 @@ month 27.
 
 **Outcome.** All hub roles left the data centre by month 28, two months before the exit.
 Interconnect capacity rose fortyfold, from one 1 Gbit/s link to four 10 Gbit/s links. Data transfer
-charges fell by about a third as traffic moved from internet to interconnects. The VPN concentrators
+charges fell by about a third as second-cloud traffic and overflow beyond the old 1 Gbit/s link
+moved from internet tunnels to interconnects. The VPN concentrators
 were switched off; 40 administrators moved to privileged access through the identity system.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Connecting Sites and Clouds"}
@@ -637,6 +645,8 @@ were switched off; 40 administrators moved to privileged access through the iden
   connectivity choices for solutions.
 - *Security Architecture Handbook*, Chapter 11 (Network Security Architecture) ({SEC:11}) and
   Chapter 12 (Cloud Security Architecture) ({SEC:12}).
+- *Cloud and Network Architecture Handbook*, Chapter 11 (Connectivity Patterns) and Chapter 13 (DNS,
+  CDN and Edge): connectivity and edge designs for solutions.
 - *Enterprise Architecture Handbook*, Chapter 14 (Cloud and Platform Strategy) ({EA:14}), Section
   14.2 on landing zones.
 - [NIST SP 800-207]{source=nist-sp-800-207}, *Zero Trust Architecture*: application access by
