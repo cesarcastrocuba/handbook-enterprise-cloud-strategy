@@ -564,15 +564,17 @@ core system.
 | Workload type | Applications | Target place | Notes |
 | :--- | :--- | :--- | :--- |
 | Customer-facing digital services | 41 | Public cloud, two EU regions | Content delivery and protection in front |
-| Core business systems | 23 | 9 SaaS, 11 public cloud, 3 colocation until upgrade | ERP stays in colocation until year 3 |
+| Core business systems | 23 | 9 SaaS, 11 public cloud, 3 colocation until ERP retirement | ERP stays in colocation until its retirement in year 3 |
 | Data and analytics | 19 | Public cloud next to the data platform | Online analytics joins the primary provider in year 2 |
 | Store and warehouse systems | 12 | Edge for till, stock and scanning; 5 move to cloud | Autonomy test decided |
 | Internal and supporting | 55 | 18 SaaS, 29 public cloud, 8 retired | Retirements found in discovery |
 
 **Decisions.** Retirement and SaaS removed 35 applications from the hosting plan. The ERP and two
-warehouse systems went to colocation until the ERP upgrade planned for year 3. Licence and vendor
-support rules made a move before the upgrade costly. Five store applications, such as store
-reporting, moved to the cloud after failing the autonomy test.
+warehouse systems went to colocation until the ERP's retirement in year 3. The *Enterprise
+Architecture Handbook*, Chapter 19 (Enterprise Transformation and Modernization) ({EA:19}), retires
+it in three slices. Licence and vendor support rules made a cloud move before that retirement
+costly. Five store applications, such as store reporting, moved to the cloud after failing the
+autonomy test.
 
 ![Figure 5.6 — Placing 150 applications: filters, then defaults, then exceptions. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch05-placing.png){#fig-5-6 width="55%"}
 

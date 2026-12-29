@@ -330,8 +330,8 @@ timeline rarely fits a data centre exit, which is why many exits keep the legacy
 colocation for a while.
 
 **Example.** The retailer had no mainframe. Its large legacy platform was the ERP, heavily
-customized and due for a major upgrade in year 3. It stayed in colocation until the upgrade, with
-new APIs for the systems that moved to the cloud.
+customized and due for retirement in year 3 ({EA:19}). It stayed in colocation until then, with new
+APIs for the systems that moved to the cloud.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Legacy in the critical path. A programme plans to rebuild the mainframe within the data centre exit.
