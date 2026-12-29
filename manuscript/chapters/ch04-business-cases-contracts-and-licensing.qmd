@@ -116,7 +116,22 @@ Mitigations for each.
 **Why it is needed.** Boards approve cases they understand. Showing which assumptions matter, and
 what happens if they are wrong, builds trust and protects the team when reality differs.
 
-### 4.1.6 Tracking the Case
+### 4.1.6 Financial Measures
+
+**Definition.** Financial measures express the business case in the terms that finance uses to
+compare investments.
+
+**Purpose.** They let the cloud case compete fairly with other uses of capital.
+
+**What it includes.** Net present value and payback period over five years, at the enterprise's
+discount rate. Capital and operating expenditure, and how each is reported. Write-offs of hardware
+and data centre assets retired early. Currency exposure where prices are set in another currency.
+The effect of commitments on cash flow.
+
+**Why it is needed.** A case that saves money on a yearly view can destroy value once timing,
+write-offs and currency are counted. Finance trusts a case it can recompute.
+
+### 4.1.7 Tracking the Case
 
 **Definition.** Tracking the case compares actual costs and benefits with the approved business case
 during and after the programme.
@@ -157,7 +172,7 @@ Decide how to justify a data centre exit to the board.
 Cloud providers reward commitment with lower prices. This section explains the kinds of commitment
 and how to use them without losing flexibility.
 
-![Figure 4.2 — Kinds of commitment from narrow to broad, and the trade-off between discount and flexibility](../../assets/diagrams/rendered/ch04-commit.png){#fig-4-2 width="56%"}
+![Figure 4.2 — Kinds of commitment from narrow to broad, and the trade-off between discount and flexibility](../../assets/diagrams/rendered/ch04-commit.png){#fig-4-2 width="29%"}
 
 ### 4.2.1 Reservations and Savings Plans
 
@@ -322,8 +337,10 @@ data export, assistance and charges.
 services continue. Assistance with migration, paid or included. Deletion of data after exit, with
 confirmation. Under the [Data Act]{source=eu-regulation-2023-2854}, providers of data processing
 services must allow switching with at most two months' notice. They must support a transition period
-and may charge no switching fees from 12 January 2027. The Digital Operational Resilience Act
-requires exit strategies for ICT services supporting critical functions of financial entities.
+and may charge no switching fees from 12 January 2027. Until then, they may charge only reduced fees
+that do not exceed their direct costs. Some obligations do not apply to custom-built services or to
+services offered for testing and evaluation. The Digital Operational Resilience Act requires exit
+strategies for ICT services supporting critical functions of financial entities.
 
 **Why it is needed.** Exit clauses cost nothing to sign and much to lack. Recent law strengthens
 them in the EU, but an enterprise still needs its own exit plan (Chapter 18) to use them.
@@ -530,7 +547,9 @@ arising from model outputs, such as copyright claims.
 
 **What it includes.** Copyright indemnities offered by some providers for outputs, with conditions
 such as using content filters. Exclusions for modified models or misuse. Liability caps. Terms for
-open-weight models, which usually offer no indemnity.
+open-weight models, which usually offer no indemnity. Documentation duties of general-purpose model
+providers under the [AI Act]{source=eu-regulation-2024-1689}, which apply since August 2025, as an
+input to due diligence ({AIG:18}).
 
 **Why it is needed.** Legal risk around generated content is still evolving. Indemnities reduce it
 but come with conditions that architecture and operations must meet.
@@ -573,9 +592,11 @@ Decide the main channel for model access.
 ## 4.6 Worked Example — A Three-Year Commitment without Lock-In {#sec-three-year-commitment}
 
 **Context and constraints.** After the provider selection (Chapter 3), the retailer had to sign a
-new agreement with its primary provider. Spend was about 11 million euros a year and the forecast
-rose to about 19 million in year 3. The migration plan had three more waves. The board wanted the
-discount but feared a commitment that would make the exit plans of Chapter 18 impossible to use.
+new agreement with its primary provider. Cloud spend was about 11 million euros a year, of which
+about 8.5 million fell under the primary agreement. The rest went to the second provider and to
+purchases outside the agreement. The forecast rose to about 19 million in year 3. The migration plan
+had three more waves. The board wanted the discount but feared a commitment that would make the exit
+plans of Chapter 18 impossible to use.
 
 **Approach.** Finance, procurement, legal and the head of cloud platform built three commitment
 options from the migration forecast, with sensitivity to a six-month delay.
@@ -587,12 +608,12 @@ options from the migration forecast, with sensitivity to a six-month delay.
 | No commitment | None | None | Nil |
 
 **Decision.** The retailer committed about 38 million euros over three years, with yearly minimums
-rising from 10 to 14 million. Unused amounts could move to the next year once, and marketplace
-purchases could count for up to a fifth of the total. The commitment would be released in part if
-the provider retired a service the retailer used or changed data location terms. Exit assistance and
-data export terms were attached as a schedule.
+of 10, 13 and 15 million. Unused amounts could move to the next year once, and marketplace purchases
+could count for up to a fifth of the total. The commitment would be released in part if the provider
+retired a service the retailer used or changed data location terms. Exit assistance and data export
+terms were attached as a schedule.
 
-![Figure 4.6 — Sizing the commitment: the confident minimum, and the licence surprise found before migration. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch04-commit.png){#fig-4-6 width="56%"}
+![Figure 4.6 — Sizing the commitment: the confident minimum, the licence check before migration, and the year-1 shortfall. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch04-commit6.png){#fig-4-6 width="59%"}
 
 **Licences.** The commitment model at first assumed that the two largest database clusters would
 move to standard instances. A licence review found that this would double their licence cost, about
@@ -600,9 +621,9 @@ move to standard instances. A licence review found that this would double their 
 dedicated hosts with existing licences, the other was replatformed to a managed open-source database
 in wave three.
 
-**Failure scenario.** Wave three slipped by five months (Chapter 3). In year 1 the retailer used
-about 9.1 million euros against a minimum of 10 million. The carry-over clause moved the gap to year
-2, and no money was lost.
+**Failure scenario.** Wave three slipped by five months, because the new store network was late
+(Chapters 9 and 11). In year 1 the retailer used about 9.1 million euros against a minimum of 10
+million. The carry-over clause moved the gap to year 2, and no money was lost.
 
 **Outcome.** The effective discount was about two points lower than with the full commitment. The
 retailer kept the right to use its exit plans and paid no penalty when the plan slipped. The

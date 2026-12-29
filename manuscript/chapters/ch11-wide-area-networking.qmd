@@ -546,7 +546,7 @@ Payment paths were designed with the deputy CISO and the payment card compliance
 | Transport | Fibre or broadband (100-500 Mbit/s) plus 5G cellular backup; two fixed links in the 12 largest stores |
 | Overlay | SD-WAN, co-managed: provider runs platform, retailer owns policy |
 | Breakout | Local, through security service edge for web and SaaS; payment to processors by defined paths |
-| Hubs | Colocation site and SD-WAN gateways in two cloud regions |
+| Hubs | Colocation hubs, two metros by month 24 (Chapter 12), and SD-WAN gateways in two cloud regions |
 | Resilience | Network equipment on UPS; offline card limits set per country; monthly failover tests |
 
 **Rollout.** The 40 acquired stores moved first in year 1, then 60 stores early for wave 3 (Chapter

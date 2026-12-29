@@ -614,9 +614,10 @@ later decision on the recovery vault.
 
 **Failure scenario.** The commitment was sized to the migration plan, which assumed waves two and
 three would finish in year 1. Wave three slipped by five months because of the store network work
-(Chapter 11). Without a clause to move unused commitment into the next year, about 1.4 million euros
-would have been lost. The negotiators had insisted on that clause only because a proof of concept
-had already taken two weeks longer than planned.
+(Chapter 11). Year 1 use fell about 0.9 million euros short of the minimum, as Chapter 4 describes.
+Without a clause to move unused commitment into the next year, that amount would have been lost. The
+negotiators had insisted on that clause only because a proof of concept had already taken two weeks
+longer than planned.
 
 **Outcome.** The selection took 14 weeks and cost about 380,000 euros in internal time and advice.
 The board accepted the result with the exit plans of Chapter 18 as a condition. The next selection

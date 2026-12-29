@@ -1,5 +1,5 @@
 {
-  "commit": "0b54c74ce0cd553a44ffb9f2b78f1bfd6b3e4539",
+  "commit": "be6b10042e9861b48a028d5936b31342292f863b",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "alkira": {
@@ -92,6 +92,13 @@
       "name": "AWS European Sovereign Cloud",
       "status": "active",
       "url": "https://aws.amazon.com/compliance/europe-digital-sovereignty/"
+    },
+    "aws-interconnect-multicloud": {
+      "category": "provider-cross-cloud-interconnects",
+      "licence": "proprietary service",
+      "name": "AWS Interconnect – multicloud",
+      "status": "active",
+      "url": "https://aws.amazon.com/interconnect/multicloud/"
     },
     "aws-outposts": {
       "category": "provider-stacks-on-premises",
@@ -681,6 +688,13 @@
       "status": "active",
       "url": "https://www.oracle.com/cloud/"
     },
+    "oracle-interconnect-azure": {
+      "category": "provider-cross-cloud-interconnects",
+      "licence": "proprietary service",
+      "name": "Oracle Interconnect for Microsoft Azure",
+      "status": "active",
+      "url": "https://docs.oracle.com/en-us/iaas/Content/Network/Concepts/azure.htm"
+    },
     "ovhcloud": {
       "category": "regional-and-european-providers",
       "licence": "proprietary service",
@@ -982,6 +996,19 @@
       "label": "Delegated Regulation (EU) 2024/1364",
       "url": "https://eur-lex.europa.eu/eli/reg_del/2024/1364/oj",
       "year": 2024
+    },
+    "eu-regulation-2024-1689": {
+      "aliases": [
+        "EU AI Act",
+        "Artificial Intelligence Act",
+        "Regulation (EU) 2024/1689"
+      ],
+      "citation": "Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI).",
+      "kind": "law",
+      "label": "AI Act",
+      "status": "current",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      "year": 2026
     },
     "european-commission-2026-proposal-cloud-ai": {
       "aliases": [

@@ -1,3 +1,3 @@
 digraph G { rankdir=LR;
- rankdir=TB; u [label="Users and\npartners"]; v [label="VPN: access\nto networks"]; z [class="focal", label="Zero trust access:\nper application"]; a [label="Applications in\ncloud and hubs"]; u -> v [style=dashed]; v -> a [style=dashed]; u -> z; z -> a;
+ rankdir=TB; u [label="Users and\npartners"]; v [label="VPN: access\nto networks"]; z [class="focal", label="Zero trust access:\nper application"]; a [label="Applications in\ncloud and hubs"]; u -> v [style=dotted]; v -> a [style=dotted]; u -> z; z -> a;
 }

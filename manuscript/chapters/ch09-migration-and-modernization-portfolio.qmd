@@ -157,7 +157,7 @@ Decide the default disposition for stable internal applications under deadline.
 A migration moves applications in groups called waves. This section covers how to form and order
 them.
 
-![Figure 9.2 — Forming waves from dependency groups and ordering them by risk and deadline](../../assets/diagrams/rendered/ch09-waves.png){#fig-9-2 width="45%"}
+![Figure 9.2 — Forming waves from dependency groups and ordering them by risk and deadline](../../assets/diagrams/rendered/ch09-waves.png){#fig-9-2 width="65%"}
 
 ### 9.2.1 Dependency Groups
 
@@ -569,7 +569,7 @@ three more waves, each containing one difficult group, and a parallel track for 
 problems in the middle of the programme. The ERP move to colocation was designed in month 3, though
 it moved in wave 4. Every rehosted application got a modernization review date within 18 months.
 
-![Figure 9.6 — Waves two to four: one hard group per wave, with the store network dependency. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch09-waves.png){#fig-9-6 width="45%"}
+![Figure 9.6 — Waves two to four: one hard group per wave, with the store network dependency. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch09-waves6.png){#fig-9-6 width="45%"}
 
 **Failure scenario.** Wave 3 moved store-facing services whose traffic would come from stores over
 the new WAN. The SD-WAN rollout (Chapter 11) was five months late. Moving the services without it

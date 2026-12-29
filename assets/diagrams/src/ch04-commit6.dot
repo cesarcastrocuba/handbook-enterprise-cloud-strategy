@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; f [label="Forecast: 11 to 19\nmillion euros a year"]; c [class="focal", label="Commit 80 %:\n~38 million euros\nover three years"]; l [label="Licence check:\ndedicated hosts and\none managed database"]; w [label="Wave 3 late:\n9.1 used against\n10 million minimum"]; x [label="Fix: carry-over\nclause moves the\ngap to year 2"]; f -> c; c -> l; c -> w [style=dashed]; w -> x [style=dashed];
+}

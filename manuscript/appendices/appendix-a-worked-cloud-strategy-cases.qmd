@@ -71,7 +71,7 @@ year, staff excluded.
 | Infrastructure contracts | 63, about 34 million euros a year; 7 tier 1 providers | 2, 18 |
 | Important business services | Six; tolerances from 2 hours (store sales) to 24 hours (replenishment); online ordering 4 hours | 1, 19 |
 | Provider selection | 14 weeks; effective rates about 22 % lower; incumbent kept | 3 |
-| Cloud commitment | About 38 million euros over three years; yearly minimums 10 to 14 million; carry-over once | 4 |
+| Cloud commitment | About 38 million euros over three years; yearly minimums of 10, 13 and 15 million; carry-over once | 4 |
 | Placement of 150 applications | 105 public cloud, 27 SaaS, 7 edge, 3 colocation, 8 retired | 5 |
 | Primary data centre | Built 2009; PUE 1.9; closed in month 30; about 6.8 million euros a year of facility costs stopped | 6 |
 | Virtualization | Renewal 2.7 times; about 1.8 million euros paid over three years instead of 5.7 | 7 |

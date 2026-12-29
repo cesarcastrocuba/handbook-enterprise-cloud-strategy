@@ -139,14 +139,14 @@ not protect against.
 
 ### 19.2.1 Zones
 
-**Definition.** Availability zones are separate data centres within a region, with independent
-power, cooling and network.
+**Definition.** Availability zones are separate groups of one or more data centres within a region,
+with independent power, cooling and network.
 
 **Purpose.** They protect against the most common infrastructure failures.
 
 **What it includes.** Workloads spread across two or three zones. Load balancing across zones.
-Databases with synchronous replication across zones. Zone failures happen several times a year
-across a provider's regions.
+Databases with synchronous replication across zones. Across a provider's many regions, zone failures
+are not rare events.
 
 **Why it is needed.** Multi-zone design is the baseline for any production service. It is cheap and
 handles most failures automatically.
@@ -193,7 +193,21 @@ them.
 **Why it is needed.** Provider-wide failure is unlikely, but its impact on a concentrated estate is
 extreme. Offline modes buy hours; exit plans buy weeks.
 
-### 19.2.5 Learning from Provider Incidents
+### 19.2.5 Recovery Capacity and Quotas
+
+**Definition.** Recovery capacity is the compute, quota and network capacity that a recovery region
+must provide when workloads fail over to it.
+
+**Purpose.** It ensures that a failover finds room to run.
+
+**What it includes.** Quotas in the recovery region sized for tier 1 at peak. Capacity reservations
+for scarce instance types and accelerators. Interconnect and transit capacity for the shifted
+traffic. Tests that start services at full size, not only a token instance.
+
+**Why it is needed.** In a regional outage, many customers fail over to the same neighbouring
+regions at once. Quotas and capacity reserved in advance turn a recovery plan into a recovery.
+
+### 19.2.6 Learning from Provider Incidents
 
 **Definition.** Learning from provider incidents reviews public post-incident reports and the
 enterprise's own experience to improve designs.
@@ -241,7 +255,7 @@ backups that attackers can reach.
 
 **What it includes.** Attackers gain administrative access and target backups first. Replication
 copies encryption to the second region. Recovery requires clean copies and clean infrastructure.
-Recovery times measured in days, not hours.
+Recovery times often measured in days, not hours.
 
 **Why it is needed.** Designs for infrastructure failure assume the infrastructure is honest.
 Destructive attacks break that assumption, so recovery must be designed separately.
@@ -289,7 +303,22 @@ rest. Defined with business owners ({SEC:21}).
 **Why it is needed.** Recovering everything at once is impossible after a destructive attack. A
 defined minimum focuses effort on what keeps the business alive.
 
-### 19.3.5 Recovery for Sites and Edge
+### 19.3.5 Tolerances for Destructive Attacks
+
+**Definition.** Tolerances for destructive attacks state how the impact tolerances apply when
+recovery must start from clean copies.
+
+**Purpose.** They keep promises to the business honest for the worst scenario.
+
+**What it includes.** Recovery from the vault in about a day, far beyond a 2- or 4-hour tolerance.
+Manual and offline modes that bridge the gap, such as offline tills and paper picking lists. A
+recovery order taken from the minimum viable company. Explicit acceptance by the board of the longer
+scenario ({SEC:21}).
+
+**Why it is needed.** Tolerances set for outages cannot be met after a destructive attack. Stating
+the gap and how the business bridges it avoids false comfort.
+
+### 19.3.6 Recovery for Sites and Edge
 
 **Definition.** Recovery for sites and edge restores store, warehouse and office infrastructure
 after an attack or failure.
@@ -369,7 +398,22 @@ teams.
 **Why it is needed.** A warehouse stop affects many stores within a day. Its continuity deserves
 more than a store's.
 
-### 19.4.4 Communication and Coordination
+### 19.4.4 SaaS and Third-Party Dependencies
+
+**Definition.** SaaS and third-party dependencies are services the enterprise relies on but does not
+run. Examples are software as a service, DNS, content delivery and payment processing.
+
+**Purpose.** They extend the resilience strategy beyond the estate the enterprise operates.
+
+**What it includes.** Tier assigned to each SaaS application and external service. Backups or
+exports of SaaS data held outside the provider. Second DNS and content delivery options for
+customer-facing services. Fallbacks for the payment processor, such as offline card limits. Provider
+outage history and contract terms (Chapter 18).
+
+**Why it is needed.** The 27 SaaS applications and the web shop's external services can stop the
+business as surely as a region outage. They need tiers, exports and fallbacks too.
+
+### 19.4.5 Communication and Coordination
 
 **Definition.** Communication and coordination inform staff, customers and partners during
 incidents, and organize the response.
@@ -382,7 +426,7 @@ Templates for messages. Status pages. Coordination with providers and carriers.
 **Why it is needed.** During large incidents, the enterprise's own email and chat may be down.
 Communication plans must not depend on them.
 
-### 19.4.5 Supplier Continuity
+### 19.4.6 Supplier Continuity
 
 **Definition.** Supplier continuity ensures that providers and carriers can support the enterprise
 during their own and the enterprise's incidents.
@@ -530,14 +574,17 @@ replenishment ran with a delay of six hours, within its 24-hour tolerance.
 
 ![Figure 19.6 — The Saturday region outage: failover within tolerance, with the stores' offline limit exceeded. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch19-outage.png){#fig-19-6 width="59%"}
 
-**Failure scenario.** Stores ran offline for 3 hours 20 minutes, beyond their 2-hour design. Price
-data for the afternoon was cached (Chapter 8), but offline card limits had been set for short
-outages. The payment team raised them under pressure, accepting some fraud risk. The review set the
-store offline design to 4 hours and the failover trigger to 30 minutes without a provider estimate.
+**Failure scenario.** Stores ran offline for 3 hours 20 minutes, beyond their 2-hour offline design.
+The store sales service stayed within its tolerance only because tills kept selling offline; the
+design limit, not the tolerance, was breached. Price data for the afternoon was cached (Chapter 8),
+but offline card limits had been set for short outages. The payment team raised them under pressure,
+accepting some fraud risk. The review set the store offline design to 4 hours and the failover
+trigger to 30 minutes without a provider estimate.
 
 **Outcome.** Online ordering recovered in 2 hours 50 minutes, within its 4-hour tolerance. Store
 sales continued offline, with an estimated loss of about 3 % of the day's store revenue from
-customers who left. The board report praised the failover and funded the longer offline design.
+customers who left. The board report praised the failover, recorded that the offline design had been
+exceeded, and funded the longer offline design. The 2-hour tolerance for store sales was kept.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Infrastructure Resilience Strategy"}
 - [ ] Important business services have impact tolerances set by business owners.

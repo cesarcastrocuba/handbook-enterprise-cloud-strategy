@@ -37,6 +37,8 @@ handbooks, with their sites and licences.
 - Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.
 - Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA).
 - Regulation (EU) 2023/2854. *Data Act*. 2023.
+- Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial
+  Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI).
 - Storment, J.R. and Fuller, M. *Cloud FinOps*. O'Reilly Media, 2nd edition, 2023.
 
 <!-- /library -->

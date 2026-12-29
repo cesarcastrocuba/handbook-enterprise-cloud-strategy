@@ -68,6 +68,7 @@ the next edition. The full citations are in the References.
 
 | Standard or law | Title or subject | Chapters |
 | :--- | :--- | :--- |
+| [AI Act]{source=eu-regulation-2024-1689} | Harmonised rules on artificial intelligence, as amended in 2026 | 4 |
 | [Regulation (EU) 2016/679]{source=eu-regulation-2016-679} | Regulation (EU) 2016/679 (General Data Protection Regulation). 2016. | 4, 5, 17 |
 | [Directive (EU) 2022/2555]{source=eu-directive-2022-2555} | Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the Union (NIS2). | 2, 17 |
 | [Regulation (EU) 2022/2554]{source=eu-regulation-2022-2554} | Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA). | 2, 17, 18 |

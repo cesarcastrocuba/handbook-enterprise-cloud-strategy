@@ -32,7 +32,7 @@ are timed with the network roadmap.
 
 Carriers supply the links that connect sites and hubs. This section covers how to buy from them.
 
-![Figure 14.1 — Carrier sourcing models for many sites](../../assets/diagrams/rendered/ch14-carriers.png){#fig-14-1 width="45%"}
+![Figure 14.1 — Carrier sourcing models for many sites](../../assets/diagrams/rendered/ch14-carriers.png){#fig-14-1 width="52%"}
 
 ### 14.1.1 What Carriers Supply
 
@@ -543,7 +543,7 @@ country, cellular backup across all countries, and the managed SD-WAN service.
 time to repair of eight hours for store links, and exit assistance. The retailer kept its source of
 truth, address plan and SD-WAN policy.
 
-![Figure 14.6 — Choosing carriers: three lots, and the lead time problem found in two countries. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch14-carriers.png){#fig-14-6 width="45%"}
+![Figure 14.6 — Choosing carriers: three lots, and the lead time problem found in two countries. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch14-carriers6.png){#fig-14-6 width="45%"}
 
 **Failure scenario.** In two countries, fibre lead times for 31 stores exceeded 90 days, which would
 have missed the old contract's end. The cellular SIMs, chosen as backup, ran as primary links in
