@@ -530,9 +530,9 @@ Decide how replacement of failed store nodes is handled.
 ## 8.6 Worked Example — A Standard Kit for 220 Stores {#sec-standard-kit-220-stores}
 
 **Context and constraints.** In year 0 the retailer's 220 stores ran 260 servers of seven models,
-three of them out of support. Store systems had caused 9 of the 14 exceptions to the "cloud by
-default" principle (Chapter 1). Stores had to sell for 2 hours without the network. The managed
-service provider made about 310 field visits a month.
+three of them out of support. Store systems would have caused 9 of the 14 exceptions to the "cloud
+by default" principle, until the edge principle of year 0 (Chapter 1). Stores had to sell for 2
+hours without the network. The managed service provider made about 310 field visits a month.
 
 **Approach.** The edge platform team, store operations and the network lead designed one kit. Only
 till back end, local stock and prices, label printing and handheld scanning stayed at the edge
@@ -558,8 +558,8 @@ sold for 90 minutes at prices that no longer matched the shelf labels. The kit w
 scheduled prices for 72 hours ahead.
 
 **Outcome.** After rollout, store server models fell from seven to one, and field visits from about
-310 to about 90 a month. Store exceptions to the cloud principle fell to two, which led to the edge
-principle added to the strategy (Chapter 1). Edge cost per store fell by about a quarter.
+310 to about 90 a month. No store system needed an exception to the cloud principle, as the edge
+principle added to the strategy foresaw (Chapter 1). Edge cost per store fell by about a quarter.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Edge, Stores and Workplace Infrastructure"}
 - [ ] Each edge workload meets at least one reason: autonomy, latency, bandwidth or local rules.

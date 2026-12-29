@@ -6,7 +6,7 @@
 | Subtitle | Providers, Estates and Networks |
 | Author | Franz César Castro Cuba |
 | Approver and maintainer | Franz César Castro Cuba |
-| Version | 1.0.0 |
+| Version | 1.0.1 |
 | Status | Released |
 | Date | December 2026 |
 | Language | English |
@@ -21,6 +21,7 @@
 
 | Version | Date | Summary of changes |
 | :--- | :--- | :--- |
+| 1.0.1 | December 2026 | Corrections from the worked cases: the edge principle is added in year 0 before the strategy is approved (Chapters 1, 5 and 8); discovery covered two of the three data centre halls (Chapter 2); the legacy ERP is retired in year 3, not upgraded (Chapters 5 and 9). Cross-book links locked to the current editions. |
 | 1.0.0 | December 2026 | First edition: front matter, Chapters 1–23 in five parts, Conclusions, Appendices A–H and References, written to the standard handbook profile with the omnichannel retailer reference scenario |
 
 : Version history
