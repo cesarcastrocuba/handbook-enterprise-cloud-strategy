@@ -110,7 +110,7 @@ business service.
 **Why it is needed.** Resilience bought without cost visibility either overspends on minor services
 or underspends on important ones. Costs per tier support honest trade-offs.
 
-**Example.** The retailer's six important business services had tolerances of 2 to 24 hours. Its 23
+**Example.** The retailer's six important business services had tolerances of 2 to 72 hours. Its 23
 important-service applications were tier 1; identity, the transit hubs, DNS and key management were
 tier 0.
 
