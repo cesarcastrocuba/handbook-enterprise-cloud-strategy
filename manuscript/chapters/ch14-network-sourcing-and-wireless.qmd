@@ -32,7 +32,7 @@ are timed with the network roadmap.
 
 Carriers supply the links that connect sites and hubs. This section covers how to buy from them.
 
-![Figure 14.1 — Carrier sourcing models for many sites](../../assets/diagrams/rendered/ch14-carriers.png){#fig-14-1 width="100%"}
+![Figure 14.1 — Carrier sourcing models for many sites](../../assets/diagrams/rendered/ch14-carriers.png){#fig-14-1 width="45%"}
 
 ### 14.1.1 What Carriers Supply
 
@@ -129,7 +129,7 @@ Decide how to source store links across nine countries.
 Many enterprises buy network operation as a service. This section covers the models and what to
 keep.
 
-![Figure 14.2 — Responsibility split in network sourcing models](../../assets/diagrams/rendered/ch14-naas.png){#fig-14-2 width="100%"}
+![Figure 14.2 — Responsibility split in network sourcing models](../../assets/diagrams/rendered/ch14-naas.png){#fig-14-2 width="30%"}
 
 ### 14.2.1 Managed Network Services
 
@@ -237,7 +237,7 @@ Decide the sourcing model for store networks.
 
 Wireless is the main access network in most sites. This section covers its design and lifecycle.
 
-![Figure 14.3 — Designing Wi-Fi from devices and coverage needs](../../assets/diagrams/rendered/ch14-wifi.png){#fig-14-3 width="100%"}
+![Figure 14.3 — Designing Wi-Fi from devices and coverage needs](../../assets/diagrams/rendered/ch14-wifi.png){#fig-14-3 width="53%"}
 
 ### 14.3.1 Wi-Fi Needs by Site Type
 
@@ -334,7 +334,7 @@ Decide when to refresh store Wi-Fi.
 Private 4G and 5G networks offer an alternative to Wi-Fi for some sites. This section covers when
 they fit.
 
-![Figure 14.4 — Private cellular network components](../../assets/diagrams/rendered/ch14-p5g.png){#fig-14-4 width="100%"}
+![Figure 14.4 — Private cellular network components](../../assets/diagrams/rendered/ch14-p5g.png){#fig-14-4 width="47%"}
 
 ### 14.4.1 What Private Cellular Offers
 
@@ -437,7 +437,7 @@ Decide the wireless technology for a large warehouse with robots.
 
 Network suppliers deliver most of the network's quality. This section covers how to measure them.
 
-![Figure 14.5 — Supplier measures from delivery to experience](../../assets/diagrams/rendered/ch14-msup.png){#fig-14-5 width="100%"}
+![Figure 14.5 — Supplier measures from delivery to experience](../../assets/diagrams/rendered/ch14-msup.png){#fig-14-5 width="85%"}
 
 ### 14.5.1 Delivery Measures
 
@@ -543,7 +543,7 @@ country, cellular backup across all countries, and the managed SD-WAN service.
 time to repair of eight hours for store links, and exit assistance. The retailer kept its source of
 truth, address plan and SD-WAN policy.
 
-![Figure 14.6 — Choosing carriers: three lots, and the lead time problem found in two countries. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch14-carriers.png){#fig-14-6 width="100%"}
+![Figure 14.6 — Choosing carriers: three lots, and the lead time problem found in two countries. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch14-carriers.png){#fig-14-6 width="45%"}
 
 **Failure scenario.** In two countries, fibre lead times for 31 stores exceeded 90 days, which would
 have missed the old contract's end. The cellular SIMs, chosen as backup, ran as primary links in

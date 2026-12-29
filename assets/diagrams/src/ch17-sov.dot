@@ -1,3 +1,3 @@
 digraph G { rankdir=LR;
- rankdir=TB; q [label="Board question"]; a [label="Access: keys,
+ rankdir=TB; q [label="Board question"]; a [label="Access: keys,\ncontracts"]; c [label="Continuity: exit\nplans, restore tests"]; l [class="focal", label="Levels: 128 / 19 / 3"]; k [label="Key service in\nprovider region only"]; x [label="Fix: keys held in\nexternal key manager"]; q -> a; q -> c; a -> l; c -> l; a -> k [style=dashed]; k -> x [style=dashed];
 }

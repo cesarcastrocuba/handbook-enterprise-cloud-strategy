@@ -54,7 +54,7 @@ not open a pull request.
 
 ## 5. Write the manuscript
 
-1. The first chapter is `manuscript/chapters/ch01-enterprise-ai-foundations.qmd`.
+1. The first chapter is `manuscript/chapters/ch01-cloud-and-infrastructure-strategy-foundations.qmd`.
 2. Add one file per chapter under `manuscript/chapters/` and list every file exactly once in
    `manuscript/book.yml`, under `chapters`, `appendices` or `back`.
 3. Keep `book.yaml` `status` at `draft` while you write. The descriptor, reading order and

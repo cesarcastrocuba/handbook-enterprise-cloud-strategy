@@ -34,7 +34,7 @@ copied.
 A disposition states what happens to an application in the migration. This section describes the
 common set and how to choose among them.
 
-![Figure 9.1 — The dispositions ordered by how much the application changes](../../assets/diagrams/rendered/ch09-rs.png){#fig-9-1 width="100%"}
+![Figure 9.1 — The dispositions ordered by how much the application changes](../../assets/diagrams/rendered/ch09-rs.png){#fig-9-1 width="51%"}
 
 ### 9.1.1 The Seven Dispositions
 
@@ -47,9 +47,10 @@ and repurchase, each a way of treating an application in a migration.
 now, with a review date. Rehost: move servers as they are to cloud instances. Relocate: move a
 virtualized estate to a cloud-hosted version of the same platform. Replatform: change some platform
 parts, such as moving a database to a managed service. Refactor: rebuild the application around
-cloud services. Repurchase: replace with SaaS. The cloud adoption frameworks of
-[AWS]{source=aws-cloud-adoption-framework}, [Microsoft]{source=microsoft-cloud-adoption-framework}
-and [Google]{source=google-cloud-adoption-framework} use similar sets.
+cloud services. Repurchase: replace with SaaS. The [AWS Cloud Adoption
+Framework]{source=aws-cloud-adoption-framework}, [Microsoft Cloud Adoption
+Framework]{source=microsoft-cloud-adoption-framework} and [Google Cloud Adoption
+Framework]{source=google-cloud-adoption-framework} use similar sets.
 
 **Why it is needed.** A shared vocabulary lets architects, owners and finance discuss hundreds of
 applications quickly. Each disposition has typical costs, risks and durations that feed the plan.
@@ -156,7 +157,7 @@ Decide the default disposition for stable internal applications under deadline.
 A migration moves applications in groups called waves. This section covers how to form and order
 them.
 
-![Figure 9.2 — Forming waves from dependency groups and ordering them by risk and deadline](../../assets/diagrams/rendered/ch09-waves.png){#fig-9-2 width="100%"}
+![Figure 9.2 — Forming waves from dependency groups and ordering them by risk and deadline](../../assets/diagrams/rendered/ch09-waves.png){#fig-9-2 width="45%"}
 
 ### 9.2.1 Dependency Groups
 
@@ -256,7 +257,7 @@ Decide how to order the waves of a data centre exit.
 
 Some platforms are too large or too specific for standard migration. This section covers them.
 
-![Figure 9.3 — Options for a mainframe or large legacy platform](../../assets/diagrams/rendered/ch09-legacy.png){#fig-9-3 width="100%"}
+![Figure 9.3 — Options for a mainframe or large legacy platform](../../assets/diagrams/rendered/ch09-legacy.png){#fig-9-3 width="81%"}
 
 ### 9.3.1 What Makes a Platform Large Legacy
 
@@ -353,7 +354,7 @@ Decide what to do with a large legacy platform during a data centre exit.
 A large migration is run like a factory: standard steps, specialized teams and tools. This section
 describes how.
 
-![Figure 9.4 — A migration factory: standard steps with teams specialized by step](../../assets/diagrams/rendered/ch09-factory.png){#fig-9-4 width="100%"}
+![Figure 9.4 — A migration factory: standard steps with teams specialized by step](../../assets/diagrams/rendered/ch09-factory.png){#fig-9-4 width="98%"}
 
 ### 9.4.1 The Factory Model
 
@@ -458,7 +459,7 @@ Decide how to staff the migration factory.
 Migration programmes are measured by many numbers. This section names the ones that show real
 progress.
 
-![Figure 9.5 — Measures from activity to outcome](../../assets/diagrams/rendered/ch09-measure.png){#fig-9-5 width="100%"}
+![Figure 9.5 — Measures from activity to outcome](../../assets/diagrams/rendered/ch09-measure.png){#fig-9-5 width="23%"}
 
 ### 9.5.1 Throughput
 
@@ -568,7 +569,7 @@ three more waves, each containing one difficult group, and a parallel track for 
 problems in the middle of the programme. The ERP move to colocation was designed in month 3, though
 it moved in wave 4. Every rehosted application got a modernization review date within 18 months.
 
-![Figure 9.6 — Waves two to four: one hard group per wave, with the store network dependency. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch09-waves.png){#fig-9-6 width="100%"}
+![Figure 9.6 — Waves two to four: one hard group per wave, with the store network dependency. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch09-waves.png){#fig-9-6 width="45%"}
 
 **Failure scenario.** Wave 3 moved store-facing services whose traffic would come from stores over
 the new WAN. The SD-WAN rollout (Chapter 11) was five months late. Moving the services without it

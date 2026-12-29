@@ -34,7 +34,7 @@ with measured times.
 Resilience tiers group services by the protection they need. This section defines them and links
 them to business services.
 
-![Figure 19.1 — From business impact tolerances to resilience tiers and standard designs](../../assets/diagrams/rendered/ch19-tiers.png){#fig-19-1 width="100%"}
+![Figure 19.1 — From business impact tolerances to resilience tiers and standard designs](../../assets/diagrams/rendered/ch19-tiers.png){#fig-19-1 width="55%"}
 
 ### 19.1.1 Impact Tolerances and Recovery Objectives
 
@@ -135,7 +135,7 @@ Decide who sets recovery objectives for applications.
 Cloud resilience relies on zones and regions. This section covers how to use them and what they do
 not protect against.
 
-![Figure 19.2 — Failure domains: zone, region, provider and the protection each needs](../../assets/diagrams/rendered/ch19-zones.png){#fig-19-2 width="100%"}
+![Figure 19.2 — Failure domains: zone, region, provider and the protection each needs](../../assets/diagrams/rendered/ch19-zones.png){#fig-19-2 width="28%"}
 
 ### 19.2.1 Zones
 
@@ -230,7 +230,7 @@ Decide the regional design for tier 1 services.
 Destructive attacks require a different kind of resilience. This section covers isolated recovery at
 enterprise level.
 
-![Figure 19.3 — Isolated recovery: immutable copies in a separate domain, restored into a clean room](../../assets/diagrams/rendered/ch19-vault.png){#fig-19-3 width="100%"}
+![Figure 19.3 — Isolated recovery: immutable copies in a separate domain, restored into a clean room](../../assets/diagrams/rendered/ch19-vault.png){#fig-19-3 width="28%"}
 
 ### 19.3.1 Why Destructive Attacks Differ
 
@@ -327,7 +327,7 @@ Decide where the isolated recovery environment runs.
 
 Sites and networks need their own continuity plans. This section covers them.
 
-![Figure 19.4 — Continuity layers for sites: links, power, offline and manual procedures](../../assets/diagrams/rendered/ch19-sites.png){#fig-19-4 width="100%"}
+![Figure 19.4 — Continuity layers for sites: links, power, offline and manual procedures](../../assets/diagrams/rendered/ch19-sites.png){#fig-19-4 width="64%"}
 
 ### 19.4.1 Network Continuity
 
@@ -417,7 +417,7 @@ Decide how long stores must operate without central systems.
 
 Resilience is only real if tested. This section covers tests, measures and reporting.
 
-![Figure 19.5 — Resilience tests from components to the whole enterprise](../../assets/diagrams/rendered/ch19-prove.png){#fig-19-5 width="100%"}
+![Figure 19.5 — Resilience tests from components to the whole enterprise](../../assets/diagrams/rendered/ch19-prove.png){#fig-19-5 width="25%"}
 
 ### 19.5.1 Test Types
 
@@ -528,7 +528,7 @@ provider's status page gave no recovery estimate.
 Offline card limits were raised by the payment team for the afternoon after a risk decision. Store
 replenishment ran with a delay of six hours, within its 24-hour tolerance.
 
-![Figure 19.6 — The Saturday region outage: failover within tolerance, with the stores' offline limit exceeded. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch19-outage.png){#fig-19-6 width="100%"}
+![Figure 19.6 — The Saturday region outage: failover within tolerance, with the stores' offline limit exceeded. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch19-outage.png){#fig-19-6 width="59%"}
 
 **Failure scenario.** Stores ran offline for 3 hours 20 minutes, beyond their 2-hour design. Price
 data for the afternoon was cached (Chapter 8), but offline card limits had been set for short

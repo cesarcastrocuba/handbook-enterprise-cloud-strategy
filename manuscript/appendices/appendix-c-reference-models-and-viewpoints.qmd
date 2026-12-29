@@ -1,0 +1,108 @@
+# Appendix C — Reference Models and Viewpoints
+
+This appendix collects the models that the chapters use, in compact form. Each model is a way of
+looking at an infrastructure estate that has proved useful in decisions. None is a standard. Adapt
+the names to the enterprise, but keep the distinctions, because each distinction prevents a known
+mistake.
+
+## C.1 A Metamodel for Infrastructure Strategy
+
+| Element | Definition | Related to |
+| :--- | :--- | :--- |
+| Site | A place with infrastructure: data centre, colocation cage, store, warehouse, office | Hosts, network services |
+| Provider | An organization that sells infrastructure or services | Offers, contracts, exit plans |
+| Offer | One service or contract form of a provider | Workloads, sovereignty levels |
+| Account | A provider's unit of isolation and billing; also called subscription or project | Landing zone, workloads |
+| Host | A physical server, virtual machine, cloud instance or edge node | Site or account, owner |
+| Workload | An application or part of it, with its data and runtime | Placement, tier, level |
+| Network service | Connectivity offered to the enterprise: stores, clouds, internet, remote access, partners | Sites, suppliers |
+| Contract | The legal and commercial terms with a provider | Provider, commitment, exit |
+| Standard | An approved product, version, image or design | Catalogue, lifecycle |
+| Decision record | The reasons behind a strategic choice | All elements |
+
+: Metamodel for infrastructure strategy
+
+## C.2 Placement Options
+
+| Place | Fits best | Main risk | Chapter |
+| :--- | :--- | :--- | :--- |
+| Software as a service | Standard capabilities without differentiation | Fit, data access, exit | 5 |
+| Public cloud, managed services | Variable demand, fast change, managed data services | Concentration, cost discipline | 5, 18 |
+| Public cloud, infrastructure services | Lift-and-shift, licence constraints | Cost without modernization | 5, 9 |
+| Private cloud or hybrid stack | Steady demand, data or latency rules | Skills, scale, licences | 7 |
+| Colocation | Long-lived systems, hubs, regulated hardware | Capital, refresh | 6 |
+| Edge | Work that must continue without the network | Fleet management, physical security | 8 |
+
+: Placement options and their fit
+
+## C.3 Sourcing Postures
+
+| Posture | Description | When it fits |
+| :--- | :--- | :--- |
+| Single provider | One provider for nearly everything | Small estates, strong exit plans |
+| Primary provider with exit plans | One primary, others for specific needs | Most mid-size enterprises |
+| Multi-provider by workload | Each workload on the provider that fits it | Large estates with strong platform teams |
+| Active multi-cloud | The same workload across providers | Rare; very high resilience or regulatory needs |
+
+: Sourcing postures
+
+## C.4 Network Domains and Services
+
+| Domain | Typical owner | Main services | Chapter |
+| :--- | :--- | :--- | :--- |
+| Branch and store | Store technology or managed service provider | Store connectivity, Wi-Fi, backup links | 11, 14 |
+| Campus and office | Internal network team | Wired and wireless access, remote access | 10, 14 |
+| Data centre and colocation | Infrastructure team | Fabrics, hubs, interconnects | 12 |
+| Cloud | Cloud platform team | Transit hubs, private endpoints, egress | 12, 16 |
+| Wide area and internet | Network lead | Transport, SD-WAN, security service edge | 11 |
+
+: Network domains and their services
+
+## C.5 Sovereignty Levels
+
+| Level | Meaning | Typical controls |
+| :--- | :--- | :--- |
+| 0 | Standard public cloud in European regions | Region choice, contract terms |
+| 1 | Data protected against provider access | Customer-managed or external keys, access transparency |
+| 2 | Data and operations under European control | Certified national or sovereign offers, local operations |
+| 3 | Technology under enterprise or national control | Private or national infrastructure |
+
+: Sovereignty levels used in Chapter 17
+
+## C.6 Resilience Tiers
+
+| Tier | Contents | Design |
+| :--- | :--- | :--- |
+| 0 | Identity, transit hubs, DNS, keys | Multi-zone, multi-region, rebuild from code, tested first |
+| 1 | Applications of important business services | Multi-zone; second region recovery within tolerance |
+| 2 | Important internal applications | Multi-zone; recovery from backup within a day |
+| 3 | Other applications | Backup and rebuild within days |
+
+: Resilience tiers used in Chapter 19
+
+## C.7 Seams with the Sibling Books and the Other Series
+
+| Topic | This book decides | Sibling or other book |
+| :--- | :--- | :--- |
+| Compute and storage of one solution | Placement rules and standards | *Cloud and Network Architecture Handbook* designs; *Infrastructure Engineering Handbook* builds |
+| Landing zone | Design, hierarchy and guardrails | *Infrastructure Engineering Handbook* builds it as code; {SEC:12} sets security controls |
+| Network security | Service model and suppliers | {SEC:11} designs segmentation, inspection and egress |
+| Recovery of data | Resilience tiers and tolerances | {DA:18} designs backup and recovery of data |
+| Cyber recovery vault | Place in the resilience strategy | {SEC:21} designs the vault |
+| AI platform | Capacity, regions, contracts | {AIG:16} governs models and access |
+| Cloud strategy at enterprise level | Depth on each topic | {EA:14} sets the direction in one chapter |
+
+: Seams between this book and the others
+
+## C.8 Viewpoints
+
+| Viewpoint | Shows | Audience | Chapter |
+| :--- | :--- | :--- | :--- |
+| Estate map | Sites, providers and accounts with workloads | Leaders, architects | 2 |
+| Placement view | Applications by place and wave | Programme, architects | 5, 9 |
+| Network view | Sites, hubs, interconnects and suppliers | Network, security | 10, 12 |
+| Landing zone view | Account hierarchy and policies | Cloud platform, security | 16 |
+| Dependency and exit view | Providers, tiers and exit routes | Risk, auditors | 18 |
+| Scorecard | Indicators and trends | Executive committee | 23 |
+
+: Viewpoints of infrastructure strategy

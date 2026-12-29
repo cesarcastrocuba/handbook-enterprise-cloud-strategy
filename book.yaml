@@ -3,7 +3,7 @@
 schema_version: "1.0"
 id: "enterprise-cloud-strategy-handbook"
 title: "Enterprise Cloud Strategy Handbook"
-status: draft
+status: active
 
 profile:
   id: standard

@@ -33,7 +33,7 @@ needs. The design starts from site types and their tolerance to outages, not fro
 The transport of the WAN has shifted from private carrier networks to the internet. This section
 explains why and what remains.
 
-![Figure 11.1 — Transport options for site links, from private circuits to cellular](../../assets/diagrams/rendered/ch11-transport.png){#fig-11-1 width="100%"}
+![Figure 11.1 — Transport options for site links, from private circuits to cellular](../../assets/diagrams/rendered/ch11-transport.png){#fig-11-1 width="32%"}
 
 ### 11.1.1 Private Circuits
 
@@ -130,7 +130,7 @@ Decide the standard transport for stores.
 Software-defined WAN manages many links and sites from a central controller. This section describes
 how it works and what to decide.
 
-![Figure 11.2 — SD-WAN: a central controller sets policy; edge devices steer traffic across links](../../assets/diagrams/rendered/ch11-sdwan.png){#fig-11-2 width="100%"}
+![Figure 11.2 — SD-WAN: a central controller sets policy; edge devices steer traffic across links](../../assets/diagrams/rendered/ch11-sdwan.png){#fig-11-2 width="45%"}
 
 ### 11.2.1 What SD-WAN Does
 
@@ -238,7 +238,7 @@ Decide how to operate SD-WAN.
 Local breakout sends internet and SaaS traffic from each site directly to the internet. This section
 covers how to do it safely.
 
-![Figure 11.3 — Traffic paths from a store: before and after local breakout](../../assets/diagrams/rendered/ch11-breakout.png){#fig-11-3 width="100%"}
+![Figure 11.3 — Traffic paths from a store: before and after local breakout](../../assets/diagrams/rendered/ch11-breakout.png){#fig-11-3 width="52%"}
 
 ### 11.3.1 Why Local Breakout
 
@@ -336,7 +336,7 @@ Decide where breakout traffic is inspected.
 SASE and security service edge combine network and security services delivered from the cloud. This
 section treats them as architecture choices, not products.
 
-![Figure 11.4 — SASE combines SD-WAN with security service edge functions delivered from the cloud](../../assets/diagrams/rendered/ch11-sase.png){#fig-11-4 width="100%"}
+![Figure 11.4 — SASE combines SD-WAN with security service edge functions delivered from the cloud](../../assets/diagrams/rendered/ch11-sase.png){#fig-11-4 width="92%"}
 
 ### 11.4.1 What SASE and SSE Are
 
@@ -442,7 +442,7 @@ Decide whether to source SD-WAN and security service edge together.
 Sites must keep working when their links fail. This section covers resilience for branches and
 stores.
 
-![Figure 11.5 — Layers of branch resilience, from links to offline applications](../../assets/diagrams/rendered/ch11-resil.png){#fig-11-5 width="100%"}
+![Figure 11.5 — Layers of branch resilience, from links to offline applications](../../assets/diagrams/rendered/ch11-resil.png){#fig-11-5 width="80%"}
 
 ### 11.5.1 Link and Device Redundancy
 
@@ -552,7 +552,7 @@ Payment paths were designed with the deputy CISO and the payment card compliance
 **Rollout.** The 40 acquired stores moved first in year 1, then 60 stores early for wave 3 (Chapter
 10), then refurbished stores. The remaining stores moved in the last four months of year 2.
 
-![Figure 11.6 — Replacing the store network: phased rollout and the failure found in the first stores. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch11-wan.png){#fig-11-6 width="100%"}
+![Figure 11.6 — Replacing the store network: phased rollout and the failure found in the first stores. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch11-wan.png){#fig-11-6 width="53%"}
 
 **Failure scenario.** In the first stores, the failover test showed that cellular routers in back
 rooms had too little signal in 9 of 40 stores. Backup would have failed in those stores. The fix

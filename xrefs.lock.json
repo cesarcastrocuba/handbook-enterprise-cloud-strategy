@@ -1,0 +1,209 @@
+{
+  "books": {
+    "AIE": {
+      "edition": "1.9.1",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-ai-software-engineering/",
+      "slug": "ai-software-engineering-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-ai-software-engineering/releases/download/v1.9.1/book-source.zip",
+      "source_sha256": "f1877c7a5f53c2801e9b77506687e69f9c1be949ac64b19b007d62d52e50185e",
+      "tag": "v1.9.1"
+    },
+    "AIG": {
+      "edition": "1.8.0",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-enterprise-ai-governance/",
+      "slug": "enterprise-ai-governance-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/releases/download/v1.8.0/book-source.zip",
+      "source_sha256": "35fbc1fea59c76539f3fce3700d80228064bac419b38e7d583f2d6b486615876",
+      "tag": "v1.8.0"
+    },
+    "AIS": {
+      "edition": "1.8.0",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-ai-systems-architecture/",
+      "slug": "ai-systems-architecture-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/releases/download/v1.8.0/book-source.zip",
+      "source_sha256": "843a08c9a6b7851c3dcdc8db3698939d83960876723886d74a4ddd52333d53fa",
+      "tag": "v1.8.0"
+    },
+    "DA": {
+      "edition": "1.0.0",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-data-architecture/",
+      "slug": "data-architecture-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-data-architecture/releases/download/v1.0.0/book-source.zip",
+      "source_sha256": "fde7bf6217d3fcc2cbb41a396c35e78b476863f518f7de6e5965b28956b19d99",
+      "tag": "v1.0.0"
+    },
+    "EA": {
+      "edition": "1.10.1",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/",
+      "slug": "enterprise-architecture-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.1/book-source.zip",
+      "source_sha256": "c22f425bff17643ad5a14a3c308f526aba1ee507d4471d1009d456ed081e5837",
+      "tag": "v1.10.1"
+    },
+    "SA": {
+      "edition": "6.13.1",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/",
+      "slug": "solutions-architecture-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.13.1/book-source.zip",
+      "source_sha256": "7fab16eab49d4fc58099ecfb45bc0378f4f1377faa73a284ca393252e85893a8",
+      "tag": "v6.13.1"
+    },
+    "SEC": {
+      "edition": "1.13.1",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-security-architecture/",
+      "slug": "security-architecture-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.1/book-source.zip",
+      "source_sha256": "dd4ee5880d4e9eba90abc081cb68ef08b304eed91b6db446a978330629ba668c",
+      "tag": "v1.13.1"
+    }
+  },
+  "companions": [],
+  "schema_version": "1.1",
+  "targets": {
+    "AIE:18": {
+      "number": "18",
+      "title": "18. Modernizing Legacy Systems with Agents",
+      "url": "https://cesarcastrocuba.github.io/handbook-ai-software-engineering/manuscript/chapters/ch18-modernizing-legacy-systems-with-agents.html#sec-modernizing-legacy"
+    },
+    "AIG:16": {
+      "number": "16",
+      "title": "16. Shared AI Platform Strategy",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-ai-governance/manuscript/chapters/ch16-shared-ai-platform-strategy.html#sec-shared-ai-platform-strategy"
+    },
+    "AIG:18": {
+      "number": "18",
+      "title": "18. Sourcing Models and Vendors",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-ai-governance/manuscript/chapters/ch18-sourcing-models-and-vendors.html#sec-sourcing-models-vendors"
+    },
+    "AIS:4": {
+      "number": "4",
+      "title": "4. Model Selection and Sourcing",
+      "url": "https://cesarcastrocuba.github.io/handbook-ai-systems-architecture/manuscript/chapters/ch04-model-selection-and-sourcing.html#sec-model-selection-sourcing"
+    },
+    "DA:10": {
+      "number": "10",
+      "title": "10. Distributed Data Systems",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-architecture/manuscript/chapters/ch10-distributed-data-systems.html#sec-distributed-data-systems"
+    },
+    "DA:18": {
+      "number": "18",
+      "title": "18. Backup, Restore and Disaster Recovery",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-architecture/manuscript/chapters/ch18-backup-restore-disaster-recovery.html#sec-backup-restore-disaster-recovery"
+    },
+    "DA:4": {
+      "number": "4",
+      "title": "4. Storage Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-architecture/manuscript/chapters/ch04-storage-architecture.html#sec-storage-architecture"
+    },
+    "EA:11": {
+      "number": "11",
+      "title": "11. Application Portfolio Management",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch11-application-portfolio-management.html#sec-application-portfolio-management"
+    },
+    "EA:12": {
+      "number": "12",
+      "title": "12. Enterprise Integration and API Strategy",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch12-enterprise-integration-and-api-strategy.html#sec-enterprise-integration-api"
+    },
+    "EA:13": {
+      "number": "13",
+      "title": "13. Technology Architecture and Standards",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch13-technology-architecture-and-standards.html#sec-technology-architecture-standards"
+    },
+    "EA:14": {
+      "number": "14",
+      "title": "14. Cloud and Platform Strategy",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch14-cloud-and-platform-strategy.html#sec-cloud-platform-strategy"
+    },
+    "EA:16": {
+      "number": "16",
+      "title": "16. Gap Analysis, Roadmaps and Transition Architectures",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch16-gap-analysis-roadmaps-and-transition-architectures.html#sec-roadmaps-transitions"
+    },
+    "EA:17": {
+      "number": "17",
+      "title": "17. Investment, Portfolio and Value Management",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch17-investment-portfolio-and-value-management.html#sec-investment-value"
+    },
+    "EA:18": {
+      "number": "18",
+      "title": "18. Enterprise Architecture Governance",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch18-enterprise-architecture-governance.html#sec-ea-governance"
+    },
+    "EA:20": {
+      "number": "20",
+      "title": "20. Operating Model and Organization Design",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch20-operating-model-and-organization-design.html#sec-operating-model-organization"
+    },
+    "EA:21": {
+      "number": "21",
+      "title": "21. Measuring Enterprise Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch21-measuring-enterprise-architecture.html#sec-measuring-ea"
+    },
+    "EA:22": {
+      "number": "22",
+      "title": "22. Enterprise AI Strategy and Governance",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch22-enterprise-ai-strategy-and-governance.html#sec-enterprise-ai"
+    },
+    "EA:23": {
+      "number": "23",
+      "title": "23. Sustainable and Responsible Enterprise Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch23-sustainable-and-responsible-enterprise-architecture.html#sec-sustainable-responsible-ea"
+    },
+    "EA:6": {
+      "number": "6",
+      "title": "6. Enterprise Principles, Policies and Standards",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch06-enterprise-principles-policies-and-standards.html#sec-principles-policies-standards"
+    },
+    "EA:7": {
+      "number": "7",
+      "title": "7. Strategy and Business Motivation",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch07-strategy-and-business-motivation.html#sec-strategy-business-motivation"
+    },
+    "SA:12": {
+      "number": "12",
+      "title": "12. Infrastructure and Cloud Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch12-infrastructure-and-cloud-architecture.html#sec_ch_12"
+    },
+    "SEC:11": {
+      "number": "11",
+      "title": "11. Network Security Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch11-network-security-architecture.html#sec-network-security-architecture"
+    },
+    "SEC:12": {
+      "number": "12",
+      "title": "12. Cloud Security Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch12-cloud-security-architecture.html#sec-cloud-security-architecture"
+    },
+    "SEC:13": {
+      "number": "13",
+      "title": "13. Platform and Workload Security",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch13-platform-and-workload-security.html#sec-platform-workload-security"
+    },
+    "SEC:18": {
+      "number": "18",
+      "title": "18. Operational Technology, Stores and IoT",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch18-ot-stores-and-iot.html#sec-ot-stores-iot"
+    },
+    "SEC:19": {
+      "number": "19",
+      "title": "19. Third-Party and Ecosystem Security",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch19-third-party-and-ecosystem-security.html#sec-third-party-ecosystem"
+    },
+    "SEC:21": {
+      "number": "21",
+      "title": "21. Cyber Resilience Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch21-cyber-resilience-architecture.html#sec-cyber-resilience-architecture"
+    },
+    "SEC:22": {
+      "number": "22",
+      "title": "22. Security Governance, Compliance and Regulation",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch22-security-governance-compliance-and-regulation.html#sec-governance-compliance-regulation"
+    },
+    "SEC:3": {
+      "number": "3",
+      "title": "3. Security Frameworks and Reference Architectures",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch03-security-frameworks-and-reference-architectures.html#sec-security-frameworks"
+    }
+  }
+}

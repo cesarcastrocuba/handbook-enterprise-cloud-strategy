@@ -35,13 +35,7 @@ regional providers.
 
 Sovereignty has several dimensions. This section separates them so each can be assessed.
 
-![Figure 17.1 — Dimensions of sovereignty, from data location to technological independence](../../assets/diagrams/rendered/ch17-dims.png){#fig-17-1 width="100%"}
-
-location and access"]; o [label="Operational sovereignty:
-who runs and supports"]; l [label="Legal sovereignty:
-which laws apply"]; t [class="focal", label="Technological
-sovereignty: ability
-to replace"]; d -> o; o -> l; l -> t;
+![Figure 17.1 — Dimensions of sovereignty, from data location to technological independence](../../assets/diagrams/rendered/ch17-dims.png){#fig-17-1 width="30%"}
 
 ### 17.1.1 Data Sovereignty
 
@@ -147,12 +141,6 @@ for infrastructure strategy.
 
 ![Figure 17.2 — EU rules bearing on cloud dependence and what each asks](../../assets/diagrams/rendered/ch17-rules.png){#fig-17-2 width="100%"}
 
-data and transfers"]; d [label="Data Act: switching
-and interoperability"]; n [label="NIS2: supply chain
-and risk measures"]; r [label="DORA: ICT third-party
-risk for finance"]; s [class="focal", label="Infrastructure
-strategy"]; g -> s; d -> s; n -> s; r -> s;
-
 ### 17.2.1 GDPR and Data Transfers
 
 **Definition.** The GDPR governs processing of personal data, including transfers to countries
@@ -255,12 +243,7 @@ Decide how to track regulatory change affecting cloud.
 Beyond EU-wide rules, sectors and countries add their own requirements. This section covers the main
 kinds.
 
-![Figure 17.3 — Layers of requirements: EU, country, sector and customer](../../assets/diagrams/rendered/ch17-sector.png){#fig-17-3 width="100%"}
-
-qualifications"]; s [label="Sector rules:
-health, finance,
-public"]; k [class="focal", label="Customer and
-contract terms"]; e -> c; c -> s; s -> k;
+![Figure 17.3 — Layers of requirements: EU, country, sector and customer](../../assets/diagrams/rendered/ch17-sector.png){#fig-17-3 width="23%"}
 
 ### 17.3.1 Country Qualifications
 
@@ -355,12 +338,7 @@ Decide where health data of a retail pharmacy business is hosted.
 Providers offer sovereign clouds in several forms. This section examines what they provide and what
 they do not.
 
-![Figure 17.4 — Forms of sovereign offering and what each changes](../../assets/diagrams/rendered/ch17-offers.png){#fig-17-4 width="100%"}
-
-data boundary"]; p [label="Separate partition
-with EU operations"]; j [class="focal", label="Joint venture or
-licensed operator"]; e [label="European provider
-under EU control"]; r -> p [label="more control"]; p -> j; j -> e;
+![Figure 17.4 — Forms of sovereign offering and what each changes](../../assets/diagrams/rendered/ch17-offers.png){#fig-17-4 width="26%"}
 
 ### 17.4.1 EU Regions and Data Boundaries
 
@@ -455,12 +433,6 @@ Decide where workloads with operational sovereignty needs run.
 A sovereignty requirement must be turned into concrete controls. This section gives a method.
 
 ![Figure 17.5 — Assessing a sovereignty requirement, from question to controls](../../assets/diagrams/rendered/ch17-assess.png){#fig-17-5 width="100%"}
-
-board or customer"]; d [label="Data and
-obligations"]; l [label="Level needed
-per workload"]; c [class="focal", label="Controls and
-placement"]; r [label="Residual risk
-accepted"]; q -> d; d -> l; l -> c; c -> r;
 
 ### 17.5.1 Clarifying the Question
 
@@ -569,13 +541,7 @@ assessment in six weeks. They split the question into two: data access, and cont
 yearly review. It rejected moving everything to the provider's sovereign partition, which lacked two
 managed services and would have cost about 15 % more.
 
-![Figure 17.6 — Answering the sovereignty question: two concerns, levels and controls. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch17-sov.png){#fig-17-6 width="100%"}
-
-contracts"]; c [label="Continuity: exit
-plans, restore tests"]; l [class="focal", label="Levels: 128 / 19 / 3"]; k [label="Key service in
-provider region only"]; x [label="Fix: keys held in
-external key manager"]; q -> a; q -> c; a -> l; c -> l; a -> k [style=dashed]; k -> x
-[style=dashed];
+![Figure 17.6 — Answering the sovereignty question: two concerns, levels and controls. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch17-sov.png){#fig-17-6 width="55%"}
 
 **Failure scenario.** The first design for customer-managed keys used the provider's key service.
 Counsel noted that the provider could still be compelled to use keys it operated. For the five most

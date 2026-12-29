@@ -33,7 +33,7 @@ business, tracked yearly and included in the enterprise's sustainability report.
 Emissions must be measured before they can be managed. This section describes what to measure and
 how.
 
-![Figure 21.1 — Where infrastructure emissions arise and in which reporting scope](../../assets/diagrams/rendered/ch21-scopes.png){#fig-21-1 width="100%"}
+![Figure 21.1 — Where infrastructure emissions arise and in which reporting scope](../../assets/diagrams/rendered/ch21-scopes.png){#fig-21-1 width="88%"}
 
 ### 21.1.1 Scopes and Methods
 
@@ -133,7 +133,7 @@ Decide the method for cloud emissions in the footprint.
 Facilities and the equipment in them use energy. This section covers efficiency for those the
 enterprise controls.
 
-![Figure 21.2 — Sources of energy savings in facilities and estates](../../assets/diagrams/rendered/ch21-eff.png){#fig-21-2 width="100%"}
+![Figure 21.2 — Sources of energy savings in facilities and estates](../../assets/diagrams/rendered/ch21-eff.png){#fig-21-2 width="72%"}
 
 ### 21.2.1 Removing Idle Capacity
 
@@ -225,7 +225,7 @@ Decide the main lever to cut facility emissions.
 Cloud emissions depend on providers' facilities and energy. This section covers how to use provider
 data.
 
-![Figure 21.3 — Cloud emissions: provider data, region choice and efficient use](../../assets/diagrams/rendered/ch21-cloudc.png){#fig-21-3 width="100%"}
+![Figure 21.3 — Cloud emissions: provider data, region choice and efficient use](../../assets/diagrams/rendered/ch21-cloudc.png){#fig-21-3 width="75%"}
 
 ### 21.3.1 Provider Emission Reports
 
@@ -330,7 +330,7 @@ Decide whether to place flexible workloads by grid intensity.
 Manufacturing is a large share of hardware emissions. This section covers keeping hardware longer
 and reusing it.
 
-![Figure 21.4 — Circular hardware: longer life, reuse, refurbish, recycle](../../assets/diagrams/rendered/ch21-circ.png){#fig-21-4 width="100%"}
+![Figure 21.4 — Circular hardware: longer life, reuse, refurbish, recycle](../../assets/diagrams/rendered/ch21-circ.png){#fig-21-4 width="88%"}
 
 ### 21.4.1 Extending Device Life
 
@@ -423,7 +423,7 @@ Decide the laptop refresh cycle.
 Infrastructure emissions feed the enterprise's sustainability report and targets. This section
 covers both.
 
-![Figure 21.5 — From measurement to targets and reporting](../../assets/diagrams/rendered/ch21-rep.png){#fig-21-5 width="100%"}
+![Figure 21.5 — From measurement to targets and reporting](../../assets/diagrams/rendered/ch21-rep.png){#fig-21-5 width="88%"}
 
 ### 21.5.1 Sustainability Reporting
 
@@ -534,7 +534,7 @@ third.
 **Decisions.** Both location-based and market-based figures were reported. AI workloads were tracked
 separately, with their own efficiency measures.
 
-![Figure 21.6 — Halving emissions per order: levers and the AI growth that offset part of the gain. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch21-emis.png){#fig-21-6 width="100%"}
+![Figure 21.6 — Halving emissions per order: levers and the AI growth that offset part of the gain. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch21-emis.png){#fig-21-6 width="96%"}
 
 **Failure scenario.** In year 3, AI workloads grew faster than planned and added about 6 % to the
 technology footprint. Part of the growth came from a team using the largest available model for

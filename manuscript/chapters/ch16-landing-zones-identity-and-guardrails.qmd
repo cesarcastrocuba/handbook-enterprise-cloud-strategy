@@ -239,7 +239,7 @@ Decide the granularity of accounts.
 Identity is the main control plane of the cloud. This section covers identity for people and
 workloads in the landing zone.
 
-![Figure 16.3 — Identity in the landing zone: federation, roles and just-in-time privilege](../../assets/diagrams/rendered/ch16-id.png){#fig-16-3 width="100%"}
+![Figure 16.3 — Identity in the landing zone: federation, roles and just-in-time privilege](../../assets/diagrams/rendered/ch16-id.png){#fig-16-3 width="39%"}
 
 ### 16.3.1 Federation
 
@@ -335,7 +335,7 @@ Decide how administrators gain privileged cloud access.
 Guardrails apply controls to every account automatically. This section covers preventive and
 detective guardrails.
 
-![Figure 16.4 — Preventive, detective and corrective guardrails](../../assets/diagrams/rendered/ch16-guard.png){#fig-16-4 width="100%"}
+![Figure 16.4 — Preventive, detective and corrective guardrails](../../assets/diagrams/rendered/ch16-guard.png){#fig-16-4 width="47%"}
 
 ### 16.4.1 Preventive Guardrails
 
@@ -544,7 +544,7 @@ policies.
 policies on model endpoints and data egress. The landing zone was copied in principle, not in code,
 to the second provider only for the six months before the analytics move.
 
-![Figure 16.6 — Growing the landing zone: product, pipeline and versions. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch16-lz120.png){#fig-16-6 width="100%"}
+![Figure 16.6 — Growing the landing zone: product, pipeline and versions. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch16-lz120.png){#fig-16-6 width="53%"}
 
 **Failure scenario.** A release in year 2 added a preventive policy denying unencrypted connections
 to storage. It was rolled out to all accounts at once. Batch jobs in 14 accounts still used an old

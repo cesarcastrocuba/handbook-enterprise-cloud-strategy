@@ -128,7 +128,7 @@ Decide how strictly the catalogue is enforced for new work.
 Operating systems and base images are the foundation of every server and container. This section
 covers standards for them.
 
-![Figure 20.2 — A base image pipeline: few images, built centrally, rebuilt often](../../assets/diagrams/rendered/ch20-images.png){#fig-20-2 width="100%"}
+![Figure 20.2 — A base image pipeline: few images, built centrally, rebuilt often](../../assets/diagrams/rendered/ch20-images.png){#fig-20-2 width="25%"}
 
 ### 20.2.1 Operating System Standards
 
@@ -233,7 +233,7 @@ Decide the source of container base images.
 Hardware remains in colocation, edge sites and the workplace. This section covers its standards and
 refresh.
 
-![Figure 20.3 — Hardware refresh aligned with placement and migration plans](../../assets/diagrams/rendered/ch20-hw.png){#fig-20-3 width="100%"}
+![Figure 20.3 — Hardware refresh aligned with placement and migration plans](../../assets/diagrams/rendered/ch20-hw.png){#fig-20-3 width="50%"}
 
 ### 20.3.1 Hardware Standards
 
@@ -325,7 +325,7 @@ Decide how to handle servers past their standard life that host workloads leavin
 Common telemetry and management tools let the estate be operated as one. This section covers their
 standards.
 
-![Figure 20.4 — Standard agents and formats feed common tools](../../assets/diagrams/rendered/ch20-tele.png){#fig-20-4 width="100%"}
+![Figure 20.4 — Standard agents and formats feed common tools](../../assets/diagrams/rendered/ch20-tele.png){#fig-20-4 width="25%"}
 
 ### 20.4.1 Agents and Collectors
 
@@ -417,7 +417,7 @@ Decide how telemetry is collected across the estate.
 
 Every technology reaches its end. This section covers how to manage end of life.
 
-![Figure 20.5 — Managing end of life: track, plan, act before the date](../../assets/diagrams/rendered/ch20-eol.png){#fig-20-5 width="100%"}
+![Figure 20.5 — Managing end of life: track, plan, act before the date](../../assets/diagrams/rendered/ch20-eol.png){#fig-20-5 width="97%"}
 
 ### 20.5.1 Tracking Support Dates
 
@@ -526,7 +526,7 @@ container base images, rebuilt weekly. Cloud workloads would be redeployed withi
 images in their own pipelines but could not replace them. Long-lived systems in colocation stayed on
 patch-in-place with monthly windows.
 
-![Figure 20.6 — From seventeen images to four: central pipeline, registry and redeploy. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch20-imgs.png){#fig-20-6 width="100%"}
+![Figure 20.6 — From seventeen images to four: central pipeline, registry and redeploy. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch20-imgs.png){#fig-20-6 width="24%"}
 
 **Failure scenario.** The 14-day redeploy rule failed for 23 stateful services whose instances held
 local data. Teams kept them patched in place, outside the rule. The fix moved their data to separate

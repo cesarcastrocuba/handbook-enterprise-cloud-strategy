@@ -710,7 +710,8 @@ roadmap. Its six objectives became the infrastructure scorecard, first reported 
   service and deployment models used throughout this book.
 - [ISO/IEC 22123-1:2023]{source=iso-iec-22123-1}, *Cloud Computing — Part 1: Vocabulary*: the
   international vocabulary for cloud terms.
-- Briggs, B. and Kassner, E. *Enterprise Cloud Strategy*, 2nd edition. Microsoft Press, 2017: an
+- Briggs, B. and Kassner, E. [*Enterprise Cloud
+  Strategy*]{source=briggs-2017-enterprise-cloud-strategy}, 2nd edition. Microsoft Press, 2017: an
   early account of an enterprise moving its estate to cloud.
 - The cloud adoption frameworks of the major providers ([Microsoft Cloud Adoption
   Framework]{source=microsoft-cloud-adoption-framework}, [AWS Cloud Adoption

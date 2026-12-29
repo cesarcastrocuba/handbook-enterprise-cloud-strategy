@@ -34,14 +34,6 @@ describes the options and how to choose.
 
 ![Figure 6.1 — Options for an owned data centre and the condition that usually decides each](../../assets/diagrams/rendered/ch06-options.png){#fig-6-1 width="100%"}
 
-centre today"]; k [label="Keep and invest:
-steady large load"]; c [label="Consolidate:
-several sites,
-low use"]; o [label="Move to colocation:
-hardware stays"]; x [class="focal", label="Exit: workloads
-to cloud, SaaS,
-colocation"]; d -> k; d -> c; d -> o; d -> x;
-
 ### 6.1.1 Keeping and Investing
 
 **Definition.** Keeping a data centre means continuing to operate it and investing in its plant,
@@ -151,15 +143,7 @@ Decide the future of an owned primary data centre.
 Standards describe how data centres are designed, built and run, and give a common language for
 resilience. This section introduces the main ones.
 
-![Figure 6.2 — Resilience classes from basic to fault tolerant, by redundancy of power and cooling paths](../../assets/diagrams/rendered/ch06-tiers.png){#fig-6-2 width="100%"}
-
-no redundancy"]; b [label="Redundant
-components"]; c [label="Concurrently
-maintainable:
-maintenance without
-outage"]; d [class="focal", label="Fault tolerant:
-survives any single
-failure"]; a -> b; b -> c; c -> d;
+![Figure 6.2 — Resilience classes from basic to fault tolerant, by redundancy of power and cooling paths](../../assets/diagrams/rendered/ch06-tiers.png){#fig-6-2 width="26%"}
 
 ### 6.2.1 Design and Build Standards
 
@@ -269,12 +253,6 @@ A data centre exit is a programme that runs for years. This section describes it
 
 ![Figure 6.3 — Phases of a data centre exit, from decision to handover](../../assets/diagrams/rendered/ch06-exit.png){#fig-6-3 width="100%"}
 
-set end date"]; p [label="Place every
-workload"]; m [label="Migrate
-in waves"]; t [class="focal", label="Decommission
-and destroy data"]; h [label="Hand over
-the building"]; d -> p; p -> m; m -> t; t -> h;
-
 ### 6.3.1 Setting the End Date
 
 **Definition.** Setting the end date fixes the day by which the facility must be empty, tied to a
@@ -372,13 +350,7 @@ Decide how to sequence the halls of a data centre exit.
 Energy and cooling decide what a facility can host and what it costs. This section covers the issues
 that affect strategy.
 
-![Figure 6.4 — Rising rack density and the cooling it requires](../../assets/diagrams/rendered/ch06-density.png){#fig-6-4 width="100%"}
-
-air cooling"]; b [label="10-30 kW: contained
-aisles, rear-door
-heat exchangers"]; c [class="focal", label="30-100+ kW: liquid
-cooling to the chip"]; d [label="AI accelerator
-clusters"]; a -> b; b -> c; d -> c [style=dotted];
+![Figure 6.4 — Rising rack density and the cooling it requires](../../assets/diagrams/rendered/ch06-density.png){#fig-6-4 width="50%"}
 
 ### 6.4.1 Power Capacity
 
@@ -479,12 +451,7 @@ Decide where to host a new cluster of AI accelerators.
 A facility that will close still needs to run safely until its last day. This section covers how to
 run it.
 
-![Figure 6.5 — Running a closing facility: risks rise while investment falls](../../assets/diagrams/rendered/ch06-last.png){#fig-6-5 width="100%"}
-
-investment"]; s [label="Staff leaving"]; r [label="Ageing plant"]; k [class="focal", label="Risk
-plan: spares,
-retention, maintenance
-contracts, monitoring"]; i -> k; s -> k; r -> k;
+![Figure 6.5 — Running a closing facility: risks rise while investment falls](../../assets/diagrams/rendered/ch06-last.png){#fig-6-5 width="61%"}
 
 ### 6.5.1 Minimal Investment
 
@@ -596,16 +563,7 @@ them. The facility had three halls with separate cooling, so the exit went hall 
 last year. The ERP and two warehouse systems moved to 12 racks in the existing colocation site,
 which also became the network hub. Five data centre engineers received retention bonuses.
 
-![Figure 6.6 — Closing the primary data centre hall by hall. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch06-dc.png){#fig-6-6 width="100%"}
-
-30-month end date"]; c [label="Hall C shut,
-month 14"]; b [label="Hall B shut,
-month 24"]; a [class="focal", label="Hall A: shared
-services, ERP"]; f [label="Store backup system
-found late"]; x [label="Fix: backup to cloud
-vault, month 28"]; h [label="Handover,
-month 30"]; d -> c; c -> b; b -> a; a -> h; a -> f [style=dashed]; f -> x [style=dashed]; x -> h
-[style=dashed];
+![Figure 6.6 — Closing the primary data centre hall by hall. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch06-dc.png){#fig-6-6 width="36%"}
 
 **Failure scenario.** In month 26 the team found that the backup system for store servers ran in
 hall A. It had no owner in the inventory. It had been classed as a data centre system, not a store

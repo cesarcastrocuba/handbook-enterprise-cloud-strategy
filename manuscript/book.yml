@@ -2,7 +2,7 @@
 front:
   - front-matter/document-control.qmd
   - front-matter/introduction.qmd
-  - front-matter/enterprise-ai-architect-role.qmd
+  - front-matter/cloud-strategist-role.qmd
 chapters:
   - chapters/ch01-cloud-and-infrastructure-strategy-foundations.qmd
   - chapters/ch02-knowing-the-infrastructure-estate.qmd
@@ -30,8 +30,8 @@ chapters:
 back:
   - back-matter/conclusions.qmd
 appendices:
-  - appendices/appendix-a-worked-ai-governance-cases.qmd
-  - appendices/appendix-b-artifact-schemas.qmd
+  - appendices/appendix-a-worked-cloud-strategy-cases.qmd
+  - appendices/appendix-b-artifact-templates.qmd
   - appendices/appendix-c-reference-models-and-viewpoints.qmd
   - appendices/appendix-d-review-checklist.qmd
   - appendices/appendix-e-pattern-and-anti-pattern-catalog.qmd

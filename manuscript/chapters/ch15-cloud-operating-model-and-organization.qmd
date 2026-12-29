@@ -35,7 +35,7 @@ paths.
 Many enterprises start their cloud journey with a central team. This section describes its role and
 how it evolves.
 
-![Figure 15.1 — The cloud centre of excellence: from doing everything to enabling and governing](../../assets/diagrams/rendered/ch15-ccoe.png){#fig-15-1 width="100%"}
+![Figure 15.1 — The cloud centre of excellence: from doing everything to enabling and governing](../../assets/diagrams/rendered/ch15-ccoe.png){#fig-15-1 width="74%"}
 
 ### 15.1.1 Purpose of the Centre of Excellence
 
@@ -47,8 +47,10 @@ builds shared foundations and helps teams adopt the cloud.
 **What it includes.** Architects, platform engineers, security, finance and operations
 representatives. Standards and patterns. Landing zones and shared services. Training and advice to
 product teams. Measures of adoption, cost and risk. The cloud adoption frameworks of the main
-providers describe similar teams ([Microsoft]{source=microsoft-cloud-adoption-framework},
-[AWS]{source=aws-cloud-adoption-framework}, [Google]{source=google-cloud-adoption-framework}).
+providers describe similar teams ([Microsoft Cloud Adoption
+Framework]{source=microsoft-cloud-adoption-framework}, [AWS Cloud Adoption
+Framework]{source=aws-cloud-adoption-framework}, [Google Cloud Adoption
+Framework]{source=google-cloud-adoption-framework}).
 
 **Why it is needed.** Early cloud adoption without a centre produces many inconsistent estates. A
 centre spreads good practice while skills are scarce.
@@ -134,7 +136,7 @@ Decide who runs cloud resources of applications.
 The cloud changes infrastructure roles. This section describes the roles needed and how people move
 into them.
 
-![Figure 15.2 — From data centre roles to cloud roles](../../assets/diagrams/rendered/ch15-roles.png){#fig-15-2 width="100%"}
+![Figure 15.2 — From data centre roles to cloud roles](../../assets/diagrams/rendered/ch15-roles.png){#fig-15-2 width="53%"}
 
 ### 15.2.1 Infrastructure Roles in the Cloud
 
@@ -226,7 +228,7 @@ Decide how to staff new cloud platform roles.
 Service management keeps infrastructure services reliable and accountable. This section covers how
 it adapts to the cloud.
 
-![Figure 15.3 — Service management practices adapted to cloud: automated where possible](../../assets/diagrams/rendered/ch15-itsm.png){#fig-15-3 width="100%"}
+![Figure 15.3 — Service management practices adapted to cloud: automated where possible](../../assets/diagrams/rendered/ch15-itsm.png){#fig-15-3 width="68%"}
 
 ### 15.3.1 Frameworks and Standards
 
@@ -322,7 +324,7 @@ Decide how cloud infrastructure changes are approved.
 Records of configuration and changes support operations and audits. This section covers how to keep
 them in the cloud.
 
-![Figure 15.4 — Records generated from code and discovery, not typed by hand](../../assets/diagrams/rendered/ch15-cmdb.png){#fig-15-4 width="100%"}
+![Figure 15.4 — Records generated from code and discovery, not typed by hand](../../assets/diagrams/rendered/ch15-cmdb.png){#fig-15-4 width="70%"}
 
 ### 15.4.1 Configuration Records
 
@@ -415,7 +417,7 @@ Decide the source of configuration records for cloud resources.
 
 Decision rights state who decides what. This section sets them out for infrastructure.
 
-![Figure 15.5 — Decision rights by level, from strategy to workload](../../assets/diagrams/rendered/ch15-rights.png){#fig-15-5 width="100%"}
+![Figure 15.5 — Decision rights by level, from strategy to workload](../../assets/diagrams/rendered/ch15-rights.png){#fig-15-5 width="28%"}
 
 ### 15.5.1 Strategic Decisions
 
@@ -529,7 +531,7 @@ reskilling plans.
 governance group kept standards, guardrails, cost and exceptions. Partners provided migration
 capacity but no permanent operations.
 
-![Figure 15.6 — From a cloud team to an operating model. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch15-opmodel.png){#fig-15-6 width="100%"}
+![Figure 15.6 — From a cloud team to an operating model. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch15-opmodel.png){#fig-15-6 width="25%"}
 
 **Failure scenario.** In the first months, three product teams were on call without experience of
 cloud incidents. A night database failover went unacknowledged for 70 minutes. The team's rota had a
