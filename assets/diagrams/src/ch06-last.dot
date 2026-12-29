@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; i [label="Minimal\ninvestment"]; s [label="Staff leaving"]; r [label="Ageing plant"]; k [class="focal", label="Risk plan: spares,\nretention, maintenance\ncontracts, monitoring"]; i -> k; s -> k; r -> k;
+}

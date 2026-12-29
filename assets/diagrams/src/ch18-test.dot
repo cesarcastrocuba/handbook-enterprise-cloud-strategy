@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; p [label="Tabletop\nwalk-through"]; d [label="Data restore in\nalternative environment"]; s [class="focal", label="Service rebuild\nand smoke test"]; f [label="Full production\nmove"]; p -> d; d -> s; s -> f [style=dotted];
+}

@@ -1,0 +1,119 @@
+# Conclusions {.unnumbered}
+
+The chapters of this handbook answer different questions, from the choice of a provider to the size
+of a store's 5G antenna. Behind them sit a few principles that hold across all of them. This closing
+chapter states those principles, shows how the chapters connect and follows the retailer's estate as
+one story.
+
+## Cross-Cutting Principles
+
+::: {.rc2-list-group}
+1. **Strategy before slogans.** "Cloud first" decides nothing. A placement policy with criteria,
+   defaults and exceptions decides where each workload runs (Chapters 1 and 5).
+2. **Know the estate.** Decisions made on an inventory that is half wrong are half wrong. Keep the
+   inventory true through the processes that change it (Chapter 2).
+3. **Buy with the exit in mind.** Every provider choice, commitment and contract carries its exit:
+   data formats, terms, notice and a plan that has been tested (Chapters 3, 4 and 18).
+4. **Place by evidence.** Each workload goes where its data, latency, rules, cost and team fit best.
+   Moving back is a placement decision, not a failure (Chapters 5–7).
+5. **The network is part of the plan.** Addresses, bandwidth, carriers and interconnects decide
+   whether migrations and new sites work on the day (Chapters 10–14).
+6. **Guardrails, not gates.** Landing zones, policies and account vending let teams move fast within
+   limits. Gates that every change must pass become queues (Chapters 15 and 16).
+7. **Sovereignty and resilience are specific.** Answer them per workload and per scenario with
+   evidence, not with a label (Chapters 17–19).
+8. **Fewer, better standards.** A small catalogue of images, platforms and products, kept current,
+   beats a large one nobody follows (Chapter 20).
+9. **Measure in business units.** Cost, emissions and capacity per order or per store show whether
+   the estate improves; totals alone mislead (Chapters 21–23).
+:::
+
+## How the Chapters Fit Together
+
+The parts follow the life of an infrastructure strategy. Part I sets the direction, finds out what
+exists and decides from whom to buy. Part II decides where each workload runs and how it moves. Part
+III joins sites, people and clouds. Part IV sets the rules and protects the enterprise from
+providers that fail, laws that change and outages that come. Part V keeps the estate current,
+sustainable and worth its cost, and tells leaders whether it is.
+
+The chapters also lean on each other. The placement policy of Chapter 5 needs the inventory of
+Chapter 2 and the contracts of Chapter 4. The data centre exit of Chapter 6 depends on the network
+hub of Chapter 12. The landing zone of Chapter 16 carries the sovereignty controls of Chapter 17. It
+also carries the exit exports of Chapter 18 and the recovery accounts of Chapter 19. The scorecard
+of Chapter 23 measures what all the others promised.
+
+The series around this book divides the work further. The *Cloud and Network Architecture Handbook*
+designs each solution's compute, storage, networks and recovery within these rules. The
+*Infrastructure Engineering Handbook* builds them as code and runs them. The security, data and AI
+books provide the controls, the data platforms and the AI platform that the estate carries.
+
+## The Reference Scenario as One Story
+
+Read in order, the worked examples tell one story over three years.
+
+In year 0, the retailer wrote a four-page infrastructure strategy and found about 1,900 instances,
+many without an owner. It ran a competitive selection, stayed with its primary provider on better
+terms and signed a three-year commitment with exit assistance. It set a placement policy for 150
+applications and decided to close its primary data centre. It also left a virtualization contract
+whose renewal had raised costs about 2.7 times.
+
+In years 1 and 2, it standardized a kit for 220 stores and planned migration waves two to four. It
+wrote a network strategy for nine countries and replaced the store carrier network with internet
+transport and SD-WAN. It built one network hub for two clouds and the remaining data centre. It
+untangled overlapping addresses after the acquisition and re-tendered carriers. The cloud team
+became a cloud operating model. The landing zone grew from 42 accounts to 120 without losing its
+guardrails.
+
+In year 2, the board asked whether the estate was sovereign enough, and the answer was specific to
+each workload. An exit plan for the primary provider was tested and accepted by the auditors. AI
+workloads found capacity without buying accelerators, after a quota surprise in December. Seventeen
+server images became four.
+
+In year 3, the data centre closed in month 30. A partial region outage on a Saturday tested the
+resilience tiers; online ordering came back within its tolerance, but the stores stayed offline
+longer than designed. Technology emissions per online order fell by about 45 %. The scorecard showed
+cost per order down by about 14 % while orders grew by about 30 %.
+
+Each step had a failure: a price-label server switched off as unclaimed, and a commitment sized to a
+migration plan that slipped. Payment terminals held an old address instead of a name. A quota was
+hit at peak hour, and a first board report led with the wrong number. Most of the rules in this book
+came from one of them.
+
+## Putting the Handbook to Work
+
+A reader who wants to start tomorrow can follow a short path:
+
+::: {.rc2-list-group}
+1. Write down the current infrastructure strategy on one page, even if it is only a slogan. Note
+   what it does not decide (Chapter 1).
+2. Check the inventory against one recent change: does it show the sites, contracts and dependencies
+   the change touched (Chapter 2)?
+3. Read the main provider contract for exit terms, data return and notice periods (Chapters 4 and
+   18).
+4. Pick ten applications and place them with explicit criteria. Compare with where they run today
+   (Chapter 5).
+5. Draw the network between the main sites and clouds, with bandwidth and carriers. Mark single
+   points of failure (Chapters 10–12).
+6. List the guardrails every new account inherits, and the ones that are missing (Chapter 16).
+7. Choose the six indicators that would tell the board whether the estate is getting better (Chapter
+   23).
+:::
+
+Appendix D turns every chapter's checks into a review list. Appendix B gives templates for the main
+artifacts.
+
+## What Will Change and What Will Not
+
+Much in this book will date quickly. Providers will merge and launch new offers. Licences will
+change, as virtualization licences did. New laws will define sovereignty, resilience and the
+switching of providers in more detail. Accelerators will become more powerful and more power-hungry.
+Prices in the market tables will be wrong within months.
+
+The method will last longer. Decide from the business outward. Know the estate. Buy with the exit in
+mind. Place each workload by evidence. Treat the network as part of every plan. Govern with
+guardrails. Answer risk questions specifically, and measure in business units. Review the strategy
+every year and change it when the signals say so.
+
+The infrastructure of an enterprise is never finished. It is a set of decisions that must be made
+again as the business and the market change. This handbook aims to make those decisions faster,
+better recorded and easier to revisit.

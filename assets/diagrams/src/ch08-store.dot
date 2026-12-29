@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; w [label="WAN and\ninternet links"]; n [label="Site network:\nswitches, Wi-Fi,\nsegments"]; s [class="focal", label="Edge node or\nsmall cluster"]; d [label="Tills, handhelds,\nprinters, cameras"]; p [label="Power: UPS,\nenvironment"]; w -> n; n -> s; n -> d; p -> s [style=dotted];
+}

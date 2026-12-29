@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; u [label="Users and\ndevices"]; s [label="Sites: stores,\nwarehouses, offices"]; c [label="Clouds and\nSaaS"]; p [label="Partners and\nsuppliers"]; n [class="focal", label="Network services:\nconnectivity, access,\nnaming, protection"]; u -> n; s -> n; c -> n; p -> n;
+}

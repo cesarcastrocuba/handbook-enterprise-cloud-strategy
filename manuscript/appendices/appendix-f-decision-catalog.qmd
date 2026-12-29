@@ -1,0 +1,296 @@
+# Appendix F — Decision Catalog
+
+This catalog lists the recurring decisions from the Decision & Trade-off callouts of each chapter,
+with the options that the chapter compares. It is a starting point for a decision record. Find the
+decision, then read the options and their consequences in the cited section. Record the choice with
+its reasons, the source of its numbers and the event that would reopen it.
+
+**Using the catalog.** Go through one part of the book per meeting. Mark the decisions that your
+estate has already taken without anyone noticing. These are the interesting ones. The default terms
+of a provider's contract are a decision as well, taken by someone who did not know your business.
+
+**Which decisions are hard to reverse.** Most choices here can be changed within months. A few
+cannot. They concern the primary provider and the size of its commitment, and the closure of a data
+centre. They also concern the address plan, the account hierarchy and the network hubs. Spend the
+time on these.
+
+**Which decisions expire.** Choices of offers and products are valid for a year or two. Decisions on
+principles, sourcing posture, tiers and sovereignty levels are valid for several years. Write the
+expiry into the record.
+
+
+## F.1 Chapter 1: Cloud and Infrastructure Strategy Foundations
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how broad the infrastructure strategy should be. | Cloud only; Whole estate; Whole estate with workplace | 1.1 |
+| Decide where infrastructure objectives come from. | From the business strategy only; From the business strategy and a technical risk review; From benchmarks against peers | 1.2 |
+| Decide how strict the cloud-by-default principle should be. | Cloud by default with placement criteria; Cloud only; Placement case by case | 1.3 |
+| Decide the horizon of the infrastructure strategy. | Three years with a five-year view; One year; Seven to ten years | 1.4 |
+| Decide who owns the infrastructure strategy. | The CIO or CTO; The head of infrastructure; A committee of business and technology leaders | 1.5 |
+
+: Decisions from Chapter 1
+
+## F.2 Chapter 2: Knowing the Infrastructure Estate
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how to build the first inventory. | Discovery tools plus interviews; Existing CMDB, corrected by teams; Cloud-native inventories only | 2.1 |
+| Decide where infrastructure contracts are recorded. | In the procurement system, linked to the inventory; In the infrastructure inventory; In both, reconciled quarterly | 2.2 |
+| Decide how dependencies are discovered. | Network flows and host agents; Documentation and interviews; Both, with flows checked against documents | 2.3 |
+| Decide what to do with unsupported systems in a data centre to be closed. | Buy extended support until migration; Upgrade in place; Isolate and accept | 2.4 |
+| Decide how to handle assets that nobody claims. | Switch off after notice; Keep and flag; Assign to the platform team by default | 2.5 |
+
+: Decisions from Chapter 2
+
+## F.3 Chapter 3: Sourcing Models and Provider Selection
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide which kind of provider hosts a new set of workloads. | Global hyperscaler; Regional provider; Sovereign offering of a hyperscaler | 3.1 |
+| Decide where systems go that must leave an owned data centre but cannot yet move to public cloud. | Colocation; Managed hosting; Private cloud from a provider | 3.2 |
+| Decide the provider posture for the enterprise. | Primary provider with exit plans; Best of breed; Active multi-cloud for critical services | 3.3 |
+| Decide how to weigh exit criteria in a provider selection. | Low weight, exit handled later; Moderate weight with contract terms; High weight, portability required | 3.4 |
+| Decide whether to run a competitive selection at renewal of a primary cloud contract. | Renew directly; Competitive selection with the incumbent; Selection with intent to switch | 3.5 |
+
+: Decisions from Chapter 3
+
+## F.4 Chapter 4: Business Cases, Contracts and Licensing
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how to justify a data centre exit to the board. | Cost case; Risk and resilience case; Combined case | 4.1 |
+| Decide how much of the forecast cloud spend to commit. | Commit 70-80 % of the forecast; Commit the full forecast; No commitment | 4.2 |
+| Decide how to treat a provider's standard terms. | Accept standard terms; Negotiate key clauses; Require a full negotiated agreement | 4.3 |
+| Decide how to license a commercial database moving to the cloud. | Bring your own licence on dedicated hosts; Licence-included managed service; Move to an open-source or cloud-native database | 4.4 |
+| Decide the main channel for model access. | Cloud provider's catalogue; Model developer's enterprise service; Open-weight models run in house | 4.5 |
+
+: Decisions from Chapter 4
+
+## F.5 Chapter 5: Workload Placement Strategy
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how strictly to apply placement criteria to new workloads. | Policy default unless a filter fails; Full assessment for every workload; Full assessment above a threshold | 5.1 |
+| Decide the default place for new enterprise workloads. | Public cloud region; Private cloud; SaaS where available, then public cloud | 5.2 |
+| Decide the target place for a core ERP system. | Vendor's SaaS; Public cloud on certified instances; Private cloud until the next upgrade | 5.3 |
+| Decide what to do with a large, steady workload that costs more than expected in the cloud. | Optimize in place; Redesign in the cloud; Move back or to a regional provider | 5.4 |
+| Decide who approves placement exceptions. | Design authority; Domain architects within limits; Automatic within guardrails | 5.5 |
+
+: Decisions from Chapter 5
+
+## F.6 Chapter 6: Data Centre Strategy
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide the future of an owned primary data centre. | Keep and invest; Move to colocation; Exit | 6.1 |
+| Decide the availability class required of a colocation facility. | Concurrently maintainable; Fault tolerant; Redundant components only | 6.2 |
+| Decide how to sequence the halls of a data centre exit. | Hall by hall; Workload type by type; Fast single move to colocation, then migrate | 6.3 |
+| Decide where to host a new cluster of AI accelerators. | Cloud capacity; Specialized colocation; Own facility after works | 6.4 |
+| Decide how to handle cooling plant that fails one year before exit. | Rent temporary cooling; Accelerate moves from the affected hall; Repair permanently | 6.5 |
+
+: Decisions from Chapter 6
+
+## F.7 Chapter 7: Private and Hybrid Cloud
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide the response to a large virtualization renewal increase. | Renew short and shrink; Move to an alternative hypervisor; Accelerate moves to public cloud | 7.1 |
+| Decide how to offer infrastructure for workloads that stay on premises. | Virtualization with automation; Private cloud platform; Hosted private cloud | 7.2 |
+| Decide the hardware design for a small, long-lived on-premises estate. | Hyperconverged; Converged; Three-tier | 7.3 |
+| Decide whether to use a provider's hybrid stack in a data centre. | Use the hybrid stack; Use a private cloud or virtualization; Use a nearby region or regional provider | 7.4 |
+| Decide how to operate workloads across cloud, colocation and edge. | One platform team for all places; Teams per place with common standards; Managed provider for minor places | 7.5 |
+
+: Decisions from Chapter 7
+
+## F.8 Chapter 8: Edge, Stores and Workplace Infrastructure
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide the edge tier for a new video analytics workload in stores. | Device edge; Site edge; Regional edge or cloud | 8.1 |
+| Decide the level of site compute redundancy for stores. | Single node with fast replacement; Two nodes per site; Single node with critical functions on devices | 8.2 |
+| Decide how edge nodes receive configuration and software. | Pull-based GitOps from the centre; Push-based configuration management; Vendor edge platform | 8.3 |
+| Decide the home for virtual desktops when the data centre closes. | Desktop as a service; Virtual desktop platform in the cloud; Managed laptops instead | 8.4 |
+| Decide how replacement of failed store nodes is handled. | Courier with zero-touch provisioning; Field engineer from a provider; Second node takes over | 8.5 |
+
+: Decisions from Chapter 8
+
+## F.9 Chapter 9: Migration and Modernization Portfolio
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide the default disposition for stable internal applications under deadline. | Rehost with rightsizing; Replatform databases and keep the rest; Retire or repurchase first | 9.1 |
+| Decide how to order the waves of a data centre exit. | Easy first, hard last; Easy first, one hard application per middle wave; By hall or facility zone | 9.2 |
+| Decide what to do with a large legacy platform during a data centre exit. | Keep in colocation and integrate; Rehost on emulation; Rebuild in stages | 9.3 |
+| Decide how to staff the migration factory. | Internal teams; Partner-run factory with internal design authority; Mixed teams | 9.4 |
+| Decide the headline measure of migration progress for the board. | Applications cut over; Servers decommissioned; Run cost versus business case | 9.5 |
+
+: Decisions from Chapter 9
+
+## F.10 Chapter 10: Enterprise Network Strategy
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how the network is presented to the business. | Service catalogue with service levels; Cost centre with projects; Part of each platform's service | 10.1 |
+| Decide how network domains are organized. | One network team for all domains; Domain teams with a network architect across them; Cloud networks in the platform team, others in the network team | 10.2 |
+| Decide how fast to move from data centre hub to direct breakout. | All sites at once with the new WAN; Site types in sequence; Only for new sites and renewals | 10.3 |
+| Decide how network changes are made in the target state. | All changes through code and pipelines; Standard changes as code, others manual; Supplier-made changes under contract | 10.4 |
+| Decide how to handle a carrier contract that ends after the planned network change. | Wait for the contract end; Pay the early exit fee; Negotiate a bridge with the carrier | 10.5 |
+
+: Decisions from Chapter 10
+
+## F.11 Chapter 11: Wide-Area Networking
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide the standard transport for stores. | Fibre or broadband plus cellular backup; Two diverse fixed links; Private circuit plus internet | 11.1 |
+| Decide how to operate SD-WAN. | Self-run; Co-managed; Fully managed | 11.2 |
+| Decide where breakout traffic is inspected. | Cloud security service; Firewall in each site; Regional hubs | 11.3 |
+| Decide whether to source SD-WAN and security service edge together. | Single SASE vendor; Separate SD-WAN and SSE vendors; SSE only, keep private WAN | 11.4 |
+| Decide the resilience level for store WAN connectivity. | Fixed link plus cellular, offline mode; Two fixed links, cellular, offline mode; Single link, offline mode only | 11.5 |
+
+: Decisions from Chapter 11
+
+## F.12 Chapter 12: Connecting Sites and Clouds
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide the interconnect design for important services. | Two links in two locations; Two links in one location; One link with internet backup | 12.1 |
+| Decide how to connect to clouds and partners after the data centre closes. | Own hubs in colocation; Cloud exchange through a colocation provider; Network-as-a-service only | 12.2 |
+| Decide where traffic between cloud workloads is inspected. | Central firewalls in the transit hub; Distributed controls per network; Mixed: central for zones, distributed within | 12.3 |
+| Decide how to connect a second cloud with modest traffic. | Through the colocation hub; Direct cross-cloud interconnect; Internet tunnels | 12.4 |
+| Decide the target for remote user access. | Zero trust application access for all; Zero trust plus VPN for exceptions; VPN in the cloud | 12.5 |
+
+: Decisions from Chapter 12
+
+## F.13 Chapter 13: Addressing, Naming and Network Standards
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how cloud networks receive address ranges. | Automatically from IPAM through the landing zone; On request from the network team; Team choice within a reserved block | 13.1 |
+| Decide the IPv6 approach for the next three years. | Public services and new clusters; Dual stack everywhere; IPv4 only, IPv6 disabled | 13.2 |
+| Decide where private DNS resolution is hosted. | Cloud provider resolvers plus hub resolvers; Enterprise DNS suite everywhere; Directory service DNS extended to clouds | 13.3 |
+| Decide how strictly sites must follow the reference design. | All sites, converged during refresh; New sites only; All sites within a deadline | 13.4 |
+| Decide what drives network changes. | Source of truth and pipelines; Templates with manual application; Device-by-device changes | 13.5 |
+
+: Decisions from Chapter 13
+
+## F.14 Chapter 14: Network Sourcing and Wireless
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how to source store links across nine countries. | Aggregator for all stores; One carrier per country; Carrier per country for fibre, aggregator for gaps | 14.1 |
+| Decide the sourcing model for store networks. | Managed service with retained policy; Network as a service; Self-run | 14.2 |
+| Decide when to refresh store Wi-Fi. | With store refurbishments; With the device rollout; Fleet-wide at once | 14.3 |
+| Decide the wireless technology for a large warehouse with robots. | Wi-Fi with a site-specific design; Private cellular; Both, by area | 14.4 |
+| Decide the main measure in network supplier reviews. | Supplier-reported service levels; Enterprise telemetry per site; Business incidents attributed to network | 14.5 |
+
+: Decisions from Chapter 14
+
+## F.15 Chapter 15: Cloud Operating Model and Organization
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide who runs cloud resources of applications. | Product teams with platform support; Central operations team; Managed service provider | 15.1 |
+| Decide how to staff new cloud platform roles. | Reskill existing staff; Hire experienced engineers; Partners with knowledge transfer | 15.2 |
+| Decide how cloud infrastructure changes are approved. | Automated standard changes with peer review; Change board for all changes; Board only for high-risk changes | 15.3 |
+| Decide the source of configuration records for cloud resources. | Generated from code and cloud APIs; Discovery tools only; Manual entry | 15.4 |
+| Decide who approves a new cloud service for use. | Design authority; Platform team within criteria; Product teams freely | 15.5 |
+
+: Decisions from Chapter 15
+
+## F.16 Chapter 16: Landing Zones, Identity and Guardrails
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how to build the first landing zone. | Provider accelerator, adapted; Custom design in code; Partner-built | 16.1 |
+| Decide the granularity of accounts. | Account per application and environment; Account per domain and environment; Few large accounts | 16.2 |
+| Decide how administrators gain privileged cloud access. | Just-in-time elevation with approval; Standing access for a small group; Privileged access workstations plus just-in-time | 16.3 |
+| Decide how new guardrails are introduced. | Detect first, then prevent; Prevent immediately; Prevent in new accounts, detect in old | 16.4 |
+| Decide approval for new accounts. | Automatic for all, guardrails decide; Automatic for non-production, review for production; Review for all | 16.5 |
+
+: Decisions from Chapter 16
+
+## F.17 Chapter 17: Sovereignty, Regulation and Data Residency
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide the default sovereignty level for new workloads. | Level 0: EU regions and standard terms; Level 1: customer-controlled keys; Level 2 or 3 for all | 17.1 |
+| Decide how to track regulatory change affecting cloud. | Legal and compliance track, architecture assesses impact; Provider updates as the main source; External advisers on demand | 17.2 |
+| Decide where health data of a retail pharmacy business is hosted. | Certified national service; Primary cloud region with certification; Keep in colocation | 17.3 |
+| Decide where workloads with operational sovereignty needs run. | Provider's sovereign partition; Joint venture or licensed operator; European provider | 17.4 |
+| Decide how sovereignty is managed across the estate. | Levels per workload in the inventory; Enterprise-wide level; Case by case | 17.5 |
+
+: Decisions from Chapter 17
+
+## F.18 Chapter 18: Concentration, Exit and Provider Risk
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how to treat concentration on the primary provider. | Accept with exit plans and multi-region designs; Alternative provider for critical functions; Spread workloads across providers | 18.1 |
+| Decide how deeply to assess the primary cloud provider. | Certifications and reports only; Reports, questionnaire and outage review; Full assessment with audits | 18.2 |
+| Decide the target environment for stressed exit of important services. | Another hyperscaler; Regional provider with containers and open databases; Colocation with standby hardware | 18.3 |
+| Decide the portability requirement for a new important service. | Portable data and compute; Portable data only; No portability requirement | 18.4 |
+| Decide the depth of yearly exit tests. | Data restore for all important services; Rebuild one important service per year, rotating; Tabletop only | 18.5 |
+
+: Decisions from Chapter 18
+
+## F.19 Chapter 19: Infrastructure Resilience Strategy
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide who sets recovery objectives for applications. | Business service owners through tolerances; Infrastructure teams by tier; Each application owner | 19.1 |
+| Decide the regional design for tier 1 services. | Active-passive with tested failover; Active-active; Multi-zone plus offline modes | 19.2 |
+| Decide where the isolated recovery environment runs. | Separate organization in the same provider; Different provider or regional provider; Managed recovery service | 19.3 |
+| Decide how long stores must operate without central systems. | 2 hours; 8 hours; A full day | 19.4 |
+| Decide how tier 1 regional failover is tested. | Yearly planned failover; Twice yearly, one unannounced; Continuous active-active with traffic shifts | 19.5 |
+
+: Decisions from Chapter 19
+
+## F.20 Chapter 20: Infrastructure Standards and Lifecycle
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how strictly the catalogue is enforced for new work. | Automated enforcement in landing zones and pipelines; Design review only; Advisory | 20.1 |
+| Decide the source of container base images. | Build in house from a minimal distribution; Subscribe to vendor-hardened images; Mix: vendor images for runtimes, in house for special cases | 20.2 |
+| Decide how to handle servers past their standard life that host workloads leaving within a year. | Extend with third-party support; Replace with temporary capacity; Accelerate migration | 20.3 |
+| Decide how telemetry is collected across the estate. | Open-standard collectors to chosen back ends; Single vendor's agents; Provider-native tools per cloud | 20.4 |
+| Decide how to handle a platform reaching end of support next year. | Upgrade in place; Replace during migration; Buy extended support with exit date | 20.5 |
+
+: Decisions from Chapter 20
+
+## F.21 Chapter 21: Sustainable Infrastructure
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide the method for cloud emissions in the footprint. | Provider reports; Spend-based estimates; Usage-based models | 21.1 |
+| Decide the main lever to cut facility emissions. | Exit to efficient providers; Improve own facilities; Buy renewable electricity | 21.2 |
+| Decide whether to place flexible workloads by grid intensity. | Yes, for batch and training; No, keep with primary data; Only for new workloads | 21.3 |
+| Decide the laptop refresh cycle. | Four years; Five years with battery service; Three years | 21.4 |
+| Decide how to set the technology emissions target. | Per unit of business; Absolute reduction; Both | 21.5 |
+
+: Decisions from Chapter 21
+
+## F.22 Chapter 22: AI and Accelerated Infrastructure Strategy
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how to forecast AI capacity. | From the AI portfolio, quarterly; From current usage trends; Reserve generously and resell | 22.1 |
+| Decide the channel for a steady, high-volume inference workload. | Model service with provisioned throughput; Self-hosted open-weight model on reserved instances; Owned accelerators in colocation | 22.2 |
+| Decide where to obtain training capacity when the primary cloud is short. | Specialized GPU cloud; Wait for primary cloud capacity; Smaller model or fewer runs | 22.3 |
+| Decide how applications reach models. | Through the AI platform gateway only; Directly to cloud catalogues with landing zone policies; Mixed by sensitivity | 22.4 |
+| Decide where to run a steady inference workload with customer data. | Primary cloud region with provisioned throughput; Self-hosted in primary cloud on reserved instances; Sovereign or European AI capacity | 22.5 |
+
+: Decisions from Chapter 22
+
+## F.23 Chapter 23: Measuring and Evolving the Estate
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide the shape of the infrastructure scorecard. | A dozen outcome indicators across dimensions; Detailed operational dashboard; Single headline cost measure | 23.1 |
+| Decide what to compare infrastructure costs against. | Own trend in unit costs; Peer benchmarks with matched definitions; Published industry averages | 23.2 |
+| Decide how far AI may act on infrastructure. | Assist only: summaries and suggestions; Read-only agents for diagnostics; Agents with limited write access and approvals | 23.3 |
+| Decide how often to review infrastructure strategy. | Quarterly scorecard and yearly strategy; Yearly only; Continuous with triggers | 23.4 |
+| Decide how to track signals. | Short list tied to decisions; Broad horizon scanning; Rely on providers and analysts | 23.5 |
+
+: Decisions from Chapter 23

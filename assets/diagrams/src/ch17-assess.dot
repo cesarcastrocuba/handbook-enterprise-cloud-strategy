@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=LR; q [label="Question from\nboard or customer"]; d [label="Data and\nobligations"]; l [label="Level needed\nper workload"]; c [class="focal", label="Controls and\nplacement"]; r [label="Residual risk\naccepted"]; q -> d; d -> l; l -> c; c -> r;
+}

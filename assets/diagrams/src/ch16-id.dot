@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; e [label="Enterprise identity\nprovider"]; f [label="Federation\nto clouds"]; r [label="Roles per account\nand group"]; j [class="focal", label="Just-in-time\nprivileged access"]; w [label="Workload\nidentities"]; e -> f; f -> r; r -> j; w -> r [style=dotted];
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=LR; a [label="Current"]; b [label="Mainstream\nsupport ends"]; c [class="focal", label="Extended\nsupport"]; d [label="End of life:\nno fixes"]; a -> b; b -> c; c -> d;
+}

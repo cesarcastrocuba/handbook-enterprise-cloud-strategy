@@ -1,0 +1,42 @@
+# Reading order for the book. Every manuscript/*.qmd file must appear exactly once.
+front:
+  - front-matter/document-control.qmd
+  - front-matter/introduction.qmd
+  - front-matter/cloud-strategist-role.qmd
+chapters:
+  - chapters/ch01-cloud-and-infrastructure-strategy-foundations.qmd
+  - chapters/ch02-knowing-the-infrastructure-estate.qmd
+  - chapters/ch03-sourcing-models-and-provider-selection.qmd
+  - chapters/ch04-business-cases-contracts-and-licensing.qmd
+  - chapters/ch05-workload-placement-strategy.qmd
+  - chapters/ch06-data-centre-strategy.qmd
+  - chapters/ch07-private-and-hybrid-cloud.qmd
+  - chapters/ch08-edge-stores-and-workplace-infrastructure.qmd
+  - chapters/ch09-migration-and-modernization-portfolio.qmd
+  - chapters/ch10-enterprise-network-strategy.qmd
+  - chapters/ch11-wide-area-networking.qmd
+  - chapters/ch12-connecting-sites-and-clouds.qmd
+  - chapters/ch13-addressing-naming-and-network-standards.qmd
+  - chapters/ch14-network-sourcing-and-wireless.qmd
+  - chapters/ch15-cloud-operating-model-and-organization.qmd
+  - chapters/ch16-landing-zones-identity-and-guardrails.qmd
+  - chapters/ch17-sovereignty-regulation-and-data-residency.qmd
+  - chapters/ch18-concentration-exit-and-provider-risk.qmd
+  - chapters/ch19-infrastructure-resilience-strategy.qmd
+  - chapters/ch20-infrastructure-standards-and-lifecycle.qmd
+  - chapters/ch21-sustainable-infrastructure.qmd
+  - chapters/ch22-ai-and-accelerated-infrastructure-strategy.qmd
+  - chapters/ch23-measuring-and-evolving-the-estate.qmd
+back:
+  - back-matter/conclusions.qmd
+appendices:
+  - appendices/appendix-a-worked-cloud-strategy-cases.qmd
+  - appendices/appendix-b-artifact-templates.qmd
+  - appendices/appendix-c-reference-models-and-viewpoints.qmd
+  - appendices/appendix-d-review-checklist.qmd
+  - appendices/appendix-e-pattern-and-anti-pattern-catalog.qmd
+  - appendices/appendix-f-decision-catalog.qmd
+  - appendices/appendix-g-standards-frameworks-and-regulations.qmd
+  - appendices/appendix-h-glossary.qmd
+references:
+  - back-matter/references.qmd

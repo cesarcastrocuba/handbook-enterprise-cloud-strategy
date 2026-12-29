@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; d [label="Data centre hub:\nall roles"]; c [class="focal", label="Two colocation hubs:\ninterconnects, WAN,\nexchange"]; p [label="Payment processor\nlink late"]; x [label="Fix: temporary\ntunnel, then exchange"]; z [label="Zero trust access"]; d -> c; c -> z; c -> p [style=dashed]; p -> x [style=dashed];
+}

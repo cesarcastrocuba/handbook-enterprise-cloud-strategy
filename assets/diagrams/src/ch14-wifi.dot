@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; d [label="Devices: handhelds,\nlabels, cameras"]; c [label="Coverage: aisles,\nracks, cold rooms"]; s [label="Survey and\ndesign"]; w [class="focal", label="Access points,\nbands, segments"]; d -> s; c -> s; s -> w;
+}

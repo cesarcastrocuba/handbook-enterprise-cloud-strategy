@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; f [label="Fit: services,\nregions, skills"]; c [label="Commercial:\nprice, terms,\ncommitments"]; r [label="Risk: resilience,\nsecurity, jurisdiction"]; e [label="Exit: portability,\nexport, assistance"]; s [class="focal", label="Weighted score\nwith evidence"]; f -> s; c -> s; r -> s; e -> s;
+}

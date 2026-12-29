@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; w [label="WAN and\nSD-WAN hubs"]; c1 [label="Primary cloud\non-ramp"]; c2 [label="Second cloud\non-ramp"]; p [label="Partners and\nprocessors"]; h [class="focal", label="Colocation hub:\nrouting, inspection"]; w -> h; h -> c1; h -> c2; h -> p;
+}

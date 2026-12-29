@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; p [label="Public DNS:\ncustomer-facing\ndomains"]; r [class="focal", label="Resolvers in hubs\nand clouds"]; c [label="Cloud private\nzones"]; o [label="On-premises\nand directory zones"]; r -> c; r -> o; p -> r [style=dotted];
+}

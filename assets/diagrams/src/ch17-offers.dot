@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; r [label="EU regions with\ndata boundary"]; p [label="Separate partition\nwith EU operations"]; j [class="focal", label="Joint venture or\nlicensed operator"]; e [label="European provider\nunder EU control"]; r -> p [label="more control"]; p -> j; j -> e;
+}

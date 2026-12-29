@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=LR; d [label="Defaults by\nworkload type"]; f [label="Filters: law,\nautonomy"]; x [class="focal", label="Exceptions with\nreasons and dates"]; r [label="Yearly review"]; d -> f; f -> x; x -> r;
+}

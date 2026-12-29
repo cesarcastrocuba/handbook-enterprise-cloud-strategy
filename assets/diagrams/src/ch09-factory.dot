@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=LR; a [label="Assess"]; p [label="Plan and\ndesign"]; m [class="focal", label="Migrate\nand test"]; c [label="Cut over"]; d [label="Decommission"]; a -> p; p -> m; m -> c; c -> d;
+}

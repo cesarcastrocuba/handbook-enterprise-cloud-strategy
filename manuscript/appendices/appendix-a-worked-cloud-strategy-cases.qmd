@@ -1,0 +1,122 @@
+# Appendix A — Worked Cloud Strategy Cases on the Reference Scenario
+
+The chapters develop the infrastructure strategy of the reference retailer one decision at a time.
+This appendix assembles those steps. A.1 describes the organization and its estate. A.2 shows the
+estate before and after the three years of the cases. A.3 groups the failures, A.4 lists the
+canonical facts and A.5 indexes the cases by chapter.
+
+All figures are illustrative. They describe a fictitious company and are not benchmarks.
+
+## A.1 The Reference Organization
+
+**Context.** The reference retailer is the fictitious, mid-size omnichannel retailer of the
+companion series. It sells through about 180 own stores, 40 stores of an acquired chain and 62
+franchise stores. It also sells through a web shop, a mobile app and a marketplace, in nine
+countries of Europe. It employs about 7,200 people and runs about 150 applications, 23 of which
+support its six important business services.
+
+**The estate.** At year 0, the estate held about 1,900 instances: 980 virtual machines and 210
+physical servers in an owned primary data centre, 450 cloud instances in 31 accounts and 260 store
+servers. A secondary data centre ran in colocation. Infrastructure cost about 41 million euros a
+year, staff excluded.
+
+| Team | Responsible for | Appears above all in |
+| :--- | :--- | :--- |
+| Infrastructure strategy (chief architect) | Strategy, placement policy, scorecard | Chapters 1, 5 and 23 |
+| Cloud platform | Landing zones, accounts, guardrails, cloud networks | Chapters 15 and 16 |
+| Infrastructure and data centre | Data centres, hypervisors, base images | Chapters 6, 7 and 20 |
+| Store technology with a managed service provider | Store kit, store networks | Chapters 8, 11 and 14 |
+| Network | Strategy, hubs, interconnects, addressing | Chapters 10, 12 and 13 |
+| Procurement and finance | Selections, commitments, contracts | Chapters 3, 4 and 14 |
+| Security, risk and legal | Sovereignty, exit, resilience | Chapters 17–19 |
+
+: Teams in the cases
+
+## A.2 The Estate before and after
+
+| Aspect | Year 0 | Year 3 |
+| :--- | :--- | :--- |
+| Workloads in public cloud | About 35 % | About 75 % target; 105 applications placed in the primary cloud |
+| Data centres | Owned primary, colocation secondary | Owned primary closed in month 30; about 12 racks in colocation |
+| Cloud accounts | 31 hand-built, then 42 | 120, vended through the landing zone |
+| Hypervisors | Three, one from the acquisition | One on premises, plus Kubernetes in cloud and at the edge |
+| Store infrastructure | 260 servers of 7 models | One standard kit with central updates |
+| Store network | Private circuits, 20 Mbit/s, no backup | Fibre or broadband with cellular backup and SD-WAN |
+| Network hub | In the primary data centre | Two colocation hubs in two metros |
+| Server base images | 17 | 4 |
+| Applications | About 150 | About 121 |
+
+: The retailer's estate at year 0 and year 3
+
+## A.3 The Failures Together
+
+| Group | Failures | Lesson |
+| :--- | :--- | :--- |
+| Unknown dependencies | Price-label server switched off as unclaimed (2); store backup system found in month 26 (6); terminals with a hard-coded address (13) | Inventories must include owners and flows, and names beat addresses |
+| Plans that slipped | Commitment sized to a migration plan that slipped (3, 4); SD-WAN late for wave 3 (9, 10); fibre lead times (14); payment processor link late (12) | Flexibility clauses, early network work and temporary paths |
+| Edge autonomy | Price-label application placed in the cloud (5); one day of cached prices (8); stores offline beyond design (19) | Test autonomy per function and cache enough for the longest outage |
+| Tools and platforms | Backup tool lacking snapshot support (7); secrets tied to one provider (18); stateful services that could not be redeployed (20) | Check supporting tools and hidden dependencies before moves |
+| Change at scale | Policy rolled out to all accounts at once (16); on-call gap after the reorganization (15) | Stage releases and test the operating model |
+| Measures | Weak cellular signal hidden until failover tests (11); AI growth in emissions (21); quota hit at peak (22); total cost as headline (23) | Test before relying on a path; measure per unit; plan quotas |
+
+: The failures of the worked examples by group (chapter numbers in brackets)
+
+## A.4 Canonical Facts
+
+| Fact | Value | Chapters |
+| :--- | :--- | :--- |
+| Stores | About 180 own, 40 of the acquired chain, 62 franchise | 1, 8, 11 |
+| Infrastructure spend at year 0 | About 41 million euros a year: data centres and hosting 15, cloud 11, network and telecom 9, workplace and store 6 | 1, 2, 4 |
+| Instances at year 0 | About 1,900: 980 virtual machines, 210 physical servers, 450 cloud instances, 260 store servers | 2, 6 |
+| Infrastructure contracts | 63, about 34 million euros a year; 7 tier 1 providers | 2, 18 |
+| Important business services | Six; tolerances from 2 hours (store sales) to 24 hours (replenishment); online ordering 4 hours | 1, 19 |
+| Provider selection | 14 weeks; effective rates about 22 % lower; incumbent kept | 3 |
+| Cloud commitment | About 38 million euros over three years; yearly minimums of 10, 13 and 15 million; carry-over once | 4 |
+| Placement of 150 applications | 105 public cloud, 27 SaaS, 7 edge, 3 colocation, 8 retired | 5 |
+| Primary data centre | Built 2009; PUE 1.9; closed in month 30; about 6.8 million euros a year of facility costs stopped | 6 |
+| Virtualization | Renewal 2.7 times; about 1.8 million euros paid over three years instead of 5.7 | 7 |
+| Store kit | One small node, two in the 12 largest stores; field visits about 310 to 90 a month | 8 |
+| Migration waves | Wave 2: 38 applications; wave 3: 46; wave 4: 39; SaaS track 13 | 9 |
+| Network and telecom | About 9 million euros a year, to about 7.6 million by the end of year 2 | 10, 11 |
+| Network hubs | Two colocation hubs; two 10 Gbit/s links from each to two provider locations | 12 |
+| Domains | About 640 across 5 registrars, then 2 | 13 |
+| Cloud accounts | 31, 42 at the end of wave 1, 120 by year 3; 34 preventive and 60 detective policies | 16 |
+| Sovereignty levels | 128 applications level 0, 19 level 1, 3 level 2 | 17 |
+| Exit | Stressed exit target 4 weeks; planned exit 9 months; 19 exit plans | 18 |
+| Region outage | Year 3; tier 1 in the second region after 2 hours 50 minutes; stores offline 3 hours 20 minutes | 19 |
+| Base images | 17 server images to 4; 41 container images to 6 | 20 |
+| Emissions per online order | About 45 % lower by year 3 | 21, 23 |
+| AI workloads | Contact centre assistant, demand forecasting, queue detection; no accelerators bought | 22 |
+| Cost per online order | About 14 % lower by year 3, with orders up about 30 % | 23 |
+
+: Canonical facts of the reference scenario in this book
+
+## A.5 Index of Cases by Chapter
+
+| Chapter | Worked example | Failure |
+| :--- | :--- | :--- |
+| 1 | Writing the retailer's infrastructure strategy on four pages | "Cloud by default" would have pushed store systems to the cloud |
+| 2 | Finding 1,900 instances and who owns them | A price-label server was switched off as unclaimed |
+| 3 | Choosing the primary provider again after five years | The commitment assumed waves that slipped |
+| 4 | A three-year commitment without lock-in | Year 1 used 9.1 million euros against a 10 million minimum |
+| 5 | Placing 150 applications | Label printing stopped in a WAN outage |
+| 6 | Closing the primary data centre | The store backup system was found in month 26 |
+| 7 | Leaving a virtualization contract | The backup tool lacked snapshot support for the new hypervisor |
+| 8 | A standard kit for 220 stores | Tills sold at old prices for 90 minutes |
+| 9 | Planning waves two to four | Wave 3 depended on a late SD-WAN rollout |
+| 10 | A network strategy for nine countries | The strategy missed the dependency between WAN and wave 3 |
+| 11 | Replacing the store MPLS network | Cellular signal too weak in 9 of 40 stores |
+| 12 | One network hub for two clouds and a data centre | The payment processor's link came late |
+| 13 | Untangling overlapping addresses after the acquisition | Payment terminals held the old gateway address |
+| 14 | Choosing carriers for 220 stores | Fibre lead times over 90 days for 31 stores |
+| 15 | From a cloud team to a cloud operating model | A night failover went unacknowledged for 70 minutes |
+| 16 | A landing zone for 42 accounts becomes one for 120 | A policy release broke batch jobs in 14 accounts |
+| 17 | Answering the board's sovereignty question | The first key design left keys with the provider |
+| 18 | An exit plan the auditors accepted | The rebuild test failed on a provider-specific secrets service |
+| 19 | A region outage on a Saturday | Stores stayed offline beyond their design |
+| 20 | Four base images instead of seventeen | 23 stateful services could not be redeployed |
+| 21 | Halving the emissions of the estate | AI workloads added about 6 % to the footprint |
+| 22 | Capacity for three AI workloads | The assistant hit a regional quota in December |
+| 23 | The infrastructure scorecard after three years | The first board report led with total cost |
+
+: Worked examples and their failures by chapter

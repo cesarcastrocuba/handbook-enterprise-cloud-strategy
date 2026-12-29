@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; s [class="focal", label="Year 3 scorecard:\n12 indicators"]; m [label="Most targets met"]; c [label="Total cost up 12 %;\nboard alarmed"]; x [label="Fix: unit cost per\norder as headline"]; s -> m; s -> c [style=dashed]; c -> x [style=dashed];
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; d [label="Dependency\ngroups"]; r [label="Risk and\ncomplexity"]; t [label="Deadlines:\nleases, contracts"]; w [class="focal", label="Waves of\n10-30 applications"]; d -> w; r -> w; t -> w;
+}

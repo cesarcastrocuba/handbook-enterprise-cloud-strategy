@@ -1,0 +1,200 @@
+hub: https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library
+book: ECS
+references:
+  groups:
+    strategy-and-sourcing:
+    - aws-cloud-adoption-framework
+    - axelos-itil-4
+    - briggs-2017-enterprise-cloud-strategy
+    - cloud-security-alliance-cloud-controls-matrix
+    - eu-directive-2022-2555
+    - google-cloud-adoption-framework
+    - iso-iec-19086-1
+    - iso-iec-19770-1
+    - iso-iec-22123-1
+    - iso-iec-27001
+    - iso-iec-27017
+    - iso-iec-27018
+    - nist-sp-800-145
+    - microsoft-cloud-adoption-framework
+    - eu-regulation-2016-679
+    - eu-regulation-2022-2554
+    - eu-regulation-2023-2854
+    - eu-regulation-2024-1689
+    - storment-2023-cloud-finops
+    hosting-and-placement:
+    - en-50600
+    - eu-regulation-2024-1364
+    - eu-directive-2023-1791
+    - iso-22301
+    - iso-iec-30134-2
+    - ansi-tia-942
+    enterprise-networks:
+    - nist-sp-800-215
+    - rfc-8200
+    - rfc-1918
+    - nist-sp-800-207
+    - rfc-6598
+    governance-sovereignty-and-risk:
+    - european-commission-cloud-sovereignty-framework
+    - european-commission-2026-proposal-cloud-ai
+    - iso-iec-20000-1
+    - iso-iec-27036-series
+    standards-value-and-evolution:
+    - eu-directive-2022-2464
+    - iso-iec-21031
+    - opentelemetry-specification
+    - ghg-protocol-scope-2-guidance
+    - ghg-protocol-corporate-standard
+glossary:
+  groups:
+    terms:
+      columns:
+      - Term
+      - Meaning
+      - Defined in
+      terms:
+        account-hierarchy: 16.2.2
+        account-vending: 16.5.1
+        address-plan: 13.1.2
+        autonomy: 5.1.2
+        availability-class: 6.2.2
+        base-image: 20.2.2
+        bring-your-own-licence: 4.4.2
+        circularity: 21.4.2
+        cloud-centre-of-excellence: 15.1.1
+        cloud-commitment: 2.2.3
+        cloud-exchange: 12.2.2
+        cloud-marketplace: 4.2.3
+        colocation: 3.2.2
+        colocation-hub: 12.2.1
+        concentration: '18.1'
+        configuration-record: 15.4.1
+        contract-register: 2.2.1
+        control-plane: 7.4.3
+        converged-infrastructure: 7.3.2
+        cut-over: 9.2.4
+        data-boundary: 17.4.1
+        data-centre-exit: 6.1.4
+        data-sovereignty: 17.1.1
+        decision-rights: 15.5.5
+        dedicated-interconnect: 12.1.1
+        dependency-group: 2.3.3
+        design-authority: 1.5.3
+        detective-guardrail: 16.4.2
+        digital-sovereignty: '17.1'
+        disposition: 9.1.1
+        path-diversity: 11.1.4
+        configuration-drift: 15.4.3
+        dual-stack: 13.2.2
+        due-diligence: 3.4.5
+        edge: 8.1.1
+        edge-tier: 8.1.2
+        endpoint-management: 8.4.2
+        spend-commitment: 4.2.2
+        exception: 5.5.3
+        exit-strategy: 18.3.1
+        extended-support: 20.5.3
+        federation: 16.3.1
+        finops: 23.2.1
+        guardrail: '16.4'
+        hybrid-stack: 5.2.3
+        hyperconverged-infrastructure: 7.3.3
+        hyperscaler: 3.1.1
+        hypervisor: 7.1.4
+        immutable-copy: 19.3.2
+        impact-tolerance: 19.1.1
+        inference: 22.1.3
+        infrastructure-inventory: 2.1.6
+        infrastructure-scorecard: 23.4.1
+        standards-catalogue: 20.1.1
+        infrastructure-strategy: 1.1.1
+        internet-transport: 11.1.2
+        ip-address-management: 13.1.3
+        isolated-recovery-environment: 19.3.3
+        landing-zone: 16.1.1
+        large-legacy-platform: 9.3.1
+        licence-metric: 4.4.1
+        lifecycle-state: 20.1.2
+        local-internet-breakout: 11.3.1
+        managed-network-service: 14.2.1
+        migration-factory: 9.4.1
+        migration-wave: 9.2.2
+        minimum-viable-company: 19.3.4
+        multi-cloud: 3.3.4
+        multicloud-network-platform: 12.4.3
+        network-as-a-service: 14.2.2
+        network-domain: 10.2.1
+        network-landing-zone: 12.3.2
+        network-service: 10.1.1
+        network-source-of-truth: 13.5.1
+        offline-operation: 11.5.3
+        operational-sovereignty: 17.1.2
+        outcome-indicator: 23.1.1
+        placement-policy: 5.5.1
+        platform-team: 15.1.3
+        policy-as-code: 16.4.4
+        power-usage-effectiveness: 6.2.3
+        preventive-guardrail: 16.4.1
+        primary-provider: 3.3.2
+        private-cellular-network: 14.4.1
+        private-circuit: 11.1.1
+        private-cloud: 3.2.4
+        private-dns: 13.3.2
+        private-endpoint: 12.3.4
+        protective-dns: 13.3.4
+        provider-tier: 18.2.1
+        provisioned-throughput: 22.4.3
+        rack-density: 6.4.3
+        reconciliation: 2.5.2
+        reference-design: 13.4.2
+        refresh-cycle: 20.3.2
+        cloud-region: 19.2.2
+        register-of-arrangements: 18.2.5
+        rehost: 9.1.3
+        repatriation: 5.4.1
+        replatform: 9.1.4
+        reservation: 4.2.1
+        reserved-capacity: 22.2.3
+        resilience-tier: 19.1.2
+        risk-appetite: 1.2.3
+        sase: 11.4.1
+        sd-wan: 11.2.1
+        rebuild-test: 18.5.3
+        sovereign-partition: 17.4.2
+        specialized-gpu-cloud: 22.3.1
+        spot-capacity: 22.2.2
+        staged-rollout: 8.3.3
+        standard-kit: 8.3.1
+        stressed-exit: 18.3.3
+        switching: 4.3.4
+        technological-sovereignty: 17.1.4
+        technology-footprint: 21.1.2
+        telecom-expense-management: 14.1.5
+        transit-hub: 12.3.1
+        transition-architecture: 10.3.4
+        unit-cost: 23.2.2
+        virtual-desktop: 8.4.3
+        workload-identity: 16.3.4
+        workload-placement: 5.1.6
+        zero-trust-network-access: 11.4.3
+        zero-touch-provisioning: 8.3.4
+        availability-zone: 19.2.1
+      caption: Terms used in this handbook
+    acronyms:
+      columns:
+      - Acronym
+      - Meaning
+      - See
+      terms:
+        byol-acronym: 4.4.2
+        cmdb-acronym: 15.4.1
+        dora-acronym: 17.2.4
+        gdpr-acronym: 17.2.1
+        ipam-acronym: 13.1.3
+        mpls-acronym: 11.1.1
+        pue-acronym: 6.2.3
+        sse-acronym: 11.4.1
+        vdi-acronym: 8.4.3
+        ztna-acronym: 11.4.3
+      caption: Acronyms used in this handbook

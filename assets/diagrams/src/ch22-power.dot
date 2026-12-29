@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; d [label="Demand forecast"]; p [label="Power and\ncooling available"]; l [label="Data location\nand latency"]; s [class="focal", label="Site: cloud region,\nspecialized colocation,\nedge"]; d -> s; p -> s; l -> s;
+}

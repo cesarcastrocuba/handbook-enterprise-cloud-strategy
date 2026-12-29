@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; e [label="Enterprise private\naddress space"]; r1 [label="Region or\ncloud block"]; r2 [label="Sites block"]; v [label="Environment:\nprod, non-prod"]; n [class="focal", label="Networks and\nsubnets"]; e -> r1; e -> r2; r1 -> v; v -> n; r2 -> n;
+}

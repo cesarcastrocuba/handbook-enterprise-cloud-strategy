@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; o [label="Owned data centre:\nenterprise owns\nand runs"]; c [label="Colocation:\nenterprise runs,\noperator hosts"]; m [label="Managed hosting:\nprovider runs\nenterprise's systems"]; p [class="focal", label="Public cloud:\nprovider owns\nand runs platform"]; o -> c; c -> m; m -> p;
+}

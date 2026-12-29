@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; d [label="Delivery: lead\ntimes, on time"]; o [label="Operations: availability,\ntime to repair"]; e [class="focal", label="Experience: site\nand application\nperformance"]; c [label="Commercial: invoices,\ncredits"]; d -> e; o -> e; c -> e [style=dotted];
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=LR; e [label="Emerging:\ntrial only"]; p [class="focal", label="Preferred:\ndefault for new work"]; a [label="Allowed:\nwith reason"]; c [label="Contained:\nno new use"]; r [label="Retired:\nremoval date"]; e -> p; p -> a [style=dotted]; a -> c; c -> r;
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; g [label="GDPR: personal\ndata and transfers"]; d [label="Data Act: switching\nand interoperability"]; n [label="NIS2: supply chain\nand risk measures"]; r [label="DORA: ICT third-party\nrisk for finance"]; s [class="focal", label="Infrastructure\nstrategy"]; g -> s; d -> s; n -> s; r -> s;
+}

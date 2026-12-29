@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; i [label="Remove idle\nand unused"]; c [label="Consolidate and\nvirtualize"]; f [label="Facility efficiency:\ncooling, power"]; e [class="focal", label="Lower energy\nper unit of work"]; i -> e; c -> e; f -> e;
+}

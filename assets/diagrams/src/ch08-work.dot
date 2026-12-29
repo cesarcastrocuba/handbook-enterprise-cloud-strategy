@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; o [label="Office staff:\nlaptops"]; s [label="Store staff:\nshared devices,\nhandhelds"]; p [label="Partners and\ncontractors:\nvirtual desktops"]; m [class="focal", label="One endpoint\nmanagement and\nidentity"]; o -> m; s -> m; p -> m;
+}

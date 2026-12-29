@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; s [label="Single national\ncarrier per country"]; a [class="focal", label="Aggregator: many\nlocal providers,\none contract"]; m [label="Mix: carrier for\nhubs, aggregator\nfor sites"]; s -> m; a -> m;
+}

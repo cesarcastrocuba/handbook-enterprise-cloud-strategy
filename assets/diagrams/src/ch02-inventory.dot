@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; h [label="Hypervisors\n980"]; p [label="Network scan\n210"]; c [label="Cloud inventory\n450"]; st [label="Stores\n260"]; i [class="focal", label="Inventory: 1,900\ninstances, 71 without\nowner"]; o [label="Switch off\nunclaimed after\n30 days"]; f [label="Price-label printer\nserver restarted\nnext morning"]; h -> i; p -> i; c -> i; st -> i; i -> o; o -> f [style=dashed];
+}

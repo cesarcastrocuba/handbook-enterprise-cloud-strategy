@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; r [label="Provider region:\ncontrol plane"]; s [class="focal", label="Hybrid stack in\nenterprise site"]; w [label="Local workloads:\ndata, latency"]; d [label="Disconnected\nmode, if offered"]; r -> s; s -> w; s -> d [style=dotted];
+}

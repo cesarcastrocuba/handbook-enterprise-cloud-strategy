@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; s [label="SaaS supplier's\nplatform"]; p [class="focal", label="Public cloud\nregions"]; h [label="Provider's hybrid\nstack on premises"]; c [label="Private cloud in\ncolocation"]; e [label="Edge: stores,\nwarehouses, plants"]; s -> p [style=invis]; p -> h; h -> c [style=invis]; c -> e [style=invis];
+}

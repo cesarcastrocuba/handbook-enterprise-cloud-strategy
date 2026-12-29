@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; s [label="Self-run: enterprise\nowns and operates"]; c [label="Co-managed: provider\noperates, enterprise\nsets policy"]; m [class="focal", label="Managed service:\nprovider operates\nto service levels"]; n [label="Network as a service:\nprovider owns, operates,\nbills per site or user"]; s -> c; c -> m; m -> n;
+}

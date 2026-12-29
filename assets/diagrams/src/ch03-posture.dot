@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; s [label="Single provider:\nsimplest,\nmost concentrated"]; p [class="focal", label="Primary provider\nplus exit plans"]; b [label="Best of breed:\nworkload chooses"]; a [label="Active multi-cloud:\nsame workload\non several"]; s -> p; p -> b; b -> a;
+}

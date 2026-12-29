@@ -1,0 +1,92 @@
+# Appendix G — Standards, Frameworks and Regulations
+
+This appendix lists the standards, frameworks and laws that the book cites, with what each one
+covers and the chapters that use it. Each is cited in the version that was current in December 2026.
+A standard or law that changes may change a recommendation, so the list is also a review list for
+the next edition. The full citations are in the References.
+
+## G.1 Cloud Computing and Data Centres
+
+| Standard or law | Title or subject | Chapters |
+| :--- | :--- | :--- |
+| [NIST SP 800-145]{source=nist-sp-800-145} | The NIST Definition of Cloud Computing | 1, 5, 7 |
+| [ISO/IEC 22123-1:2023]{source=iso-iec-22123-1} | Information Technology — Cloud Computing — Part 1: Vocabulary | 1 |
+| [ISO/IEC 19086-1:2016]{source=iso-iec-19086-1} | Information Technology — Cloud Computing — Service Level Agreement (SLA) Framework — Part 1: Overview and Concepts | 4 |
+| [ISO/IEC 27017:2015]{source=iso-iec-27017} | Information Technology — Security Techniques — Code of Practice for Information Security Controls Based on ISO/IEC 27002 for Cloud Services | 3 |
+| [ISO/IEC 27018:2025]{source=iso-iec-27018} | Information Security, Cybersecurity and Privacy Protection — Code of Practice for Protection of PII in Public Clouds Acting as PII Processors | 3 |
+| [EN 50600]{source=en-50600} | Information Technology — Data Centre Facilities and Infrastructures | 6 |
+| [ANSI/TIA-942-C]{source=ansi-tia-942} | Telecommunications Infrastructure Standard for Data Centers | 6 |
+| [ISO/IEC 30134-2:2016]{source=iso-iec-30134-2} | Information Technology — Data Centres — Key Performance Indicators — Part 2: Power Usage Effectiveness (PUE) | 6, 21 |
+
+: Cloud Computing and Data Centres cited in this book
+
+## G.2 Networks
+
+| Standard or law | Title or subject | Chapters |
+| :--- | :--- | :--- |
+| [RFC 1918]{source=rfc-1918} | Address Allocation for Private Internets | 13 |
+| [RFC 6598]{source=rfc-6598} | IANA-Reserved IPv4 Prefix for Shared Address Space | 13 |
+| [RFC 8200]{source=rfc-8200} | Internet Protocol, Version 6 (IPv6) Specification | 13 |
+| [NIST SP 800-207]{source=nist-sp-800-207} | Zero Trust Architecture | 10, 11, 12 |
+| [NIST SP 800-215]{source=nist-sp-800-215} | Guide to a Secure Enterprise Network Landscape | 10, 11, 14 |
+
+: Networks cited in this book
+
+## G.3 Service Management, Assets and Telemetry
+
+| Standard or law | Title or subject | Chapters |
+| :--- | :--- | :--- |
+| [ITIL 4]{source=axelos-itil-4} | ITIL 4: Foundation | 2, 15 |
+| [ISO/IEC 20000-1:2018]{source=iso-iec-20000-1} | Information Technology — Service Management — Part 1: Service Management System Requirements | 15 |
+| [ISO/IEC 19770-1:2017]{source=iso-iec-19770-1} | Information Technology — IT Asset Management — Part 1: IT Asset Management Systems — Requirements | 2 |
+| [OpenTelemetry Authors]{source=opentelemetry-specification} | OpenTelemetry Specification | 20 |
+
+: Service Management, Assets and Telemetry cited in this book
+
+## G.4 Security, Continuity and Suppliers
+
+| Standard or law | Title or subject | Chapters |
+| :--- | :--- | :--- |
+| [ISO/IEC 27001:2022]{source=iso-iec-27001} | Information Security, Cybersecurity and Privacy Protection — Information Security Management Systems — Requirements | 2, 3, 6, 15, 16 |
+| [ISO 22301:2019]{source=iso-22301} | Security and Resilience — Business Continuity Management Systems — Requirements | 6, 19 |
+| [ISO/IEC 27036 series]{source=iso-iec-27036-series} | Cybersecurity — Supplier Relationships | 18 |
+| [Cloud Controls Matrix]{source=cloud-security-alliance-cloud-controls-matrix} | Cloud Controls Matrix (CCM) | 3, 16, 18 |
+
+: Security, Continuity and Suppliers cited in this book
+
+## G.5 Sustainability
+
+| Standard or law | Title or subject | Chapters |
+| :--- | :--- | :--- |
+| [GHG Protocol Corporate Standard]{source=ghg-protocol-corporate-standard} | The Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard | 21 |
+| [GHG Protocol Scope 2 Guidance]{source=ghg-protocol-scope-2-guidance} | GHG Protocol Scope 2 Guidance | 21 |
+| [ISO/IEC 21031:2024]{source=iso-iec-21031} | Information Technology — Software Carbon Intensity (SCI) Specification | 21 |
+
+: Sustainability cited in this book
+
+## G.6 European Laws and Policy
+
+| Standard or law | Title or subject | Chapters |
+| :--- | :--- | :--- |
+| [AI Act]{source=eu-regulation-2024-1689} | Harmonised rules on artificial intelligence, as amended in 2026 | 4 |
+| [Regulation (EU) 2016/679]{source=eu-regulation-2016-679} | Regulation (EU) 2016/679 (General Data Protection Regulation). 2016. | 4, 5, 17 |
+| [Directive (EU) 2022/2555]{source=eu-directive-2022-2555} | Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the Union (NIS2). | 2, 17 |
+| [Regulation (EU) 2022/2554]{source=eu-regulation-2022-2554} | Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA). | 2, 17, 18 |
+| [Regulation (EU) 2023/2854]{source=eu-regulation-2023-2854} | Data Act | 3, 4, 17, 18, 23 |
+| [Directive (EU) 2023/1791]{source=eu-directive-2023-1791} | Directive (EU) 2023/1791 of the European Parliament and of the Council of 13 September 2023 on energy efficiency (Energy Efficiency Directive). | 6, 21 |
+| [Delegated Regulation (EU) 2024/1364]{source=eu-regulation-2024-1364} | Commission Delegated Regulation (EU) 2024/1364 of 14 March 2024 on the first phase of the establishment of a common Union rating scheme for data centres. | 6 |
+| [Directive (EU) 2022/2464]{source=eu-directive-2022-2464} | Directive (EU) 2022/2464 of the European Parliament and of the Council of 14 December 2022 as regards corporate sustainability reporting (CSRD). | 21 |
+| [Cloud and AI Development Act]{source=european-commission-2026-proposal-cloud-ai} | Proposal for a Cloud and AI Development Act | 17 |
+| [EU Cloud Sovereignty Framework]{source=european-commission-cloud-sovereignty-framework} | Cloud Sovereignty Framework | 17 |
+
+: European Laws and Policy cited in this book
+
+## G.7 Adoption Frameworks
+
+| Standard or law | Title or subject | Chapters |
+| :--- | :--- | :--- |
+| [Microsoft Cloud Adoption Framework]{source=microsoft-cloud-adoption-framework} | Cloud Adoption Framework for Azure | 1, 9, 15, 16 |
+| [AWS Cloud Adoption Framework]{source=aws-cloud-adoption-framework} | AWS Cloud Adoption Framework (AWS CAF) | 1, 9, 15, 16 |
+| [Google Cloud Adoption Framework]{source=google-cloud-adoption-framework} | Google Cloud Adoption Framework | 1, 9, 15, 16 |
+
+: Adoption Frameworks cited in this book

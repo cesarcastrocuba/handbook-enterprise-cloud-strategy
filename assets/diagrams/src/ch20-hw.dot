@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; i [label="Inventory:\nage, support dates"]; p [label="Placement plan:\nwhat stays"]; r [class="focal", label="Refresh plan:\nreplace, extend,\nretire"]; b [label="Budget by year"]; i -> r; p -> r; r -> b;
+}

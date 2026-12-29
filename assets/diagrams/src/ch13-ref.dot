@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; c [label="Standard components:\nequipment, versions"]; r [class="focal", label="Reference designs:\nstore, warehouse,\noffice, hub, cloud"]; t [label="Templates in\nthe source of truth"]; s [label="Sites built\nfrom templates"]; c -> r; r -> t; t -> s;
+}

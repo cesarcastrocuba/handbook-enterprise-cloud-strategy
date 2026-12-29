@@ -1,0 +1,226 @@
+# Appendix E — Pattern and Anti-Pattern Catalog
+
+This catalog names the recurring solutions and mistakes of the book. Patterns are approaches that
+worked for the retailer and that the chapters recommend. Anti-patterns are the Common Pitfalls of
+the sections, each with the remedy the section gives. Names make them easier to discuss in reviews.
+
+## E.1 Strategy and Sourcing Patterns
+
+| Pattern | Problem | Solution | Chapter |
+| :--- | :--- | :--- | :--- |
+| Strategy on four pages | Long strategies that nobody reads | Objectives, principles, defaults and roadmap on four pages, appendices for detail | 1 |
+| Reconciled inventory | Inventories that drift from reality | Several sources reconciled weekly, owners confirmed, flows observed | 2 |
+| Competitive renewal | Terms that drift with an incumbent | A real selection, incumbent included, with exit criteria weighted | 3 |
+| Flexible commitment | Commitments lost when plans slip | Commit 70–85 % of forecast, with carry-over and shifting clauses | 4 |
+| Exit terms at signature | Exit negotiated when it is too late | Assistance, notice of service retirement and data return in the contract | 4, 18 |
+
+: Strategy and sourcing patterns
+
+## E.2 Hosting and Placement Patterns
+
+| Pattern | Problem | Solution | Chapter |
+| :--- | :--- | :--- | :--- |
+| Placement policy with tests | Placement by fashion or by project | Defaults per workload type and four tests, exceptions recorded | 5 |
+| Autonomy per function | Edge needs judged for a whole application | Test each function for the time a site must work alone | 5, 8 |
+| Shared services first | Exits blocked by forgotten shared services | Inventory directory, backup, monitoring and time in the first month | 6 |
+| Short renewal to buy time | Licence shocks with long minimum terms | Renew briefly for what must stay; move the rest | 7 |
+| Standard site kit | Many models and visits at the edge | One kit, central updates in rings, next-day replacement | 8 |
+| Dependency groups | Migrations that break hidden links | Move applications in groups formed from observed flows | 9 |
+
+: Hosting and placement patterns
+
+## E.3 Network Patterns
+
+| Pattern | Problem | Solution | Chapter |
+| :--- | :--- | :--- | :--- |
+| Network as services | Networks managed as boxes and circuits | A catalogue of network services with levels and owners | 10 |
+| Internet transport with cellular backup | Expensive private circuits without backup | Fibre or broadband plus cellular, SD-WAN and tested failover | 11 |
+| Colocation hubs | Hubs inside a data centre that will close | Network hubs in colocation near provider and exchange locations | 12 |
+| One address plan | Overlaps after acquisitions and default ranges | Enterprise blocks per site, account and region, recorded in a source of truth | 13 |
+| Names instead of addresses | Devices tied to addresses that change | Configuration by DNS name, pushed before readdressing | 13 |
+| Lots by access type | One carrier per country with mixed quality | Tender fixed, cellular and managed services separately, co-terminus dates | 14 |
+
+: Network patterns
+
+## E.4 Governance, Sovereignty and Risk Patterns
+
+| Pattern | Problem | Solution | Chapter |
+| :--- | :--- | :--- | :--- |
+| Platform teams with decision rights | A central cloud team as bottleneck | Platform teams, a governance group and a decision rights table | 15 |
+| Account vending | Weeks to obtain an account | Accounts created from code in an hour, with guardrails inherited | 16 |
+| Staged policy release | Policies that break workloads at once | Sandbox, non-production, production; detect before prevent | 16 |
+| Sovereignty by level | Labels that promise more than they deliver | Levels per workload with controls and accepted risk | 17 |
+| External keys for the most sensitive | Keys operated by the provider | Keys held by the enterprise, called by the provider's services | 17 |
+| Tested exit | Exit plans on paper | Daily exports, a standing minimal environment and a yearly rebuild test | 18 |
+| Tiered resilience | Same recovery effort for everything | Tiers 0–3 with tolerances, designs and tests | 19 |
+
+: Governance, sovereignty and risk patterns
+
+## E.5 Standards, Value and Evolution Patterns
+
+| Pattern | Problem | Solution | Chapter |
+| :--- | :--- | :--- | :--- |
+| Few base images, rebuilt weekly | Many images patched by hand | Four server images, rebuilt weekly, redeploy within 14 days | 20 |
+| Emissions per order | Totals that hide efficiency | Emissions per business unit with levers and targets | 21 |
+| Channel per AI workload | One way of buying for all AI | Services, spot, reserved or owned capacity by workload | 22 |
+| Quota plan before launch | Launches stopped by provider limits | Quotas sized for peak and raised weeks ahead | 22 |
+| Unit cost headline | Boards alarmed by growing totals | Cost per order or store as the headline, with volume beside it | 23 |
+
+: Standards, value and evolution patterns
+
+
+## E.6 Anti-Patterns
+
+Each anti-pattern comes from the Common Pitfall of a section. The first column gives its name. The
+second tells what goes wrong and how the section recommends avoiding it.
+
+
+**Part I: Strategy and Sourcing.**
+
+| Anti-pattern | What goes wrong, and the remedy | Section |
+| :--- | :--- | :--- |
+| A technology list called a strategy | The document lists preferred products and target versions but never says where workloads should run or which risks are accepted. Projects comply with the list and still create a fragmented estate. State the five core decisions first; products belong in standards. | 1.1 |
+| Starting from technology | The infrastructure team writes a strategy around moving everything to the cloud, because the market says so. The board asks what the move does for sales or margins, and the team has no answer. Start from drivers and objectives; cloud is a means, not a goal. | 1.2 |
+| Principles without implications | The set reads well but says nothing about what teams must do. Projects agree with all of it and change nothing. Write the implication of each principle as a concrete rule or cost. | 1.3 |
+| The strategy as an attachment | The document is approved, stored in a shared folder and never presented. A year later, half of the architects have never read it. Present the strategy to each audience and link it from the places where decisions are made. | 1.4 |
+| Ownership by the infrastructure department alone | The strategy is written and owned inside infrastructure, and business units see it as an internal plan. When it asks them to move workloads or pay for exit plans, they refuse. Make an executive the owner and include business representatives among the reviewers. | 1.5 |
+| Counting only what the CMDB knows | The strategy uses the configuration management database as its inventory, but the database was filled by hand and missed cloud instances created outside the process. The migration plan underestimates the work by a fifth. Start from discovery and reconcile the database against it. | 2.1 |
+| Contracts held only by procurement | Technology plans a data centre exit for year 3, unaware that the lease renews automatically unless notice is given 18 months earlier. The notice date passes and the enterprise pays rent for five more years. Put key contract dates in the roadmap and assign an owner to each. | 2.2 |
+| A short flow window | The team collects flows for one week and groups applications for migration. At month end, the finance close fails because a reporting job in the cloud cannot reach a database left in the data centre. Collect flows for at least one full month, and ask owners about quarterly and yearly jobs. | 2.3 |
+| Upgrading what will be retired | The team upgrades every unsupported server in the data centre to a supported version, then migrates half of them to managed services six months later. The upgrade money was wasted. Rank obsolescence against the migration plan first. | 2.4 |
+| A one-time inventory | A consulting firm produces a detailed inventory for a migration business case. The project starts six months later and finds a fifth of the records wrong. Make the inventory part of the change process, and reconcile it continuously. | 2.5 |
+| Hidden concentration through SaaS | The enterprise moves its HR, payroll and service desk to SaaS to reduce dependence on its primary cloud. All three suppliers run on the same provider and region. A regional outage stops them together. Ask each SaaS supplier where it runs and include that in concentration analysis. | 3.1 |
+| Managed service without retained knowledge | The enterprise outsources all network operations and lets its last network engineers go. Three years later it cannot evaluate the provider's proposals or plan the replacement of the store network. Keep a small retained team that can direct, audit and replace each managed provider. | 3.2 |
+| Multi-cloud by accident | Each acquisition and team brings its own provider. After five years the enterprise has four providers, four landing zones and no exit plan for any. Choose the posture and treat every new provider as an exception that needs approval. | 3.3 |
+| Feature counting | The team scores providers by the number of services in each category. The winner has the most services but no region in two of the enterprise's countries. Make fit a threshold and score only what the enterprise will use. | 3.4 |
+| Selection after the decision | Executives meet one provider at a conference and agree to a deal. The selection that follows is a formality, and the enterprise signs without exit terms or a real price comparison. Keep at least two candidates in the process until the contract is signed. | 3.5 |
+| Savings from day one | The case shows the cloud bill replacing the data centre budget in year 1. In reality, the data centre runs until the last system moves in year 3, and the enterprise pays twice for two years. Model dual running explicitly, by migration wave. | 4.1 |
+| Committing to the forecast | The enterprise commits to the full spend its migration plan forecasts. The migration slips by six months and the enterprise pays for capacity it does not use. Commit to a confident minimum, with clauses to move amounts across years. | 4.2 |
+| Accepting standard terms for critical services | The enterprise signs the provider's online terms for a service that will run its checkout. Later it finds the provider may retire the service with 90 days' notice and offers no exit assistance. Negotiate key clauses for services that support important business services. | 4.3 |
+| Licences discovered after migration | A team moves a database server to cloud instances and the vendor's audit a year later counts every virtual core. The claim exceeds the infrastructure savings. Include a licence review in every migration design. | 4.4 |
+| Consumer terms in the enterprise | Employees use a model service through personal accounts, whose terms allow retention and training. Confidential pricing data appears in prompts. Provide an approved channel under enterprise terms and block the rest at the network. | 4.5 |
+
+: Anti-patterns of Part I
+
+**Part II: Hosting and Placement.**
+
+| Anti-pattern | What goes wrong, and the remedy | Section |
+| :--- | :--- | :--- |
+| Cost as the only criterion | A team moves a payment switch to the cheapest place, a single colocation cage. It cannot meet its impact tolerance when the cage loses power. Apply constraints and resilience before cost. | 5.1 |
+| Edge by habit | Store systems run locally because they always have. Some of them, such as the store manager's reporting, would work better centrally. Apply the autonomy test to each store workload and move the rest to the cloud. | 5.2 |
+| One rule for all | The policy sends every workload to the public cloud. The till system moves to a region and stores stop selling when the WAN fails. Give each workload type its typical place, and require a test of autonomy for local systems. | 5.3 |
+| Repatriation by headline | The board reads that a famous company saved millions by leaving the cloud and asks for the same. Analysis shows that most of the enterprise's workloads are variable and small. Compare full costs workload by workload before moving any. | 5.4 |
+| Policy without records | The policy exists, but placements are decided in meetings and never recorded. A year later nobody knows why the warehouse system is in colocation. Record each placement and its reason in the inventory. | 5.5 |
+| Refreshing plant in a facility that will close | The enterprise replaces cooling units in a data centre it plans to exit in three years. The investment never pays back. Decide the facility's future before approving plant refresh, and plan temporary measures if exit comes first. | 6.1 |
+| Paying for the highest tier everywhere | The enterprise requires fault-tolerant facilities for all colocation, including test systems. Costs double without benefit. Match the class to the workload's tolerance, and protect important services by spreading them across sites. | 6.2 |
+| Shared services discovered at the end | The application systems have all moved. In the last month the team finds that store printers authenticate against a directory server in the facility. Inventory shared services at the start and move them early. | 6.3 |
+| Planning AI in the old hall | The enterprise buys accelerator servers for its own data centre. The racks need 40 kW each and the hall supports 8 kW per rack. The servers sit in boxes while works are planned. Check power and cooling limits before buying dense hardware. | 6.4 |
+| Celebration before the last contract | The team announces the exit when the last server leaves. Six months later finance finds that the power contract and two carrier circuits are still billed. Close the exit only when every contract has ended. | 6.5 |
+| Product swap without tools | The enterprise converts its virtual machines to a new hypervisor in a weekend. Backup, monitoring and patch automation do not support it. For three months, systems run without tested backups. Plan the surrounding tools before moving workloads. | 7.1 |
+| Private cloud for a shrinking estate | The enterprise spends two years building a private cloud while migrating to public cloud. When the platform is ready, the workloads it was built for have left. Size the platform to the workloads that will stay. | 7.2 |
+| Refresh by default | Servers reach five years and are replaced like for like, although half their workloads will move to cloud within a year. Align hardware refresh with the placement plan. | 7.3 |
+| Autonomy that is not | A plant installs a provider stack to keep running during network outages. An outage stops new deployments and some management functions, and a certificate renewal fails. Test disconnection before relying on a hybrid stack for autonomy. | 7.4 |
+| A new place, a new team | The enterprise adds a colocation site run by a separate team with its own tools. Incidents between the site and the cloud take hours to diagnose. Bring each new place into the common identity, automation and observability first. | 7.5 |
+| Everything local | Every store system stays on the store server because that was how it was built. Store reporting fails whenever the server fails, though it has no autonomy need. Keep at the edge only the workloads that meet a reason, and move the rest. | 8.1 |
+| One design for stores and warehouses | The enterprise applies its store kit, with one server, to a warehouse. A disk failure stops picking for a day and delays deliveries to 60 stores. Design warehouse edges for their impact, not as large stores. | 8.2 |
+| Big bang update | A new till version goes to all stores on a Friday evening. A printer driver fault stops receipts nationwide on Saturday. Use rings and avoid peak trading days. | 8.3 |
+| Virtual desktops for everyone | The enterprise moves all office staff to virtual desktops to simplify management. Video calls stutter and costs rise above managed laptops. Use virtual desktops for groups that need them. | 8.4 |
+| Kits that never retire | The enterprise rolls out a new store kit but never removes the old one. After four years, stores run three kit versions, each with its own spares and support. Retire each kit version on a schedule. | 8.5 |
+| Lift and shift forever | A programme rehosts everything to meet the data centre exit and never returns to modernize. Two years later the cloud bill exceeds the old data centre costs, with the same fragile applications. Give every rehosted application a modernization review date. | 9.1 |
+| Hardest last | The programme moves easy applications first and plans the ERP and warehouse systems for the final wave. Their licence and support issues appear three months before the lease ends. Plan the hardest applications in the first months, even if they move last. | 9.2 |
+| Legacy in the critical path | A programme plans to rebuild the mainframe within the data centre exit. Two years later the rebuild is half done and the lease ends. Separate the legacy track from the exit, with an interim host. | 9.3 |
+| Partner owns the design | The partner designs and migrates every application its own way. After the partner leaves, the cloud estate has three network patterns and no documentation. Keep design authority and standards in the enterprise. | 9.4 |
+| Counting copies | The programme reports 300 servers migrated. The data centre still runs 290 of the originals because no one approved switching them off. Report decommissioned servers alongside migrated ones. | 9.5 |
+
+: Anti-patterns of Part II
+
+**Part III: Enterprise Networks.**
+
+| Anti-pattern | What goes wrong, and the remedy | Section |
+| :--- | :--- | :--- |
+| The network as plumbing | The strategy covers clouds and applications but treats the network as a cost line. When most traffic moves to the cloud, stores reach applications through the data centre and its saturated internet links. Make the network a capability with its own strategy. | 10.1 |
+| Domains that do not talk | The cloud team builds address ranges that overlap with stores. Connecting them later requires address translation in every path. Plan addressing and routing across domains (Chapter 13). | 10.2 |
+| Target state as a vendor picture | The target state is copied from a supplier's presentation and names its products. When the supplier changes its offer, the strategy loses meaning. Describe capabilities and patterns; name products only in sourcing decisions. | 10.3 |
+| Changes by console | Network engineers change firewall rules directly on devices. After a year, nobody knows why 2,000 rules exist. Define rules in code with reasons, and review them yearly. | 10.4 |
+| Roadmap without contracts | The roadmap plans a new WAN in year 1. The current carrier contract runs until year 3, with an early exit fee of a million euros. Build the roadmap from contract dates first. | 10.5 |
+| Two links, one duct | The enterprise orders a second link from another provider for each warehouse. A road works crew cuts the shared duct and both links fail. Verify physical diversity when ordering. | 11.1 |
+| Policies left at defaults | The enterprise deploys SD-WAN with the vendor's default application classes. Till traffic is classed as generic web and competes with video. Define policies from the enterprise's own traffic classes before rollout. | 11.2 |
+| Breakout of payment traffic | The new WAN breaks out all store traffic locally, including payment terminals, which the auditor had scoped as isolated. The audit scope expands to every store network. Design payment paths with security before rollout. | 11.3 |
+| One vendor by default | The enterprise buys SASE from its firewall vendor because it was in the renewal. Later it finds the vendor's points of presence lack two of its countries. Assess coverage, functions and data location before choosing. | 11.4 |
+| Backup that was never tested | Cellular routers are installed in all stores. A year later a fibre cut shows that half the SIM plans were cancelled for non-use. Test failover monthly and monitor backup links. | 11.5 |
+| One link for everything | A single interconnect carries all traffic between the data centre and the cloud. A provider maintenance window at night stops batch jobs and replenishment. Build interconnects in pairs across two locations for important services. | 12.1 |
+| Partners forgotten in the exit | All applications have moved, but the payment processor's link still ends in the data centre. The processor needs four months to order a new circuit. Contact partners in the first months of the exit. | 12.2 |
+| A network per team | Each team builds its own virtual network with internet gateways and peers it to others directly. A year later there are 60 peerings and three networks with public database endpoints. Provide networks only through the landing zone. | 12.3 |
+| Hairpin through the old data centre | Traffic between two clouds goes through the data centre because that is where both interconnects end. When the data centre closes, the path disappears. Move hubs to colocation near both clouds before the exit. | 12.4 |
+| VPN as the partner door | A logistics partner's staff use VPN accounts with access to the whole server network. An attacker uses one stolen account to scan internal systems. Give partners application access only. | 12.5 |
+| Default ranges in the cloud | Each cloud account is created with the provider's default range. When the transit hub connects them, a third of the networks overlap and cannot route. Allocate every cloud network from the address plan through the landing zone. | 13.1 |
+| IPv6 nobody watches | Laptops and servers use IPv6 by default on office networks. The firewall filters only IPv4. An attacker on the guest network reaches devices over IPv6. Manage IPv6 explicitly or disable it. | 13.2 |
+| DNS last | A migration wave moves applications to the cloud. Stores still resolve the old data centre addresses because forwarding was never set up. Design resolution across places before the first wave. | 13.3 |
+| Reference design in a slide deck | The reference design exists as a presentation. Engineers build sites from memory and each differs. Keep designs as templates in the source of truth and build from them. | 13.4 |
+| Source of truth by import only | The team imports device data once and never compares it again. Six months later engineers stop trusting it and work from devices. Run discovery and drift checks continuously. | 13.5 |
+| Exit fees in the small print | The enterprise signs a five-year carrier agreement with each site on its own term. When the WAN is replaced, half the sites have years left and early termination fees. Negotiate co-terminus dates and cancellation rights. | 14.1 |
+| Policy outsourced with operation | The provider operates the store network and also sets its policies and addressing. When the enterprise retenders, nobody can describe the network the new provider must run. Keep policy, addresses and the source of truth. | 14.2 |
+| Access points bought for today's devices | The enterprise buys the cheapest access points that support current handhelds. Two years later, new cameras and labels need capacity the network lacks. Size for the device roadmap, not only today's devices. | 14.3 |
+| 5G because it is new | A site deploys private 5G for handhelds that support only Wi-Fi. The network runs empty while staff carry two devices. Start from devices and needs. | 14.4 |
+| Trusting supplier reports | The provider reports 99.9 % availability. Stores report frequent slowness. SD-WAN data shows high loss at peak on one provider's links. Measure from the enterprise's own telemetry. | 14.5 |
+
+: Anti-patterns of Part III
+
+**Part IV: Governance, Sovereignty and Risk.**
+
+| Anti-pattern | What goes wrong, and the remedy | Section |
+| :--- | :--- | :--- |
+| The centre as gatekeeper | Every cloud request goes to the centre of excellence for approval and build. Its queue grows to six weeks, and teams create accounts with company cards. Turn the centre's work into self-service with guardrails. | 15.1 |
+| Cloud skills only bought | The enterprise relies on partners for all cloud work. When the partner contract ends, nobody can change a network rule. Build internal skills alongside partners. | 15.2 |
+| Data centre process in the cloud | Every security group change needs a ticket and approval three days ahead. Teams open wide rules once to avoid the process. Automate standard changes with tests and guardrails. | 15.3 |
+| Configuration database as data entry | Engineers must update the configuration database by hand after each change. Within a year, half the cloud records are wrong. Feed records from code and discovery. | 15.4 |
+| Everyone decides, nobody owns | Platform and product teams both change network rules in shared accounts. An outage follows a change that each team thought the other had reviewed. Assign each resource and decision to one owner. | 15.5 |
+| Landing zone after the migration | The enterprise migrates its first 50 workloads into ad hoc accounts and plans the landing zone for later. Retrofitting it takes a year and breaks several applications. Build the landing zone before the first wave. | 16.1 |
+| Hierarchy by department | Accounts are grouped by business department. After a reorganization, half the accounts must move and policies change unexpectedly. Group by environment and sensitivity. | 16.2 |
+| Break-glass that breaks | The emergency administrator account was created years ago. When identity federation fails, nobody can find the hardware token. Store break-glass credentials securely and test them quarterly. | 16.3 |
+| Guardrails that break deployments silently | A new policy denying a resource type is rolled out to all accounts at once. Twenty pipelines fail on Monday morning. Test policies in a non-production group and announce them before enforcing. | 16.4 |
+| Accounts that never close | Project accounts are created for every proof of concept and never removed. After three years, 40 accounts have no owner and some still run instances. Give every account an owner, a purpose and a review date. | 16.5 |
+| Sovereignty as one word | The board asks for a "sovereign cloud" and the enterprise moves everything to a sovereign partition. Costs rise, features lag, and the real concern, provider staff access to payroll data, could have been met with key control. Separate the dimensions and ask which one matters. | 17.1 |
+| Law read as marketing | A provider claims its sovereign region makes the enterprise "compliant with NIS2". NIS2 obligations fall on the enterprise's own risk management, which no region provides. Read the obligations, then map provider features to them. | 17.2 |
+| Forgotten promises | A privacy notice states that customer data never leaves the country. The new analytics platform replicates to a second EU region abroad. Keep a register of commitments and check placements against it. | 17.3 |
+| Sovereignty by label | The enterprise moves workloads to a sovereign offering, then finds that updates and key services still depend on the parent's global systems. Ask the limit questions before choosing. | 17.4 |
+| A once-only answer | The board receives a sovereignty assessment and files it. Two years later a new customer contract requires national operations, and nobody knows which workloads are affected. Keep levels in the inventory and review yearly. | 17.5 |
+| Measuring by spend | The risk report shows the share of spend with each provider. The provider with 5 % of spend hosts the identity service that every application uses. Measure concentration by business services, not by money. | 18.1 |
+| Assessment by questionnaire only | The provider answers 300 questions positively. A year later it suffers a long outage caused by a single control system that the questionnaire never asked about. Combine questionnaires with outage history, architecture reviews and tests. | 18.2 |
+| Exit plan without data | The plan describes redeploying containers elsewhere. Nobody exported the managed database, whose proprietary format needs the provider's tools. Export data regularly in formats the target can read. | 18.3 |
+| Portable in theory | The services run in containers, but their messaging, secrets and identity are provider-specific. A test move shows three months of rework. Include surrounding services in portability designs and test them. | 18.4 |
+| Testing only the easy service | The yearly exit test always uses the same small, portable service. The order platform, with the largest data, is never tested. Rotate tests across important services. | 18.5 |
+| A tier 1 service on a tier 3 foundation | The order platform runs in two regions, but its identity provider runs in one. During a regional outage, the order platform stays up and nobody can sign in. Classify shared dependencies as tier 0. | 19.1 |
+| Second region, same dependency | The services fail over to a second region, but the deployment pipeline and container registry run only in the first. Nobody can deploy a fix during the outage. Include tooling in regional designs. | 19.2 |
+| Backups in the same domain | Backups run in production accounts with production administrator access. Ransomware operators delete them before encrypting systems. Keep immutable copies in a separate domain. | 19.3 |
+| Contacts in the system that failed | The incident contact list lives in the collaboration suite, which is down. Keep contact lists and procedures available offline. | 19.4 |
+| Tests that avoid failure | Teams test failover on quiet days with preparation and experts on hand. Real outages happen on Saturdays with the on-call engineer alone. Run some tests unannounced, with the normal on-call team. | 19.5 |
+
+: Anti-patterns of Part IV
+
+**Part V: Standards, Value and Evolution.**
+
+| Anti-pattern | What goes wrong, and the remedy | Section |
+| :--- | :--- | :--- |
+| Catalogue without dates | Products are listed as approved, with no end dates. Years later, half the approved versions are out of support. Record support dates and review entries yearly. | 20.1 |
+| Images built by each team | Every team maintains its own base image. A critical vulnerability needs 41 rebuilds by 41 teams, and some never happen. Build images centrally and let teams extend them. | 20.2 |
+| Refresh by budget cycle | Every year the remaining budget buys new servers, wherever the oldest ones sit. Some go into the data centre that closes next year. Drive refresh from the placement plan. | 20.3 |
+| Agent sprawl | Each tool purchase adds an agent to every server. Servers spend a tenth of their CPU on agents. Review agents yearly and remove duplicates. | 20.4 |
+| Extended support forever | The enterprise buys extended support for an operating system version, then again the next year. Five years later it pays more for support than a new platform would cost. Allow extended support only with an exit date. | 20.5 |
+| Only electricity counted | The enterprise reports the electricity of its data centres and ignores device manufacturing. It then extends nothing and refreshes laptops every three years, raising its real footprint. Include manufacturing in scope 3. | 21.1 |
+| Efficiency projects in a closing facility | The enterprise invests in new cooling for a data centre that closes in two years. The savings never pay back. Prefer cheap measures in facilities due to close. | 21.2 |
+| Summing incomparable numbers | The report adds one provider's market-based figures to another's location-based figures. Year-on-year changes reflect methods, not reality. Report both methods separately and note sources. | 21.3 |
+| Refresh by habit | Laptops are replaced every three years by default, though failure rates are low. Extend cycles based on data and user needs. | 21.4 |
+| Targets without levers | The strategy commits to halving technology emissions but lists no actions. Three years later, emissions have risen with AI use. Tie each target to funded actions. | 21.5 |
+| Buying for the hype | A business unit buys a rack of accelerators for a pilot. The pilot ends, and the hardware runs at 5 % use for two years. Fund owned accelerators only for proven, steady demand. | 22.1 |
+| Paying per token forever | A high-volume classification task runs on a large model service at per-token prices. Costs grow tenfold in a year. A small self-hosted model on reserved capacity would cost a fraction. Review high-volume workloads for cheaper channels. | 22.2 |
+| A new provider for one job | A team signs with a GPU cloud for a single training run, moving customer data without a security assessment. Assess AI providers like any infrastructure provider. | 22.3 |
+| Quota surprise at launch | The contact centre assistant launches on Monday and hits the default token quota by 10 a.m. Agents fall back to manual work. Request quotas and test at production load before launch. | 22.4 |
+| Owned cluster, no power | The enterprise orders an accelerator cluster for its colocation cage. The operator cannot supply the power for nine months. Confirm power and cooling before ordering dense hardware. | 22.5 |
+| Sixty indicators | A team reports 60 measures each month. Nobody reads them, and the few that matter are lost. Keep the scorecard to about a dozen outcome indicators; keep the rest as diagnostics. | 23.1 |
+| Benchmark as target | Leaders read that peers spend 2 % of revenue on infrastructure and demand the same. The benchmark included no stores and no data centre exit. Use benchmarks to ask questions, not to set targets. | 23.2 |
+| The confident fix | An assistant suggests a routing change during an incident. The engineer applies it without checking, and a second site loses connectivity. Review AI suggestions like any colleague's proposal. | 23.3 |
+| The roadmap from year 0 | Three years later, the roadmap still lists a second data centre that the company decided not to build. Update the roadmap at least yearly and archive decisions taken. | 23.4 |
+| Watching everything | The team tracks 40 technology trends and acts on none. Choose a few signals that would change a decision and name the decision each could change. | 23.5 |
+
+: Anti-patterns of Part V

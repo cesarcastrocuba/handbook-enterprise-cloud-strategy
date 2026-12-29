@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; o [label="Own accelerators\nin colocation"]; r [label="Reserved cloud\ncapacity"]; d [label="On-demand and\nspot capacity"]; s [class="focal", label="Model services:\npay per request"]; o -> r [label="less control"]; r -> d; d -> s;
+}

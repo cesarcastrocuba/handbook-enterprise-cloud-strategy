@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; b [label="Important business\nservices"]; a [label="Applications"]; p [class="focal", label="Provider, region,\nmanaged service"]; s [label="SaaS suppliers\nand their hosts"]; b -> a; a -> p; a -> s; s -> p [style=dotted];
+}

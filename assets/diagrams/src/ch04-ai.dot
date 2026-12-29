@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; d [label="Developer's own\nAPI service"]; c [class="focal", label="Cloud catalogue\nunder existing\ncloud contract"]; o [label="Open-weight models\nrun by the enterprise"]; t [label="Terms to check:\nretention, training,\nregion, quotas"]; d -> t; c -> t; o -> t;
+}

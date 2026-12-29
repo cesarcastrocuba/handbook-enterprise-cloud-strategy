@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; b [label="Baseline: full cost\nof current estate"]; t [label="Target: run cost\nin cloud"]; m [label="One-off: migration,\ndual running, exit"]; v [label="Benefits: agility,\nresilience, emissions"]; c [class="focal", label="Business case:\nnet value and risks\nover 3-5 years"]; b -> c; t -> c; m -> c; v -> c;
+}

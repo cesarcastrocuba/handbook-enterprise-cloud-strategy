@@ -1,0 +1,38 @@
+# Book descriptor. Replace the identifiers and summary before the first commit.
+# Keep toolkit and profile versions exact: ranges are rejected by the schema.
+schema_version: "1.0"
+id: "enterprise-cloud-strategy-handbook"
+title: "Enterprise Cloud Strategy Handbook"
+status: active
+
+profile:
+  id: standard
+  version: "1.2.0"
+
+toolkit: "0.53.0"
+
+license:
+  content: CC-BY-SA-4.0
+  code: MIT
+
+manuscript:
+  root: manuscript
+  reading_order: manuscript/book.yml
+
+publication:
+  formats:
+    - html
+    - pdf
+    - docx
+  manifest: publication-manifest.json
+  cross_reference_links: true
+
+catalog:
+  slug: "enterprise-cloud-strategy-handbook"
+  categories:
+    - "cloud"
+  summary: "A vendor-neutral guide to cloud, infrastructure and networks at enterprise level: sourcing and contracts, placement, data centres, edge, enterprise networks, landing zones, sovereignty, exit, resilience and AI capacity."
+
+repository:
+  url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy"
+  default_branch: main
