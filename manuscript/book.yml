@@ -13,6 +13,11 @@ chapters:
   - chapters/ch07-private-and-hybrid-cloud.qmd
   - chapters/ch08-edge-stores-and-workplace-infrastructure.qmd
   - chapters/ch09-migration-and-modernization-portfolio.qmd
+  - chapters/ch10-enterprise-network-strategy.qmd
+  - chapters/ch11-wide-area-networking.qmd
+  - chapters/ch12-connecting-sites-and-clouds.qmd
+  - chapters/ch13-addressing-naming-and-network-standards.qmd
+  - chapters/ch14-network-sourcing-and-wireless.qmd
 back:
   - back-matter/conclusions.qmd
 appendices:
