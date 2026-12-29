@@ -18,6 +18,11 @@ chapters:
   - chapters/ch12-connecting-sites-and-clouds.qmd
   - chapters/ch13-addressing-naming-and-network-standards.qmd
   - chapters/ch14-network-sourcing-and-wireless.qmd
+  - chapters/ch15-cloud-operating-model-and-organization.qmd
+  - chapters/ch16-landing-zones-identity-and-guardrails.qmd
+  - chapters/ch17-sovereignty-regulation-and-data-residency.qmd
+  - chapters/ch18-concentration-exit-and-provider-risk.qmd
+  - chapters/ch19-infrastructure-resilience-strategy.qmd
 back:
   - back-matter/conclusions.qmd
 appendices:
