@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; s [label="Service: levels,\ncredits, support"]; d [label="Data: location,\naccess, processing"]; c [label="Change: notice of\nprice and service\nchanges"]; x [class="focal", label="Exit: assistance,\nexport, switching"]; a [label="Assurance: audit,\nreports, incidents"]; s -> x [style=invis]; d -> x [style=invis]; c -> x [style=invis]; a -> x [style=invis];
+}

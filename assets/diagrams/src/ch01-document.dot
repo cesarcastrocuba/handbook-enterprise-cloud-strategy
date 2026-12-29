@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; d [class="focal", label="Strategy document:\n4-6 pages,\nreviewed yearly"]; p [label="Principles"]; st [label="Standards catalogue\n(Chapter 20)"]; r [label="Roadmap\n(quarterly)"]; m [label="Scorecard\n(Chapter 23)"]; d -> p; d -> st; d -> r; d -> m;
+}

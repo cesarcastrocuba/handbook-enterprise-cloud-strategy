@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; b [label="Executive board:\napproves appetite\nand investment"]; c [class="focal", label="CIO or CTO:\nowns the strategy"]; a [label="Chief architect and\ninfrastructure lead:\nwrite and maintain"]; da [label="Design authority:\napplies and reviews"]; t [label="Platform and\nproduct teams:\nfollow and feed back"]; b -> c; c -> a; a -> da; da -> t; t -> a [style=dotted];
+}

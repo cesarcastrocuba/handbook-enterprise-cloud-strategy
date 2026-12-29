@@ -1,0 +1,28 @@
+# Reading order for the book. Every manuscript/*.qmd file must appear exactly once.
+front:
+  - front-matter/document-control.qmd
+  - front-matter/introduction.qmd
+  - front-matter/enterprise-ai-architect-role.qmd
+chapters:
+  - chapters/ch01-cloud-and-infrastructure-strategy-foundations.qmd
+  - chapters/ch02-knowing-the-infrastructure-estate.qmd
+  - chapters/ch03-sourcing-models-and-provider-selection.qmd
+  - chapters/ch04-business-cases-contracts-and-licensing.qmd
+  - chapters/ch05-workload-placement-strategy.qmd
+  - chapters/ch06-data-centre-strategy.qmd
+  - chapters/ch07-private-and-hybrid-cloud.qmd
+  - chapters/ch08-edge-stores-and-workplace-infrastructure.qmd
+  - chapters/ch09-migration-and-modernization-portfolio.qmd
+back:
+  - back-matter/conclusions.qmd
+appendices:
+  - appendices/appendix-a-worked-ai-governance-cases.qmd
+  - appendices/appendix-b-artifact-schemas.qmd
+  - appendices/appendix-c-reference-models-and-viewpoints.qmd
+  - appendices/appendix-d-review-checklist.qmd
+  - appendices/appendix-e-pattern-and-anti-pattern-catalog.qmd
+  - appendices/appendix-f-decision-catalog.qmd
+  - appendices/appendix-g-standards-frameworks-and-regulations.qmd
+  - appendices/appendix-h-glossary.qmd
+references:
+  - back-matter/references.qmd

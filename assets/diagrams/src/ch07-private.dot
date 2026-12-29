@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; h [label="Hardware:\ncompute, storage,\nnetwork"]; v [label="Virtualization\nor containers"]; a [label="Automation and\nAPIs"]; s [class="focal", label="Self-service\ncatalogue and quotas"]; m [label="Metering and\ncharge-back"]; h -> v; v -> a; a -> s; s -> m;
+}

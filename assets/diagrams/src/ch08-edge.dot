@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; s [label="Store or\nplant site"]; l [class="focal", label="Local: sales,\nscanning, control,\nvideo processing"]; c [label="Central: reporting,\nplanning, analytics,\nmanagement"]; s -> l; l -> c [label="synchronized"];
+}

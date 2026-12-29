@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; h [label="Global hyperscalers:\nbroadest services,\nglobal regions"]; s [label="Sovereign offerings\nof hyperscalers:\nseparate operations"]; r [class="focal", label="Regional and European\nproviders: local\njurisdiction"]; sp [label="Specialists: GPU,\nedge, bare metal"]; h -> s [label="adds control"]; s -> r [style=dotted]; h -> sp [style=dotted];
+}

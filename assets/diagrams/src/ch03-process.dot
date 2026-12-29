@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=LR; r [label="Requirements"]; l [label="Long list\nto short list"]; t [label="Tests and\nnegotiation"]; d [class="focal", label="Decision and\ncontract"]; r -> l; l -> t; t -> d;
+}

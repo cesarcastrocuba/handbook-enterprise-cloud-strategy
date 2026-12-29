@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; m [label="Mainframe or\nlarge legacy"]; k [label="Keep and\nintegrate"]; h [label="Rehost on\nemulation"]; c [class="focal", label="Convert code\nor rebuild\nin stages"]; r [label="Replace with\na package"]; m -> k; m -> h; m -> c; m -> r;
+}

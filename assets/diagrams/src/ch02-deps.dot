@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; n [label="Network flows"]; c [label="Configuration and\nconnection strings"]; i [label="Interviews and\nrunbooks"]; m [class="focal", label="Dependency map:\nservice to service,\nservice to platform"]; g [label="Migration groups\nand failure impact"]; n -> m; c -> m; i -> m; m -> g;
+}

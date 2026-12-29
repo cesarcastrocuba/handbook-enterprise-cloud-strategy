@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; c [class="focal", label="Contract: supplier,\nterm, value,\nexit terms"]; a [label="Assets and\nservices covered"]; d [label="Key dates:\nrenewal, notice,\nend"]; r [label="Roadmap\nmilestones"]; c -> a; c -> d; d -> r;
+}

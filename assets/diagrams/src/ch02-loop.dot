@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; ch [label="Change: code,\npipeline, ticket"]; e [label="Estate"]; d [label="Discovery"]; inv [class="focal", label="Inventory"]; r [label="Reconciliation:\ndifferences flagged"]; ch -> e; ch -> inv; e -> d; d -> r; inv -> r; r -> inv [style=dashed];
+}

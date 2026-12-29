@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; t [label="Three-tier:\nservers, SAN,\nnetwork separate"]; c [label="Converged:\npre-validated\nstack"]; h [class="focal", label="Hyperconverged:\ncompute and storage\nin each node"]; d [label="Disaggregated:\nscale compute and\nstorage apart"]; t -> c; c -> h; h -> d [style=dotted];
+}

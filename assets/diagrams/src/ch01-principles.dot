@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; s [label="Strategy decisions"]; p [class="focal", label="Principle: statement,\nrationale,\nimplications"]; st [label="Standards and\nguardrails"]; x [label="Exceptions\nwith expiry"]; s -> p; p -> st; p -> x [style=dotted];
+}

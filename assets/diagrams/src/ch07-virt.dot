@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; r [label="Renewal with\nhigher price"]; s [label="Stay: negotiate,\nshrink footprint"]; a [class="focal", label="Move to an\nalternative hypervisor"]; c [label="Move workloads\nto public cloud"]; k [label="Containers and\nVMs on Kubernetes"]; r -> s; r -> a; r -> c; r -> k [style=dotted];
+}

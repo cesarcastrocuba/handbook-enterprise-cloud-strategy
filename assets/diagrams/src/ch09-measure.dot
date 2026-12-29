@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; a [label="Activity:\nservers copied"]; c [label="Cut-over:\napplications live"]; d [class="focal", label="Decommissioned:\nold servers off"]; o [label="Outcome: costs,\nrisk, halls closed"]; a -> c; c -> d; d -> o;
+}

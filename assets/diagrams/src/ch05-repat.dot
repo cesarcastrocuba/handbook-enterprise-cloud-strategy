@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; c [label="Cost: steady,\nlarge, predictable"]; l [label="Law or\nsovereignty change"]; p [label="Performance or\nhardware needs"]; t [class="focal", label="Check: full cost,\nskills, exit terms"]; d [label="Decide: move,\nstay or redesign"]; c -> t; l -> t; p -> t; t -> d;
+}

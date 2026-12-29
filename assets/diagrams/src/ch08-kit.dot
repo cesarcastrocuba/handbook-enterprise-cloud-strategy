@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; d [label="Kit design:\nfour edge workloads"]; p [label="Pilot:\n12 stores"]; r [class="focal", label="Rollout: 220 stores\nin 18 months"]; o [label="Offline test fails:\nprices stale"]; x [label="Fix: price data\ncached 72 hours"]; d -> p; p -> r; p -> o [style=dashed]; o -> x [style=dashed]; x -> r [style=dashed];
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; a [label="150 applications"]; f [label="Tests: law,\nautonomy, licence,\nresilience"]; d [class="focal", label="Defaults: 105 cloud,\n27 SaaS, 7 edge"]; x [label="Exceptions: 3\ncolocation, 8 retired"]; p [label="Price-label app\nplaced in cloud"]; k [label="Fix: autonomy test\nper function"]; a -> f; f -> d; f -> x; d -> p [style=dashed]; p -> k [style=dashed];
+}

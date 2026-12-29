@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; w [label="Workload with\nlicensed software"]; b [label="Bring your own\nlicence"]; i [label="Licence included\nin the service price"]; r [class="focal", label="Re-platform to\nopen or managed\nalternative"]; w -> b; w -> i; w -> r;
+}
