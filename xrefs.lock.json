@@ -57,7 +57,89 @@
       "tag": "v1.13.2"
     }
   },
-  "companions": [],
+  "companions": [
+    {
+      "cases": [
+        {
+          "sections": [
+            "6.3",
+            "6.6",
+            "7.6",
+            "9.6"
+          ],
+          "slug": "datacentre-exit",
+          "title": "Closing the primary data centre and leaving a virtualization contract",
+          "url": "https://cesarcastrocuba.github.io/docforge-solutions-architecture/site/datacentre-exit/index.html"
+        },
+        {
+          "sections": [
+            "18.5",
+            "18.6",
+            "19.2",
+            "19.5",
+            "19.6"
+          ],
+          "slug": "exit-region-outage",
+          "title": "An exit plan the auditors accepted, and a region outage on a Saturday",
+          "url": "https://cesarcastrocuba.github.io/docforge-solutions-architecture/site/exit-region-outage/index.html"
+        },
+        {
+          "sections": [
+            "1.3",
+            "1.6",
+            "5.5",
+            "5.6"
+          ],
+          "slug": "infrastructure-strategy",
+          "title": "An infrastructure strategy on four pages and a place for 150 applications",
+          "url": "https://cesarcastrocuba.github.io/docforge-solutions-architecture/site/infrastructure-strategy/index.html"
+        },
+        {
+          "sections": [
+            "16.6",
+            "16.4",
+            "17.5",
+            "17.6"
+          ],
+          "slug": "landing-zone-sovereignty",
+          "title": "A landing zone that grows from 42 to 120 accounts, and a two-page answer on sovereignty",
+          "url": "https://cesarcastrocuba.github.io/docforge-solutions-architecture/site/landing-zone-sovereignty/index.html"
+        },
+        {
+          "sections": [
+            "3.4",
+            "3.5",
+            "3.6",
+            "4.2",
+            "4.3",
+            "4.4",
+            "4.6"
+          ],
+          "slug": "provider-commitment",
+          "title": "Choosing the primary provider again and a three-year commitment without lock-in",
+          "url": "https://cesarcastrocuba.github.io/docforge-solutions-architecture/site/provider-commitment/index.html"
+        },
+        {
+          "sections": [
+            "11.6",
+            "12.6",
+            "13.1",
+            "13.6",
+            "14.6"
+          ],
+          "slug": "store-network",
+          "title": "A new WAN for 220 stores, two colocation hubs and addresses that no longer overlap",
+          "url": "https://cesarcastrocuba.github.io/docforge-solutions-architecture/site/store-network/index.html"
+        }
+      ],
+      "index": "https://github.com/cesarcastrocuba/docforge-enterprise-cloud-strategy/releases/latest/download/cases-index.json",
+      "index_sha256": "f83f18f4afcc8d1fe1f147abb0d798527e712860fde8986f0047ca5d6bccad70",
+      "release_url": "https://github.com/cesarcastrocuba/docforge-enterprise-cloud-strategy/releases/download/v1.0.0/",
+      "repository": "https://github.com/cesarcastrocuba/docforge-enterprise-cloud-strategy",
+      "site": "https://cesarcastrocuba.github.io/docforge-enterprise-cloud-strategy/",
+      "title": "Enterprise cloud strategy cases"
+    }
+  ],
   "schema_version": "1.1",
   "targets": {
     "AIE:18": {
