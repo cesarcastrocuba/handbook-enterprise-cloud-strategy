@@ -28,8 +28,8 @@ handbooks, with their sites and licences.
 - ISO/IEC 22123-1:2023. *Information Technology — Cloud Computing — Part 1: Vocabulary*.
 - ISO/IEC 27001:2022. *Information Security, Cybersecurity and Privacy Protection — Information
   Security Management Systems — Requirements*.
-- ISO/IEC 27017:2015. *Information Technology — Security Techniques — Code of Practice for
-  Information Security Controls Based on ISO/IEC 27002 for Cloud Services*.
+- ISO/IEC 27017:2026. *Information Security, Cybersecurity and Privacy Protection — Information
+  Security Controls Based on ISO/IEC 27002 for Cloud Services*.
 - ISO/IEC 27018:2025. *Information Security, Cybersecurity and Privacy Protection — Code of Practice
   for Protection of PII in Public Clouds Acting as PII Processors*.
 - Mell, P. and Grance, T. *The NIST Definition of Cloud Computing*. NIST SP 800-145, September 2011.
