@@ -267,7 +267,9 @@ maintainable.
 
 **Example.** The retailer's business strategy had three goals: double online sales, compete on
 delivery reliability and stock availability, and cut IT cost per order by a fifth. The
-infrastructure group translated them into five objectives with measures. NIS2 required business
+infrastructure group translated them, with sustainability reporting, into five objectives with
+measures: elastic peak capacity, lower cost per order, environments on demand, reliable delivery
+and store systems, and lower emissions per order. NIS2 required business
 continuity and disaster recovery measures. The board set an impact tolerance for each important
 business service, which added a sixth objective: every such service recovers within its tolerance.
 
@@ -693,7 +695,7 @@ board each year from year 1 (Chapter 23).
 - Objectives with measures link the strategy to business drivers and make it accountable.
 - Approved risk appetite settles in advance the trade-offs between cost, resilience and
   independence.
-- Principles turn decisions into rules teams can apply; each needs implications and an owner.
+- Principles turn decisions into rules teams can apply; each needs a rationale and implications.
 - The document is short, reviewed yearly, and points to a roadmap updated quarterly.
 - An executive owns it, a design authority applies it, and platforms make it the easy path.
 

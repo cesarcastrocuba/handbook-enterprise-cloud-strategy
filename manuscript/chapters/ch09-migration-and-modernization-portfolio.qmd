@@ -560,12 +560,13 @@ three more waves, each containing one difficult group, and a parallel track for 
 
 | Wave | Months | Applications | Content |
 | :--- | :--- | :--- | :--- |
-| 2 | 4-10 | 38 | Test and development systems, internal applications, first SaaS cut-overs; hall C closes |
+| 2 | 4-10 | 31 | Test and development systems, internal applications, first SaaS cut-overs; hall C closes |
 | 3 | 9-18 | 46 | Customer-facing services, data platform, replenishment and supplier payment group |
-| 4 | 16-26 | 39 | Remaining internal systems, store back ends, shared services, ERP to colocation |
+| 4 | 16-26 | 46 | Remaining internal systems, store back ends, shared services, ERP to colocation |
 | SaaS track | 3-24 | 13 | Replacements not yet cut over in waves 2-4 |
 
-**Decisions.** Wave 3 included the replenishment group, the hardest in dependencies, to discover
+**Decisions.** Seven internal systems moved from wave 2 to wave 4, beside the remaining internal
+systems, so wave 2 held 31 applications. Wave 3 included the replenishment group, the hardest in dependencies, to discover
 problems in the middle of the programme. The ERP move to colocation was designed in month 3, though
 it moved in wave 4. Every rehosted application got a modernization review date within 18 months.
 

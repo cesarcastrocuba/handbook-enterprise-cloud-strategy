@@ -76,7 +76,7 @@ year, staff excluded.
 | Primary data centre | Built 2009; PUE 1.9; closed in month 30; about 6.8 million euros a year of facility costs stopped | 6 |
 | Virtualization | Renewal 2.7 times; about 1.8 million euros for a one-year renewal and the new hypervisor instead of 5.7, plus short host extensions to month 29 | 7 |
 | Store kit | One small node, two in the 12 largest stores; field visits about 310 to 90 a month | 8 |
-| Migration waves | Wave 2: 38 applications; wave 3: 46; wave 4: 39; SaaS track 13 | 9 |
+| Migration waves | Wave 2: 31 applications; wave 3: 46; wave 4: 46; SaaS track 13 | 9 |
 | Network and telecom | About 9 million euros a year, to about 7.6 million by the end of year 2 | 10, 11 |
 | Network hubs | Two colocation hubs; two 10 Gbit/s links from each to two provider locations | 12 |
 | Domains | About 640 across 5 registrars, then 2 | 13 |

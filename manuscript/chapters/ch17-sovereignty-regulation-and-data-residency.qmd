@@ -211,7 +211,8 @@ in the coming years.
 
 **What it includes.** The [Cloud and AI Development
 Act]{source=european-commission-2026-proposal-cloud-ai} proposed by the European Commission in June
-2026. The [EU Cloud Sovereignty Framework]{source=european-commission-cloud-sovereignty-framework},
+2026. The proposal would let Member States designate acceleration zones for data centres, with
+faster permitting, which matters for siting decisions (Chapter 6). The [EU Cloud Sovereignty Framework]{source=european-commission-cloud-sovereignty-framework},
 used in public procurement, which scores offerings on eight groups of criteria. National
 qualification schemes. Possible EU-level certification schemes for cloud services.
 
