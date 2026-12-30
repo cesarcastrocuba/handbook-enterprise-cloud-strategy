@@ -207,7 +207,7 @@ IoT, covers the design.
 more redundancy than a single store.
 
 **Example.** In year 0 the retailer's stores ran 260 servers of seven hardware models, bought over
-nine years. Its three warehouses each ran a two-node cluster for warehouse management.
+nine years. Its four warehouses each ran a two-node cluster for warehouse management.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 One design for stores and warehouses. The enterprise applies its store kit, with one server, to a
