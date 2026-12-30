@@ -107,7 +107,7 @@ observability. A plan for training and hiring. Balance between internal skills a
 **Why it is needed.** Many network teams know routers well but cloud networking and automation less.
 The strategy fails if the team cannot build what it describes.
 
-**Example.** In year 0 the retailer's network served 220 stores, 3 warehouses, a headquarters, 9
+**Example.** In year 0 the retailer's network served 220 stores, 4 warehouses, a headquarters, 9
 country offices and a call centre, in nine countries. Network and telecom cost about 9 million euros
 a year, of which the store WAN was about 4.1 million.
 
@@ -507,7 +507,7 @@ Decide how to handle a carrier contract that ends after the planned network chan
 
 ## 10.6 Worked Example — A Network Strategy for Nine Countries {#sec-network-strategy-nine-countries}
 
-**Context and constraints.** In year 0 the retailer's network served 220 stores, 3 warehouses, a
+**Context and constraints.** In year 0 the retailer's network served 220 stores, 4 warehouses, a
 headquarters, nine country offices and a call centre. Store traffic went over private circuits to
 the data centre, then to the internet and cloud. The store WAN contract ended at the end of year 2,
 with an early exit fee of about 1.2 million euros. The data centre would close in month 30.

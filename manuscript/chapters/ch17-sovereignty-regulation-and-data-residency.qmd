@@ -218,8 +218,8 @@ qualification schemes. Possible EU-level certification schemes for cloud service
 **Why it is needed.** Rules change faster than infrastructure. A strategy that tracks them can
 adjust placements before deadlines.
 
-**Example.** The retailer was an important entity under NIS2 through its food distribution
-activities ({SEC:22}). It was not a financial entity, but its auditors used DORA practices as a
+**Example.** The retailer was an important entity under NIS2 as the operator of an online
+marketplace ({SEC:22}). It was not a financial entity, but its auditors used DORA practices as a
 reference for exit strategies.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -525,7 +525,7 @@ retailer's board asked: "Is our data safe from foreign governments, and could a 
 stop our business?"
 
 About 75 % of workloads were heading to one hyperscaler (Chapter 3). The retailer was an important
-entity under NIS2 through its food distribution activities ({SEC:22}). Two countries' pharmacy concessions held health data.
+entity under NIS2 as the operator of an online marketplace ({SEC:22}). Two countries' pharmacy concessions held health data.
 
 **Approach.** The chief architect, the data protection officer and the general counsel ran the
 assessment in six weeks. They split the question into two: data access, and continuity.
