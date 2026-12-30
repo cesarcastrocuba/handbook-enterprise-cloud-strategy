@@ -6,7 +6,7 @@
 | Subtitle | Providers, Estates and Networks |
 | Author | Franz César Castro Cuba |
 | Approver and maintainer | Franz César Castro Cuba |
-| Version | 1.0.4 |
+| Version | 1.0.5 |
 | Status | Released |
 | Date | December 2026 |
 | Language | English |
@@ -21,6 +21,7 @@
 
 | Version | Date | Summary of changes |
 | :--- | :--- | :--- |
+| 1.0.5 | December 2026 | Review of 2026-12-30: wave 2 has 31 applications and wave 4 has 46 (Section 9.6, Appendix A), as Security Architecture says; Chapter 12 corrects interconnect encryption, usable capacity and dates. Chapters 1, 17 and 22 name the six objectives, the acceleration zones, the AI Factory Antennas and the retraining utilization. |
 | 1.0.4 | December 2026 | Owner decision of 2026-12-30: the retailer has four warehouses (distribution centres), not three, in the examples of Sections 8.2 and 10.1 and the worked example of Section 10.6. Chapter 17 gives the NIS2 basis as the online marketplace, as Security Architecture does. |
 | 1.0.3 | December 2026 | Shared library refreshed after the review of 2026-12-29: corrected source records (titles, editions, years and citations) and glossary definitions are taken into the references, the further reading and the glossary. Section 19.1 gives the store tolerance range as 2 to 72 hours, as the case site does. Chapter 3 and Appendix G cite ISO/IEC 27017:2026. |
 | 1.0.2 | December 2026 | Corrections from the trilogy review: NIS2 continuity instead of a resilience regulation, eight approved principles, timelines of the scorecard, licences, teams, accounts and store kit aligned with the sister books; 2026 market updates on networks and AI capacity, and redrawn figures (Chapters 1–5, 7–10, 12, 14–18, 22, 23, Appendix A). |

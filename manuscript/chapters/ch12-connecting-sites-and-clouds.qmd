@@ -76,8 +76,10 @@ not encrypted by default.
 **Purpose.** It meets security policies that require encryption on all links.
 
 **What it includes.** Link-layer encryption on supported ports. Network-layer tunnels over the
-interconnect. Application-layer encryption. Performance and cost of each option. Policy from
-security ({SEC:11}): the retailer encrypts all WAN links, including private ones.
+interconnect. Application-layer encryption. Performance and cost of each option. Network-layer
+tunnels have a throughput ceiling per tunnel, often a few gigabits per second. Fast links need many
+tunnels with equal-cost routing, or link-layer encryption on dedicated ports. Policy from security
+({SEC:11}): the retailer encrypts all WAN links, including private ones.
 
 **Why it is needed.** Private does not mean confidential. Traffic crosses carrier and provider
 equipment that the enterprise does not control.
@@ -91,7 +93,9 @@ partner and data transfer fees.
 
 **What it includes.** Traffic forecast by migration wave. Peak and backup traffic. Port fees per
 hour or month. Partner fees for hosted connections. Data transfer charges per gigabyte. Growth
-headroom. Reviews as waves complete.
+headroom. Reviews as waves complete. A simple test compares the monthly port and partner fees with
+the transfer saving per gigabyte times the expected volume. The interconnect pays where the saving
+exceeds the fees.
 
 **Why it is needed.** Interconnects that are too small congest at peak; too large waste money.
 Sizing by wave and reviewing often keeps them right.
@@ -354,7 +358,7 @@ regions. Data transfer charges between regions. Routing policies for failover. R
 **Why it is needed.** Recovery to a second region fails if the network between regions was never
 designed. Cross-region paths belong in the landing zone from the start.
 
-**Example.** The retailer's network landing zone gave each of its 42 accounts a network from its
+**Example.** At the end of wave 1, the retailer's network landing zone gave each of its 42 accounts a network from its
 region's transit hub ({EA:14}). Traffic between production and non-production, and all internet
 egress, was inspected.
 
@@ -405,8 +409,9 @@ some providers as a managed service.
 by both providers. Limited availability by region and provider pair.
 
 **Why it is needed.** Direct links simplify multicloud networks where offered. Coverage is still
-limited, so designs need a fallback. In 2026 several providers adopted a shared specification for
-cross-cloud links. Check which provider pairs are generally available, not in preview.
+limited, so designs need a fallback. By December 2026, managed cross-cloud links built on a shared
+specification were generally available for some provider pairs and in preview for others. Check
+which provider pairs are generally available, not in preview.
 
 ### 12.4.3 Multicloud Network Platforms
 
@@ -584,13 +589,14 @@ second colocation facility in another metro for resilience.
 | Role | Before | After (month 24) |
 | :--- | :--- | :--- |
 | Cloud interconnects | One 1 Gbit/s link from the data centre | Two 10 Gbit/s links from each of two colocation hubs, two provider locations |
-| Second cloud | Internet tunnels | Exchange connection from the primary hub until the analytics move in year 2 |
+| Second cloud | Internet tunnels | Exchange connection from the primary hub, removed after the analytics move in year 2 |
 | Store WAN hub | Data centre | SD-WAN hubs in both colocation sites and gateways in two cloud regions |
 | Partners | 14 private links into the data centre | 9 through the exchange, 5 moved to APIs over the internet |
 | Remote access | VPN in the data centre | Zero trust access for users; VPN for 40 administrators until month 28 |
 
-**Decisions.** Interconnect encryption was enabled at the network layer, following the policy that
-all WAN links are encrypted ({SEC:11}). Partners were contacted in month 2 with a deadline of month
+**Decisions.** Interconnects used link-layer encryption on the dedicated ports, following the policy
+that all WAN links are encrypted ({SEC:11}). Network-layer tunnels would have needed many tunnels
+per link at 10 Gbit/s. Partners were contacted in month 2 with a deadline of month
 20.
 
 ![Figure 12.6 — Moving the network hub: from the data centre to two colocation hubs. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch12-hub6.png){#fig-12-6 width="54%"}
@@ -602,10 +608,13 @@ processor, approved by the processor and the payment compliance lead. It switche
 month 27.
 
 **Outcome.** All hub roles left the data centre by month 28, two months before the exit.
-Interconnect capacity rose fortyfold, from one 1 Gbit/s link to four 10 Gbit/s links. Data transfer
+Port capacity rose from one 1 Gbit/s link to four 10 Gbit/s links. Traffic was planned on 20 Gbit/s,
+so a location could fail without congestion. Data transfer
 charges fell by about a third as second-cloud traffic and overflow beyond the old 1 Gbit/s link
 moved from internet tunnels to interconnects. The VPN concentrators
 were switched off; 40 administrators moved to privileged access through the identity system.
+Partner staff moved to federated application access, and accounts without a current contract were
+closed.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Connecting Sites and Clouds"}
 - [ ] Important services cross at least two interconnects in two locations.

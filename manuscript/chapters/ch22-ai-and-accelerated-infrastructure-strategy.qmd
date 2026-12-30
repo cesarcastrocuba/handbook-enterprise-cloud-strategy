@@ -265,9 +265,10 @@ control, by providers or public initiatives.
 **What it includes.** European providers offering accelerators. Sovereign partitions of hyperscalers
 with AI services (Chapter 17). Public AI factories and supercomputing centres open to companies
 under conditions. Model availability in each. As of December 2026, the EuroHPC Joint Undertaking
-oversees 19 AI Factories and is selecting AI Gigafactories. The proposed [Cloud and AI Development
+oversees 19 AI Factories and a network of AI Factory Antennas, and is selecting AI Gigafactories
+through a call launched in July 2026. The proposed [Cloud and AI Development
 Act]{source=european-commission-2026-proposal-cloud-ai} would create data centre acceleration zones
-(Chapter 17). Both may widen sovereign capacity after 2027.
+with faster permitting (Chapter 17). Both may widen sovereign capacity after 2027.
 
 **Why it is needed.** Sovereign AI capacity is growing but limited. Workloads that need it must plan
 earlier.
@@ -540,7 +541,9 @@ channel.
 
 **Decisions.** No accelerators were bought. Provisioned throughput covered about 70 % of expected
 copilot load. Four weekly capacity blocks of 8 accelerators secured retraining before Christmas,
-when spot capacity was scarce.
+when spot capacity was scarce. Retraining used 8 accelerators for about 6 hours a week, under 4 % of
+the hours in a week. That is far below the break-even utilization at which owning pays (Section
+22.2).
 
 ![Figure 22.6 — Capacity for three AI workloads: channel per workload, and the December quota problem. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch22-ai3.png){#fig-22-6 width="90%"}
 
@@ -558,7 +561,7 @@ as a standing item.
 - [ ] AI demand is forecast from the AI portfolio, by workload type, and reviewed quarterly.
 - [ ] Each AI workload uses the cheapest suitable channel.
 - [ ] Owned accelerators are bought only for proven, steady, large demand with power secured.
-- [ ] AI infrastructure providers are assessed like other tier 1 or tier 2 providers.
+- [ ] AI infrastructure providers are assessed like other providers of their tier (Chapter 18).
 - [ ] Model access runs through the gateway with private network paths.
 - [ ] Region availability and quotas are checked and raised before launch.
 - [ ] Unit costs per request or run are measured.
