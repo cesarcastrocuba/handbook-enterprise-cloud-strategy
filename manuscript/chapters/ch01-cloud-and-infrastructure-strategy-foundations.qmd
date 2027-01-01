@@ -100,8 +100,7 @@ and changes rarely. Architecture designs solutions within that direction: which 
 and recovery topologies a system uses. Engineering builds and runs the result as code and
 configuration. This book covers the first level. The *Cloud and Network Architecture Handbook*
 covers solution design, and the *Infrastructure Engineering Handbook* covers building. The
-*Enterprise Architecture Handbook* places infrastructure among the other domains of the enterprise
-in Chapter 13 ({EA:13}) and Chapter 14 ({EA:14}).
+*Enterprise Architecture Handbook* places infrastructure among the other domains of the enterprise in {EA:13} and {EA:14}.
 
 **Why it is needed.** When levels mix, strategy documents fill with product details and solution
 designs reopen enterprise choices. Each level then does the other's work badly. Clear levels let a
@@ -182,8 +181,7 @@ infrastructure must support.
 Acquisitions and divestments. Cost pressure. Regulatory obligations such as operational resilience
 rules. Customer expectations for availability and speed. Each driver is translated into what it asks
 of infrastructure: capacity for peaks, presence in new countries, quick integration of acquired
-sites, lower run costs, provable recovery. The *Enterprise Architecture Handbook* describes how
-drivers and goals are captured in Chapter 7 ({EA:7}).
+sites, lower run costs, provable recovery. The *Enterprise Architecture Handbook* describes how drivers and goals are captured in {EA:7}.
 
 **Why it is needed.** Infrastructure teams often argue for cloud or for data centres on technical
 grounds. Boards decide on business grounds. Linking each objective to a driver turns an
@@ -229,8 +227,7 @@ that come up in every infrastructure decision.
 provider. Sovereignty: which data and operations stay under which jurisdiction. Resilience: which
 services survive the loss of a region or a provider. Obsolescence: how long unsupported technology
 may run. The board or its risk committee approves these statements. The strategy then uses them as
-given. The *Security Architecture Handbook* shows how risk appetite becomes control objectives in
-Chapter 3 ({SEC:3}).
+given. The *Security Architecture Handbook* shows how risk appetite becomes control objectives in {SEC:3}.
 
 **Why it is needed.** Many infrastructure arguments are really disagreements about risk. Is it
 acceptable that 80 % of revenue depends on one cloud provider? Without an agreed appetite, each
@@ -308,8 +305,8 @@ choice and could reasonably be disagreed with.
 
 **Purpose.** It saves teams from arguing the same question in every project.
 
-**What it includes.** Each principle has a statement, a rationale and implications. Chapter 6 of the
-*Enterprise Architecture Handbook* ({EA:6}) describes this format. The statement is one sentence.
+**What it includes.** Each principle has a statement, a rationale and implications. The
+*Enterprise Architecture Handbook*, {EA:6}, describes this format. The statement is one sentence.
 The rationale links it to objectives or risk appetite. The implications say what teams must do, stop
 doing or pay for. A principle that nobody could disagree with, such as "infrastructure shall be
 reliable", settles nothing and is removed.
@@ -462,8 +459,7 @@ toward it.
 **What it includes.** One diagram showing the places where workloads run, the main providers, the
 network and the shared services. A table of target shares, such as the share of workloads in public
 cloud, in the data centre and at the edge. Statements on what will no longer exist, such as an owned
-data centre. Transition states between today and the target, where the path is long. The *Enterprise
-Architecture Handbook* describes transition architectures in Chapter 16 ({EA:16}).
+data centre. Transition states between today and the target, where the path is long. The *Enterprise Architecture Handbook* describes transition architectures in {EA:16}.
 
 **Why it is needed.** Without a target, each migration chooses its own destination. A single diagram
 shared across the enterprise does more for coherence than many pages of text.
@@ -568,8 +564,7 @@ proposals, decides on exceptions within its mandate and keeps the roadmap curren
 **What it includes.** It meets weekly or every two weeks. It reviews designs that touch
 hard-to-reverse decisions, approves exceptions with expiry dates and escalates those beyond its
 mandate. Its members are senior architects and engineers from infrastructure, network, security and
-platform teams. Chapter 18 of the *Enterprise Architecture Handbook* describes design authorities in
-general ({EA:18}).
+platform teams. The *Enterprise Architecture Handbook*, {EA:18}, describes design authorities in general.
 
 **Why it is needed.** Without a forum, the strategy is applied unevenly, depending on who reviews a
 project. A standing body builds a body of decisions that become precedent.
@@ -631,8 +626,7 @@ Decide who owns the infrastructure strategy.
 ran an owned primary data centre and a colocation secondary site. About 35 % of workloads ran in one
 public cloud, and a second provider hosted one analytics platform. The 220 stores had their own
 small racks, linked by a wide-area network on private circuits. Infrastructure cost about 41 million
-euros a year, without staff. The enterprise architecture programme had decided to leave the owned
-data centre within three years ({EA:14}). NIS2 required business continuity and disaster recovery
+euros a year, without staff. The enterprise architecture programme had decided to leave the owned data centre within three years ({EA:14}). NIS2 required business continuity and disaster recovery
 measures. The board set an impact tolerance for each important business service. The CIO asked the chief architect
 and the head of cloud platform for an infrastructure strategy within ten weeks, before the budget
 cycle.
@@ -677,7 +671,7 @@ disappeared.
 
 **Outcome.** The board approved the strategy in its January meeting. The document had four pages,
 one target diagram and three appendices: the inventory summary, the standards catalogue and the
-roadmap. Its six objectives became the infrastructure scorecard, reported quarterly and to the
+roadmap. Its six objectives fed the infrastructure scorecard of 12 indicators in six dimensions, reported quarterly and to the
 board each year from year 1 (Chapter 23).
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Cloud and Infrastructure Strategy Foundations"}

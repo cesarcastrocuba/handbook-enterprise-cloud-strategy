@@ -254,8 +254,7 @@ partners can find its services.
 
 **What it includes.** Authoritative DNS hosted by resilient providers. Domain registrations with
 registrars under enterprise control. Security extensions to sign zones. Monitoring of records and
-expiry. Consolidation of domains and registrars. The *Security Architecture Handbook*, Section 11.4
-({SEC:11}), covers DNS and domain security.
+expiry. Consolidation of domains and registrars. The *Security Architecture Handbook*, Section 11.4 ({SEC:11}), covers DNS and domain security.
 
 **Why it is needed.** A lapsed domain or hijacked DNS record can take a web shop offline or redirect
 customers. Consolidated, monitored domains reduce the risk.
@@ -593,5 +592,5 @@ process were kept for future acquisitions.
 
 - [RFC 1918]{source=rfc-1918}, *Address Allocation for Private Internets*.
 - [RFC 8200]{source=rfc-8200}, *Internet Protocol, Version 6 (IPv6) Specification*.
-- *Security Architecture Handbook*, Chapter 11 (Network Security Architecture) ({SEC:11}), Sections
+- *Security Architecture Handbook*, {SEC:11} (Network Security Architecture), Sections
   11.1 on segmentation and 11.4 on DNS and domains.

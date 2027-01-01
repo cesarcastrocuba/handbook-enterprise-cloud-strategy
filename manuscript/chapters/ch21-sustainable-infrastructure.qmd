@@ -435,8 +435,8 @@ including emissions, under applicable rules.
 **What it includes.** The [Corporate Sustainability Reporting
 Directive]{source=eu-directive-2022-2464} and European Sustainability Reporting Standards for
 in-scope companies. Climate disclosures with scope 1, 2 and 3 emissions. Limited assurance by
-auditors. The *Enterprise Architecture Handbook*, Chapter 23 (Sustainable and Responsible Enterprise
-Architecture) ({EA:23}), covers the reporting duties.
+auditors. The *Enterprise Architecture Handbook*, {EA:23} (Sustainable and Responsible Enterprise
+Architecture), covers the reporting duties.
 
 **Why it is needed.** Reported numbers are audited. Infrastructure data must be traceable to sources
 and methods.
@@ -581,8 +581,8 @@ fell by about 30 % after the data centre exit alone, in line with earlier estima
 
 ## 21.8 Further Reading
 
-- *Enterprise Architecture Handbook*, Chapter 23 (Sustainable and Responsible Enterprise
-  Architecture) ({EA:23}).
+- *Enterprise Architecture Handbook*, {EA:23} (Sustainable and Responsible Enterprise
+  Architecture).
 - [GHG Protocol Corporate Standard]{source=ghg-protocol-corporate-standard} and [Scope 2
   Guidance]{source=ghg-protocol-scope-2-guidance}.
 - [ISO/IEC 21031:2024]{source=iso-iec-21031}, *Software Carbon Intensity (SCI) Specification*.

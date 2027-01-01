@@ -620,5 +620,5 @@ services in the first month of any future exit.
   Power Usage Effectiveness (PUE)*.
 - [Energy Efficiency Directive]{source=eu-directive-2023-1791}, Article 12 on data centres, and
   [Delegated Regulation (EU) 2024/1364]{source=eu-regulation-2024-1364} on the rating scheme.
-- *Enterprise Architecture Handbook*, Chapter 13 ({EA:13}): technology reference model and the data
+- *Enterprise Architecture Handbook*, {EA:13}: technology reference model and the data
   centre exit.

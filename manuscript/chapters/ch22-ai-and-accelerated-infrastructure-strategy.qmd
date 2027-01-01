@@ -97,7 +97,7 @@ keeps it local, with fleet management for models.
 
 **Purpose.** It lets the enterprise secure capacity and terms before it is short.
 
-**What it includes.** Use cases in the AI portfolio with stages and volumes ({EA:22}, Section 22.2).
+**What it includes.** Use cases in the AI portfolio with stages and volumes ({EA:22.2}).
 Expected requests, tokens or training runs per period. Model sizes and efficiency. Scenarios for
 adoption speed. Reviews quarterly, because demand and technology change fast.
 
@@ -128,7 +128,7 @@ Decide how to forecast AI capacity.
 Accelerated capacity can be owned, rented or consumed as a service. This section compares the
 options. Figure 22.2 orders the capacity channels from most control and commitment to least.
 
-![Figure 22.2 — Five channels for accelerated capacity, from most control and commitment to least, with edge accelerators beside them](../../assets/diagrams/rendered/ch22-brs.png){#fig-22-2 width="100%"}
+![Figure 22.2 — Four channels for accelerated capacity, from most control and commitment to least, with edge accelerators beside them](../../assets/diagrams/rendered/ch22-brs.png){#fig-22-2 width="100%"}
 
 ### 22.2.1 Model Services
 
@@ -598,10 +598,9 @@ as a standing item.
 
 ## 22.8 Further Reading
 
-- *Enterprise AI Governance Handbook*, Chapter 16 (Shared AI Platform Strategy) ({AIG:16}) and
-  Chapter 18 (Sourcing Models and Vendors) ({AIG:18}).
-- *Enterprise Architecture Handbook*, Chapter 22 (Enterprise AI Strategy and Governance) ({EA:22}).
-- *AI Systems Architecture Handbook*, Chapter 4 (Model Selection and Sourcing) ({AIS:4}), Section
+- *Enterprise AI Governance Handbook*, {AIG:16} (Shared AI Platform Strategy) and {AIG:18} (Sourcing Models and Vendors).
+- *Enterprise Architecture Handbook*, {EA:22} (Enterprise AI Strategy and Governance).
+- *AI Systems Architecture Handbook*, {AIS:4} (Model Selection and Sourcing), Section
   4.4 on hosted, self-hosted and edge models.
 - *Cloud and Network Architecture Handbook*, Chapter 8 (Infrastructure for AI Accelerators and Agent
   Sandboxes): accelerator clusters and sandboxes in solution designs.

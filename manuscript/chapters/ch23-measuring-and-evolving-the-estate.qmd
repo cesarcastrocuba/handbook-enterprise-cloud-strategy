@@ -549,7 +549,6 @@ scorecard kept the new headline in every quarterly report.
 
 ## 23.8 Further Reading
 
-- *Enterprise Architecture Handbook*, Chapter 21 (Measuring Enterprise Architecture) ({EA:21}) and
-  Chapter 17 (Investment Portfolio and Value Management) ({EA:17}).
-- *Enterprise AI Governance Handbook*, Chapter 16 (Shared AI Platform Strategy) ({AIG:16}).
+- *Enterprise Architecture Handbook*, {EA:21} (Measuring Enterprise Architecture) and {EA:17} (Investment Portfolio and Value Management).
+- *Enterprise AI Governance Handbook*, {AIG:16} (Shared AI Platform Strategy).
 - [Cloud FinOps]{source=storment-2023-cloud-finops}, on unit economics and allocation.

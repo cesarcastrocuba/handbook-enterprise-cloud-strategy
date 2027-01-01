@@ -209,6 +209,11 @@
       "title": "14. Cloud and Platform Strategy",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch14-cloud-and-platform-strategy.html#sec-cloud-platform-strategy"
     },
+    "EA:14.2": {
+      "number": "14.2",
+      "title": "14.2 Adoption Frameworks and Landing Zones",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch14-cloud-and-platform-strategy.html#sec-landing-zones"
+    },
     "EA:16": {
       "number": "16",
       "title": "16. Gap Analysis, Roadmaps and Transition Architectures",
@@ -244,6 +249,11 @@
       "title": "22. Enterprise AI Strategy and Governance",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch22-enterprise-ai-strategy-and-governance.html#sec-enterprise-ai"
     },
+    "EA:22.2": {
+      "number": "22.2",
+      "title": "22.2 AI Use-Case Portfolio",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch22-enterprise-ai-strategy-and-governance.html#sec-ai-portfolio"
+    },
     "EA:23": {
       "number": "23",
       "title": "23. Sustainable and Responsible Enterprise Architecture",
@@ -268,6 +278,11 @@
       "number": "11",
       "title": "11. Network Security Architecture",
       "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch11-network-security-architecture.html#sec-network-security-architecture"
+    },
+    "SEC:11.6": {
+      "number": "11.6",
+      "title": "11.6 Worked Example \u2014 Segmenting the Cardholder Data Environment",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch11-network-security-architecture.html#sec-network-worked-example"
     },
     "SEC:12": {
       "number": "12",

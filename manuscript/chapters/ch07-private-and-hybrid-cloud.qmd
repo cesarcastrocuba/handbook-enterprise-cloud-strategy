@@ -503,8 +503,7 @@ encryption and network access in every place.
 **Purpose.** It prevents weak places from becoming entry points.
 
 **What it includes.** Baselines for operating systems and platforms. Patch timelines. Encryption
-standards. Network segmentation rules. Compliance checks run in every place. The *Security
-Architecture Handbook*, Chapter 12 (Cloud Security Architecture) ({SEC:12}), covers the controls.
+standards. Network segmentation rules. Compliance checks run in every place. The *Security Architecture Handbook*, {SEC:12} (Cloud Security Architecture), covers the controls.
 
 **Why it is needed.** Attackers look for the least protected place. Consistent policy removes the
 weak spots that separate teams create.
@@ -614,7 +613,7 @@ not image conversion, set the pace of hypervisor moves.
 
 - [NIST SP 800-145]{source=nist-sp-800-145}, *The NIST Definition of Cloud Computing*: essential
   characteristics of a cloud.
-- *Enterprise Architecture Handbook*, Chapter 14 (Cloud and Platform Strategy) ({EA:14}), Section
+- *Enterprise Architecture Handbook*, {EA:14} (Cloud and Platform Strategy), Section
   14.3 (Multi-Cloud, Sovereignty and Exit).
-- *Security Architecture Handbook*, Chapter 12 (Cloud Security Architecture) ({SEC:12}): controls
+- *Security Architecture Handbook*, {SEC:12} (Cloud Security Architecture): controls
   across places.

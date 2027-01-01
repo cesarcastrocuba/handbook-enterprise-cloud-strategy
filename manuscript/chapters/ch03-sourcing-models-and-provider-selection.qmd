@@ -666,7 +666,7 @@ is due before the following renewal, three years later.
 
 - *Enterprise Architecture Handbook*, Chapter 14 (Cloud and Platform Strategy), Section 14.3 on
   multi-cloud, sovereignty and exit.
-- *Security Architecture Handbook*, Chapter 19 (Third-Party and Ecosystem Security) ({SEC:19}):
+- *Security Architecture Handbook*, {SEC:19} (Third-Party and Ecosystem Security):
   assessing suppliers.
 - [Cloud Controls Matrix]{source=cloud-security-alliance-cloud-controls-matrix} and its
   questionnaire: a common basis for provider due diligence.

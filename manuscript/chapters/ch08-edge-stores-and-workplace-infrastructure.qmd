@@ -102,8 +102,7 @@ protection of a data centre.
 
 **What it includes.** Locked cabinets and tamper detection. Disk encryption with keys protected by
 hardware. Secure boot and signed software. Network segmentation for tills, devices and guests.
-Central identity and logging. The *Security Architecture Handbook*, Chapter 18 (OT, Stores and IoT)
-({SEC:18}), covers the controls.
+Central identity and logging. The *Security Architecture Handbook*, {SEC:18} (OT, Stores and IoT), covers the controls.
 
 **Why it is needed.** Stores have staff turnover, contractors and public access. Edge assets must
 assume they can be touched by the wrong people.
@@ -199,8 +198,7 @@ higher availability.
 
 **What it includes.** Warehouse management systems with local components. Conveyor and sorter
 control. Robotics and automated storage. Operational technology networks separated from IT.
-Redundant site compute and network. Longer equipment lifecycles. The *Solutions Architecture
-Handbook*, Chapter 12 (Infrastructure and Cloud Architecture) ({SA:12}), Section 12.6 on edge and
+Redundant site compute and network. Longer equipment lifecycles. The *Solutions Architecture Handbook*, {SA:12} (Infrastructure and Cloud Architecture), Section 12.6 on edge and
 IoT, covers the design.
 
 **Why it is needed.** A warehouse stop halts deliveries to many stores. Its edge design deserves
@@ -599,9 +597,9 @@ principle added to the strategy foresaw (Chapter 1). Edge cost per store fell by
 
 ## 8.8 Further Reading
 
-- *Solutions Architecture Handbook*, Chapter 12 (Infrastructure and Cloud Architecture) ({SA:12}),
+- *Solutions Architecture Handbook*, {SA:12} (Infrastructure and Cloud Architecture),
   Section 12.6 on edge and IoT architecture.
-- *Security Architecture Handbook*, Chapter 18 (OT, Stores and IoT) ({SEC:18}): securing stores and
+- *Security Architecture Handbook*, {SEC:18} (OT, Stores and IoT): securing stores and
   devices.
-- *Security Architecture Handbook*, Chapter 13 (Platform and Workload Security) ({SEC:13}), Section
+- *Security Architecture Handbook*, {SEC:13} (Platform and Workload Security), Section
   13.5 on end-user devices.

@@ -95,7 +95,7 @@ service stops if this fails.
 
 **What it includes.** Each application record lists the hosts and platforms it runs on. Each
 business service lists the applications it needs. The application portfolio is usually held by
-enterprise architecture (Chapter 11 of the *Enterprise Architecture Handbook*, {EA:11}). The
+enterprise architecture (the *Enterprise Architecture Handbook*, {EA:11}). The
 infrastructure inventory links to it by a shared identifier, not by copying it.
 
 **Why it is needed.** Without this link, infrastructure is just a list of machines. With it, the
@@ -328,8 +328,7 @@ infrastructure that should move together.
 **What it includes.** Applications with frequent, latency-sensitive calls form a group. Shared
 databases tie their users together. Groups are sized to fit a migration wave (Chapter 9). Where a
 group is too large, the dependency is broken first, for example by placing an interface in front of
-a shared database. Chapter 12 of the *Enterprise Architecture Handbook* describes such interfaces
-({EA:12}).
+a shared database. The *Enterprise Architecture Handbook*, {EA:12}, describes such interfaces.
 
 **Why it is needed.** Moving dependent systems apart creates latency, data transfer charges and new
 failure modes. Groups based on measured dependencies keep these effects small.
@@ -472,8 +471,7 @@ must be upgraded. The ranking feeds the roadmap.
 data centre. A ranked list keeps money away from systems about to be retired and toward systems that
 will stay.
 
-**Example.** The retailer found 23 database versions across 9 products, matching the enterprise
-architecture findings ({EA:13}). It also found 118 servers on operating systems past the end of
+**Example.** The retailer found 23 database versions across 9 products, matching the enterprise architecture findings ({EA:13}). It also found 118 servers on operating systems past the end of
 extended support, 74 of them in the data centre to be closed.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -540,8 +538,7 @@ every on-premises asset must carry.
 
 **What it includes.** Mandatory tags such as owner, application, cost centre, environment and data
 classification. Allowed values from controlled lists. Enforcement by policy at creation time
-(Chapter 16). Reports of coverage by account and team. The retailer's enterprise architecture
-programme raised tagging coverage from 58 % to 96 % ({EA:14}).
+(Chapter 16). Reports of coverage by account and team. The retailer's enterprise architecture programme raised tagging coverage from 58 % to 96 % ({EA:14}).
 
 **Why it is needed.** Without tags, cloud costs cannot be shown to owners and orphan resources
 cannot be found. Tags enforced at creation are far cheaper than tags added later by hand.

@@ -501,7 +501,7 @@ developer's own service, a cloud provider's catalogue or models it runs itself.
 **What it includes.** A developer's service under the developer's terms. A cloud catalogue under the
 enterprise's cloud agreement, often with regional processing and the cloud's identity and network
 controls. Open-weight models run on the enterprise's infrastructure under the model's licence.
-Chapter 18 of the *Enterprise AI Governance Handbook* compares the channels in detail ({AIG:18}).
+The *Enterprise AI Governance Handbook*, {AIG:18}, compares the channels in detail.
 
 **Why it is needed.** The same model family can come under very different terms depending on the
 channel. Infrastructure sourcing decides which channels the enterprise supports and under which
@@ -563,8 +563,7 @@ models, through which channels and accounts.
 
 **What it includes.** Model access through approved accounts only, linked to the enterprise's
 identity. A model gateway that enforces policy, logs use and allocates cost. Network rules that
-block unapproved model endpoints. Budgets and alerts per team. Chapter 16 of the *Enterprise AI
-Governance Handbook* covers shared platforms and gateways ({AIG:16}).
+block unapproved model endpoints. Budgets and alerts per team. The *Enterprise AI Governance Handbook*, {AIG:16}, covers shared platforms and gateways.
 
 **Why it is needed.** Without control, teams sign up for model services with cards and send data
 under consumer terms. Central accounts and a gateway make the approved path the easy one.

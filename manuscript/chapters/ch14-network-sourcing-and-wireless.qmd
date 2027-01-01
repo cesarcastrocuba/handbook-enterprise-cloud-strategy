@@ -595,8 +595,8 @@ cancelled. The three weakest local providers were replaced in year 3 using the c
 
 ## 14.8 Further Reading
 
-- *Security Architecture Handbook*, Chapter 18 (OT, Stores and IoT) ({SEC:18}): wireless and device
+- *Security Architecture Handbook*, {SEC:18} (OT, Stores and IoT): wireless and device
   security in stores and warehouses.
-- *Security Architecture Handbook*, Chapter 19 (Third-Party and Ecosystem Security) ({SEC:19}):
+- *Security Architecture Handbook*, {SEC:19} (Third-Party and Ecosystem Security):
   assessing suppliers.
 - [NIST SP 800-215]{source=nist-sp-800-215}, *Guide to a Secure Enterprise Network Landscape*.

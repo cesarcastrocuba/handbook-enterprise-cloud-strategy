@@ -146,9 +146,9 @@
       "styled_source_sha256": "d4b1124736e51d51a5a460c518feaa35876c29f7131cd1abce935d22e3adc905"
     },
     "ch05-types": {
-      "png_sha256": "cb04cfad5e552adf2d06df6cfbdd67d5e390a0a02b2dff7ea99285a1973b8d53",
-      "source_sha256": "726713d0f2ece49dcc113b96a498156828ce1ce7f34696c18db22421d55d1c95",
-      "styled_source_sha256": "cb0d04400c818e5cf840f6b984648e0b7518cf6f610eac1035b0c80be4990091"
+      "png_sha256": "a2747fc07777cd222b3ccbeaae577a8610f313a0a14b8e85b8ec92d5e49c6fc2",
+      "source_sha256": "29a059ecd8911b414082c63c736648ff596fe00152077238c4e5e7b0af0e298a",
+      "styled_source_sha256": "280e4f79f0bd995419303d238c862b36c3ce5cd89ab5feab9ef05045d64818fd"
     },
     "ch06-dc": {
       "png_sha256": "66e8501a1af4c751a77c72f2668c0939e5fbe4bd79e0accb357cd71ef8ac66f0",
@@ -341,9 +341,9 @@
       "styled_source_sha256": "c5b31be429a23fecdcea3a59ba0c128badcac6428694c0004aee01063cfb40bc"
     },
     "ch12-hub6": {
-      "png_sha256": "4c100dbb9c4647fa85a397638b903911d469693e1a7c4374209db44ff9866adf",
-      "source_sha256": "8950777209d9fc4014b04e5a1ebc163183b4aaa21e3bbf1a1d099755f33ee65d",
-      "styled_source_sha256": "9e36cbb77832485f3b99e3fd21eede9924176dcf729cd4de1fe5c9a7500d7fe1"
+      "png_sha256": "33640cd9df10a707c2cb4ddc7b5641fc2c40f114cf3d8d5870c0f8ad7833c445",
+      "source_sha256": "9c4d0ccba12b9e6cb4c01b999887ee0fd3726beb87e12607bca4563adb1c4138",
+      "styled_source_sha256": "ce0987541859d87b8b42da6d6f9e76cfdaeeddf9d70e9f6da902f0a7ca23f829"
     },
     "ch12-inter": {
       "png_sha256": "2c820806cdcf1f51c89372ae212d1968485b4f92ab162a37f0cf2f577b5d7a45",
@@ -641,9 +641,9 @@
       "styled_source_sha256": "b1667db90538f76b64712548a37185f43ede13a92ae68dbcda981570e605211c"
     },
     "ch22-brs": {
-      "png_sha256": "97a0a01f6ac38f1f4c78f012d80f0e364ae68175f68cc467a06a07a87e2dd819",
-      "source_sha256": "ab93e26028b7e96620d749e96102b736994467da5790ad83b15d9d8b82d5b63c",
-      "styled_source_sha256": "c9a9a849e41b9a9512f8ce04060200c50e1c0d75b3a7dc9bca1fedae596f8b28"
+      "png_sha256": "360ad935bb003a75f359310e5fd855f58274dfcf40671a366dd663888c9cb496",
+      "source_sha256": "728b016996a19042b1c2167cdd14d81396bfef8cd4856c9f22fd0f0854ea7268",
+      "styled_source_sha256": "e511945571f165d3b23b65ab50c066dc227e7699ec2f347ce4b6cbfdce9d77f1"
     },
     "ch22-demand": {
       "png_sha256": "a8f80c441ae90fe9a9ba7d7c474e5f311675d98b0d43e636e7a0a8e4c50d8b0f",

@@ -46,7 +46,7 @@ technologies, with their lifecycle state, owner and dates.
 **What it includes.** Categories: operating systems, hypervisors, container platforms, databases,
 storage, network equipment, security agents, monitoring, backup, edge kits, workplace devices.
 Products and versions. Lifecycle state. Owner. Support dates. Links to reference designs. The
-*Enterprise Architecture Handbook*, Chapter 13 ({EA:13}), describes the technology reference model
+*Enterprise Architecture Handbook*, {EA:13}, describes the technology reference model
 behind it.
 
 **Why it is needed.** Without a catalogue, standards live in people's heads and change with each
@@ -571,7 +571,7 @@ instead of work spread across every team.
 
 ## 20.8 Further Reading
 
-- *Enterprise Architecture Handbook*, Chapter 13 (Technology Architecture and Standards) ({EA:13}).
-- *Security Architecture Handbook*, Chapter 13 (Platform and Workload Security) ({SEC:13}): hardened
+- *Enterprise Architecture Handbook*, {EA:13} (Technology Architecture and Standards).
+- *Security Architecture Handbook*, {SEC:13} (Platform and Workload Security): hardened
   images and patching.
 - [OpenTelemetry]{source=opentelemetry-specification} specification: vendor-neutral telemetry.

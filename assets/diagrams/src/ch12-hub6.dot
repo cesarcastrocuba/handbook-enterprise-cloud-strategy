@@ -3,7 +3,7 @@ digraph G {
  d [class="titled", label="Data centre hub, before\none 1 Gbit/s interconnect,\n14 partner links, VPN, store WAN hub"];
  c [class="focal titled", label="Two colocation hubs, month 24\ntwo 10 Gbit/s links from each hub,\nSD-WAN hubs, exchange connection"];
  z [class="titled", label="Remote access\nzero trust for users; VPN for\n40 administrators until month 28"];
- q [class="titled", label="Partners\n9 through the exchange,\n5 moved to APIs"];
- p [label="Payment processor\nlink late"]; x [label="Fix: temporary\ntunnel, then exchange"];
+ q [class="titled", label="Partners, month 24\n8 through the exchange,\n5 moved to APIs"];
+ p [label="Payment processor\nexchange link late"]; x [label="Fix: temporary tunnel,\nexchange in month 27"];
  d -> c; c -> z; c -> q; c -> p [style=dashed]; p -> x [style=dashed];
 }

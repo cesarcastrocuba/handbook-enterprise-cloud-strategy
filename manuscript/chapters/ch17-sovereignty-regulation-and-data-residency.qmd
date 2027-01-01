@@ -180,8 +180,8 @@ for essential and important entities in specified sectors.
 **What it includes.** Risk-management measures, including supply chain security and business
 continuity. Management accountability. Incident reporting with early warnings within 24 hours.
 National transposition with varying details. Cloud providers are themselves in scope as digital
-infrastructure. The *Security Architecture Handbook*, Chapter 22 (Security Governance, Compliance
-and Regulation) ({SEC:22}), covers the obligations.
+infrastructure. The *Security Architecture Handbook*, {SEC:22} (Security Governance, Compliance
+and Regulation), covers the obligations.
 
 **Why it is needed.** For entities in scope, provider dependence is no longer only a business risk;
 supervisors can ask how it is managed.
@@ -590,12 +590,11 @@ Customers asking similar questions received a summary.
 
 ## 17.8 Further Reading
 
-- *Enterprise Architecture Handbook*, Chapter 14 (Cloud and Platform Strategy) ({EA:14}), Section
+- *Enterprise Architecture Handbook*, {EA:14} (Cloud and Platform Strategy), Section
   14.3 (Multi-Cloud, Sovereignty and Exit).
-- *Security Architecture Handbook*, Chapter 12 (Cloud Security Architecture) ({SEC:12}), Section
+- *Security Architecture Handbook*, {SEC:12} (Cloud Security Architecture), Section
   12.5 on multi-cloud and sovereignty controls.
-- *Security Architecture Handbook*, Chapter 22 (Security Governance, Compliance and Regulation)
-  ({SEC:22}), Section 22.2 on the regulatory landscape.
+- *Security Architecture Handbook*, {SEC:22} (Security Governance, Compliance and Regulation), Section 22.2 on the regulatory landscape.
 - [Data Act]{source=eu-regulation-2023-2854}, Chapter VI on switching and Chapter VII on unlawful
   international government access.
 - [EU Cloud Sovereignty Framework]{source=european-commission-cloud-sovereignty-framework}: criteria

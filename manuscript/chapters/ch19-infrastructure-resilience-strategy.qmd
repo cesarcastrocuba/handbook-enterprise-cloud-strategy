@@ -621,8 +621,8 @@ exceeded, and funded the longer offline design. The 2-hour tolerance for store s
 
 ## 19.8 Further Reading
 
-- *Security Architecture Handbook*, Chapter 21 (Cyber Resilience Architecture) ({SEC:21}).
-- *Data Architecture Handbook*, Chapter 18 (Backup, Restore and Disaster Recovery) ({DA:18}).
-- *Solutions Architecture Handbook*, Chapter 12 (Infrastructure and Cloud Architecture) ({SA:12}),
+- *Security Architecture Handbook*, {SEC:21} (Cyber Resilience Architecture).
+- *Data Architecture Handbook*, {DA:18} (Backup, Restore and Disaster Recovery).
+- *Solutions Architecture Handbook*, {SA:12} (Infrastructure and Cloud Architecture),
   on availability designs.
 - [ISO 22301]{source=iso-22301}, *Business Continuity Management Systems — Requirements*.

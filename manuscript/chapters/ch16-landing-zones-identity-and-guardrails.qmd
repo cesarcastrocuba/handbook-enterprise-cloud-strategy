@@ -47,7 +47,7 @@ network, logging, security and policies that workloads need.
 identity. Network landing zone with transit, inspection and DNS (Chapter 12). Central log archive
 and security tooling accounts. Guardrails as preventive and detective policies. Account vending.
 Cost allocation tags. Documentation and versions. The providers' adoption frameworks describe
-landing zones for their clouds ({EA:14}, Section 14.2).
+landing zones for their clouds ({EA:14.2}).
 
 **Why it is needed.** Without a landing zone, each account is a separate design. Controls differ,
 logs are scattered and networks overlap. A landing zone makes consistency automatic.
@@ -594,9 +594,9 @@ controls came from code and policy reports.
 
 ## 16.8 Further Reading
 
-- *Enterprise Architecture Handbook*, Chapter 14 (Cloud and Platform Strategy) ({EA:14}), Section
+- *Enterprise Architecture Handbook*, {EA:14} (Cloud and Platform Strategy), Section
   14.2 on adoption frameworks and landing zones.
-- *Security Architecture Handbook*, Chapter 12 (Cloud Security Architecture) ({SEC:12}), Sections
+- *Security Architecture Handbook*, {SEC:12} (Cloud Security Architecture), Sections
   12.2 on secure landing zones and 12.3 on cloud entitlements.
 - [Cloud Controls Matrix]{source=cloud-security-alliance-cloud-controls-matrix}: a control framework
   for mapping guardrails.

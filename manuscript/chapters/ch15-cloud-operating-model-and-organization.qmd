@@ -482,8 +482,7 @@ the split still works.
 **Purpose.** It prevents conflicts and gaps.
 
 **What it includes.** A decision rights table in the operating model. Escalation paths. Yearly
-review. Updates when teams or platforms change. Communication to all teams. The *Enterprise
-Architecture Handbook*, Chapter 20 (Operating Model and Organization Design) ({EA:20}), covers
+review. Updates when teams or platforms change. Communication to all teams. The *Enterprise Architecture Handbook*, {EA:20} (Operating Model and Organization Design), covers
 decision rights across the enterprise.
 
 **Why it is needed.** Unclear decision rights cause both delays and conflicts. A table that everyone
@@ -579,9 +578,8 @@ roles; three left with agreed packages.
 
 ## 15.8 Further Reading
 
-- *Enterprise Architecture Handbook*, Chapter 20 (Operating Model and Organization Design)
-  ({EA:20}).
-- *Enterprise Architecture Handbook*, Chapter 14 (Cloud and Platform Strategy) ({EA:14}), Section
+- *Enterprise Architecture Handbook*, {EA:20} (Operating Model and Organization Design).
+- *Enterprise Architecture Handbook*, {EA:14} (Cloud and Platform Strategy), Section
   14.4 on the platform portfolio.
 - [ITIL 4]{source=axelos-itil-4}: service management practices.
 - [ISO/IEC 20000-1:2018]{source=iso-iec-20000-1}, *Service Management System Requirements*.

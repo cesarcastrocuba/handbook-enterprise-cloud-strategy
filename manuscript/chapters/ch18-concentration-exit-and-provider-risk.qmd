@@ -158,8 +158,7 @@ concentration before and during the contract.
 **What it includes.** Certifications and attestation reports. Standard questionnaires, such as the
 [Cloud Controls Matrix]{source=cloud-security-alliance-cloud-controls-matrix}. Resilience and outage
 history. Financial reports. Sub-processors and their locations. Guidance from the [ISO/IEC
-27036]{source=iso-iec-27036-series} series on supplier relationships. The *Security Architecture
-Handbook*, Chapter 19 ({SEC:19}), covers supplier security.
+27036]{source=iso-iec-27036-series} series on supplier relationships. The *Security Architecture Handbook*, {SEC:19}, covers supplier security.
 
 **Why it is needed.** Providers change: new sub-processors, new owners, new outages. Assessment at
 signing alone misses these.
@@ -579,9 +578,9 @@ the first time.
 
 ## 18.8 Further Reading
 
-- *Enterprise Architecture Handbook*, Chapter 14 (Cloud and Platform Strategy) ({EA:14}), Section
+- *Enterprise Architecture Handbook*, {EA:14} (Cloud and Platform Strategy), Section
   14.3 (Multi-Cloud, Sovereignty and Exit).
-- *Security Architecture Handbook*, Chapter 19 (Third-Party and Ecosystem Security) ({SEC:19}).
+- *Security Architecture Handbook*, {SEC:19} (Third-Party and Ecosystem Security).
 - [Regulation (EU) 2022/2554]{source=eu-regulation-2022-2554} (DORA), Chapter V on ICT third-party
   risk.
 - [ISO/IEC 27036]{source=iso-iec-27036-series} series, *Cybersecurity — Supplier Relationships*.

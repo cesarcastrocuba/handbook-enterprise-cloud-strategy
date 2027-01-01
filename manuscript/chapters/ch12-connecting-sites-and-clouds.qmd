@@ -592,7 +592,7 @@ second colocation facility in another metro for resilience.
 | Cloud interconnects | One 1 Gbit/s link from the data centre | Two 10 Gbit/s links from each of two colocation hubs, two provider locations |
 | Second cloud | Internet tunnels | Exchange connection from the primary hub, removed after the analytics move in year 2 |
 | Store WAN hub | Data centre | SD-WAN hubs in both colocation sites and gateways in two cloud regions |
-| Partners | 14 private links into the data centre | 9 through the exchange, 5 moved to APIs over the internet |
+| Partners | 14 private links into the data centre | 8 through the exchange and the payment processor on a temporary tunnel until month 27; 5 moved to APIs over the internet |
 | Remote access | VPN in the data centre | Zero trust access for users; VPN for 40 administrators until month 28 |
 
 : Network hub roles before and after the data centre exit
@@ -653,13 +653,12 @@ closed.
 
 ## 12.8 Further Reading
 
-- *Solutions Architecture Handbook*, Chapter 12 (Infrastructure and Cloud Architecture) ({SA:12}):
+- *Solutions Architecture Handbook*, {SA:12} (Infrastructure and Cloud Architecture):
   connectivity choices for solutions.
-- *Security Architecture Handbook*, Chapter 11 (Network Security Architecture) ({SEC:11}) and
-  Chapter 12 (Cloud Security Architecture) ({SEC:12}).
+- *Security Architecture Handbook*, {SEC:11} (Network Security Architecture) and {SEC:12} (Cloud Security Architecture).
 - *Cloud and Network Architecture Handbook*, Chapter 11 (Connectivity Patterns) and Chapter 13 (DNS,
   CDN and Edge): connectivity and edge designs for solutions.
-- *Enterprise Architecture Handbook*, Chapter 14 (Cloud and Platform Strategy) ({EA:14}), Section
+- *Enterprise Architecture Handbook*, {EA:14} (Cloud and Platform Strategy), Section
   14.2 on landing zones.
 - [NIST SP 800-207]{source=nist-sp-800-207}, *Zero Trust Architecture*: application access by
   policy.

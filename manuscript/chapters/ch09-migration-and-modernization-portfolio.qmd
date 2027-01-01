@@ -127,8 +127,7 @@ value, condition and constraints.
 **What it includes.** Inputs: placement (Chapter 5), business value and change plans, technical
 condition and debt, licences, vendor support and deadlines. A default disposition per application
 type, such as rehost for stable internal systems. Review of the 20 % largest or most critical
-applications by architects. Records in the inventory (Chapter 2). The *Enterprise Architecture
-Handbook*, Chapter 11 (Application Portfolio Management) ({EA:11}), covers the portfolio view.
+applications by architects. Records in the inventory (Chapter 2). The *Enterprise Architecture Handbook*, {EA:11} (Application Portfolio Management), covers the portfolio view.
 
 **Why it is needed.** Disposition choices decide the cost and benefit of the migration. A rule of
 thumb for most and a careful review for the few large ones balances speed and quality.
@@ -310,8 +309,8 @@ stages replaces functions one by one with new services.
 
 **What it includes.** Automated code conversion, increasingly assisted by AI tools. Strangler
 patterns that route functions to new services one at a time. Data synchronization between old and
-new. Long programmes, often several years. The *AI Software Engineering Handbook*, Chapter 18
-(Modernizing Legacy Systems with Agents) ({AIE:18}), covers AI-assisted modernization of code.
+new. Long programmes, often several years. The *AI Software Engineering Handbook*, {AIE:18}
+(Modernizing Legacy Systems with Agents), covers AI-assisted modernization of code.
 
 **Why it is needed.** Staged rebuilding spreads risk and delivers value early. Automated conversion
 can be fast but produces code that teams must still learn to maintain.
@@ -620,12 +619,11 @@ measure, and the last server in hall A was switched off in month 29.
 
 ## 9.8 Further Reading
 
-- *Enterprise Architecture Handbook*, Chapter 14 (Cloud and Platform Strategy) ({EA:14}), Section
+- *Enterprise Architecture Handbook*, {EA:14} (Cloud and Platform Strategy), Section
   14.6 on the first migration wave.
-- *Enterprise Architecture Handbook*, Chapter 11 (Application Portfolio Management) ({EA:11}):
+- *Enterprise Architecture Handbook*, {EA:11} (Application Portfolio Management):
   portfolio decisions behind dispositions.
-- *AI Software Engineering Handbook*, Chapter 18 (Modernizing Legacy Systems with Agents)
-  ({AIE:18}).
+- *AI Software Engineering Handbook*, {AIE:18} (Modernizing Legacy Systems with Agents).
 - [AWS Cloud Adoption Framework]{source=aws-cloud-adoption-framework}, [Microsoft Cloud Adoption
   Framework]{source=microsoft-cloud-adoption-framework} and [Google Cloud Adoption
   Framework]{source=google-cloud-adoption-framework}: migration methods.
