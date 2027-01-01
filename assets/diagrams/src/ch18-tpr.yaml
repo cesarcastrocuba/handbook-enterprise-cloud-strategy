@@ -1,0 +1,9 @@
+type: cycle
+title: The third-party risk lifecycle for infrastructure providers
+alt: Providers are tiered, assessed before contract, given contract terms, monitored during the relationship with yearly reassessment for tier 1, recorded in the register of arrangements and exited at the end; the retailer had 63 infrastructure contracts, 7 of them tier 1.
+items:
+  - {label: Tier, text: "7 of 63 contracts at tier 1"}
+  - {label: Assess, text: "reports, questionnaires, outage history"}
+  - {label: Contract, text: "service levels, notice, exit, audit"}
+  - {label: Monitor, text: "yearly reassessment for tier 1", highlight: true}
+  - {label: Exit or renew, text: register of arrangements updated}

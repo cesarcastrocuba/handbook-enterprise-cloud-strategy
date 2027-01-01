@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; d [class="focal", label="Data: open formats,\nexports"]; c [label="Compute: containers,\nimages"]; i [label="Infrastructure\nas code"]; o [label="Operations: identity,\nobservability"]; d -> c; c -> i; i -> o;
-}
