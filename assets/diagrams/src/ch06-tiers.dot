@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; a [label="Basic: single path,\nno redundancy"]; b [label="Redundant\ncomponents"]; c [label="Concurrently\nmaintainable:\nmaintenance without\noutage"]; d [class="focal", label="Fault tolerant:\nsurvives any single\nfailure"]; a -> b; b -> c; c -> d;
-}

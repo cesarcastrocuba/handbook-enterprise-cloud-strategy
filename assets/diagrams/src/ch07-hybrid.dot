@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- rankdir=TB; r [label="Provider region:\ncontrol plane"]; s [class="focal", label="Hybrid stack in\nenterprise site"]; w [label="Local workloads:\ndata, latency"]; d [label="Disconnected\nmode, if offered"]; r -> s; s -> w; s -> d [style=dotted];
+digraph G {
+ rankdir=TB;
+ r [class="titled", label="Provider region\ncontrol plane;\nmanages the stack"];
+ s [class="focal titled", label="Hybrid stack in the enterprise's site\nprovider racks or servers, or software\non approved hardware"];
+ w [class="titled", label="Local workloads\ndata that must stay,\nlow latency"];
+ d [class="titled", label="Disconnected mode\nonly where offered"];
+ r -> s; s -> w; s -> d [style=dotted];
 }

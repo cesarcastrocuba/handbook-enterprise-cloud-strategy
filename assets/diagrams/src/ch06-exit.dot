@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=LR; d [label="Decide and\nset end date"]; p [label="Place every\nworkload"]; m [label="Migrate\nin waves"]; t [class="focal", label="Decommission\nand destroy data"]; h [label="Hand over\nthe building"]; d -> p; p -> m; m -> t; t -> h;
-}

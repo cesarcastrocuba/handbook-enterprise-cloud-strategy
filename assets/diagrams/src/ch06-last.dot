@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- rankdir=TB; i [label="Minimal\ninvestment"]; s [label="Staff leaving"]; r [label="Ageing plant"]; k [class="focal", label="Risk plan: spares,\nretention, maintenance\ncontracts, monitoring"]; i -> k; s -> k; r -> k;
+digraph G {
+ rankdir=TB;
+ i [class="titled", label="Minimal investment\nonly what keeps it safe\nand compliant"];
+ s [class="titled", label="Staff leaving\nretention bonuses\ntied to the end date"];
+ r [class="titled", label="Ageing plant\nfailure probability rises\nas attention moves"];
+ k [class="focal titled", label="Risk plan to the last day\nspares, maintenance contracts\nto the end date, monitoring"];
+ i -> k; s -> k; r -> k;
 }

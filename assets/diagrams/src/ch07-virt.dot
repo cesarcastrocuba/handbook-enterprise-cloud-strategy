@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- rankdir=TB; r [label="Renewal with\nhigher price"]; s [label="Stay: negotiate,\nshrink footprint"]; a [class="focal", label="Move to an\nalternative hypervisor"]; c [label="Move workloads\nto public cloud"]; k [label="Containers and\nVMs on Kubernetes"]; r -> s; r -> a; r -> c; r -> k [style=dotted];
+digraph G {
+ rankdir=TB;
+ r [class="titled", label="Renewal after the market change\nsubscription bundles, end of\nperpetual licences"];
+ e [class="titled", label="Measure exposure\nhosts, cores and virtual machines;\ncost to stay or leave"];
+ s [class="titled", label="Stay\nnegotiate,\nshrink the footprint"];
+ a [class="focal titled", label="Move to an\nalternative hypervisor"];
+ c [class="titled", label="Move workloads\nto public cloud"];
+ k [class="titled", label="Virtual machines\non Kubernetes"];
+ r -> e; e -> s; e -> a; e -> c; e -> k [style=dotted];
 }
