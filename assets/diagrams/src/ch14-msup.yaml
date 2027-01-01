@@ -1,0 +1,9 @@
+type: bands
+title: Supplier measures from delivery to experience
+alt: Delivery measures such as lead times and on-time delivery, operational measures such as availability and time to repair, experience measures from SD-WAN telemetry and site staff, and commercial measures such as invoice accuracy and credits, all reviewed monthly and quarterly with suppliers.
+across: "Monthly and quarterly supplier reviews"
+items:
+  - {label: Delivery, text: "lead times by site type, on-time delivery"}
+  - {label: Operations, text: "availability per link, time to repair, repeat faults"}
+  - {label: Experience, text: "SD-WAN loss, latency, jitter; staff surveys", highlight: true}
+  - {label: Commercial, text: "invoice accuracy, credits claimed versus due"}

@@ -1,0 +1,9 @@
+type: steps
+title: Designing Wi-Fi from devices and coverage needs
+alt: Needs by site type, standards and bands, predictive design and on-site surveys, segmentation by role with certificates for managed devices, and lifecycle with refresh every five to seven years.
+items:
+  - {label: Needs by site type, text: "handhelds, shelf labels, scanners, robots; racks and cold rooms"}
+  - {label: Standards and bands, text: "Wi-Fi 6, 6E and 7; 2.4, 5 and 6 GHz; WPA3"}
+  - {label: Survey and design, text: "predictive, on-site for warehouses", highlight: true}
+  - {label: Segments, text: "staff, devices, payment, guests"}
+  - {label: Lifecycle, text: "refresh every five to seven years"}
