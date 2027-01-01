@@ -33,7 +33,7 @@ end date.
 The edge is the place nearest to users and devices. This section describes what belongs there and
 why.
 
-![Figure 8.1 — What runs at the edge and what stays central](../../assets/diagrams/rendered/ch08-edge.png){#fig-8-1 width="27%"}
+![Figure 8.1 — What runs at the edge and what stays central](../../assets/diagrams/rendered/ch08-edge.png){#fig-8-1 width="100%"}
 
 ### 8.1.1 Reasons for the Edge
 
@@ -133,7 +133,7 @@ Decide the edge tier for a new video analytics workload in stores.
 Stores and warehouses have specific infrastructure needs. This section describes the components of a
 typical site.
 
-![Figure 8.2 — Components of store infrastructure in one standard design](../../assets/diagrams/rendered/ch08-store.png){#fig-8-2 width="46%"}
+![Figure 8.2 — Components of store infrastructure in one standard design](../../assets/diagrams/rendered/ch08-store.png){#fig-8-2 width="100%"}
 
 ### 8.2.1 Site Compute
 
@@ -229,7 +229,7 @@ Decide the level of site compute redundancy for stores.
 
 Edge infrastructure is managed as a fleet, not as individual servers. This section describes how.
 
-![Figure 8.3 — Central fleet management: one definition, many sites, staged rollout](../../assets/diagrams/rendered/ch08-fleet.png){#fig-8-3 width="24%"}
+![Figure 8.3 — Central fleet management: one definition, many sites, staged rollout](../../assets/diagrams/rendered/ch08-fleet.png){#fig-8-3 width="100%"}
 
 ### 8.3.1 Standard Kits
 
@@ -335,7 +335,7 @@ Decide how edge nodes receive configuration and software.
 Workplace infrastructure serves every employee. This section covers devices, virtual desktops and
 their management.
 
-![Figure 8.4 — Workplace options by user group](../../assets/diagrams/rendered/ch08-work.png){#fig-8-4 width="68%"}
+![Figure 8.4 — Workplace options by user group](../../assets/diagrams/rendered/ch08-work.png){#fig-8-4 width="100%"}
 
 ### 8.4.1 User Groups
 
@@ -443,7 +443,7 @@ Decide the home for virtual desktops when the data centre closes.
 Edge and workplace assets are many, spread out and often forgotten. This section covers their
 lifecycle and support.
 
-![Figure 8.5 — Lifecycle of an edge kit version, from pilot to retirement](../../assets/diagrams/rendered/ch08-life.png){#fig-8-5 width="98%"}
+![Figure 8.5 — Lifecycle of an edge kit version, from pilot to retirement](../../assets/diagrams/rendered/ch08-life.png){#fig-8-5 width="100%"}
 
 ### 8.5.1 Support Models
 
@@ -553,7 +553,7 @@ till back end, local stock and prices, label printing and handheld scanning stay
 region by region over 18 months. The 40 acquired stores went first, because their servers were the
 oldest.
 
-![Figure 8.6 — Rolling out the standard store kit. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch08-kit.png){#fig-8-6 width="33%"}
+![Figure 8.6 — Rolling out the standard store kit. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch08-kit.png){#fig-8-6 width="100%"}
 
 **Failure scenario.** In the pilot, a store lost its network on the morning of a price change. Tills
 kept selling, but at old prices, because the node cached only the current day's prices. The store

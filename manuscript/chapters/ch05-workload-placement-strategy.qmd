@@ -151,7 +151,7 @@ Decide how strictly to apply placement criteria to new workloads.
 The places available to a workload have different strengths. This section describes them briefly;
 later chapters cover each in depth.
 
-![Figure 5.2 — Places where workloads can run, from central to local](../../assets/diagrams/rendered/ch05-places.png){#fig-5-2 width="25%"}
+![Figure 5.2 — Places where workloads can run, from central to local](../../assets/diagrams/rendered/ch05-places.png){#fig-5-2 width="100%"}
 
 ### 5.2.1 Public Cloud Regions
 
@@ -250,7 +250,7 @@ Decide the default place for new enterprise workloads.
 Most workloads fall into recognizable types with typical placements. This section gives a starting
 point for each.
 
-![Figure 5.3 — Typical placement by workload type, with the deciding criterion on each arrow](../../assets/diagrams/rendered/ch05-types.png){#fig-5-3 width="92%"}
+![Figure 5.3 — Typical placement by workload type, with the deciding criterion on each arrow](../../assets/diagrams/rendered/ch05-types.png){#fig-5-3 width="100%"}
 
 ### 5.3.1 Customer-Facing Digital Services
 
@@ -350,7 +350,7 @@ Decide the target place for a core ERP system.
 Not every workload stays in the cloud. This section covers when moving workloads back to owned or
 dedicated infrastructure makes sense.
 
-![Figure 5.4 — Reasons to move a workload back and the checks before deciding](../../assets/diagrams/rendered/ch05-repat.png){#fig-5-4 width="79%"}
+![Figure 5.4 — Reasons to move a workload back and the checks before deciding](../../assets/diagrams/rendered/ch05-repat.png){#fig-5-4 width="100%"}
 
 ### 5.4.1 What Repatriation Is
 
@@ -454,7 +454,7 @@ Decide what to do with a large, steady workload that costs more than expected in
 A placement policy turns criteria into rules that teams apply without a meeting. This section
 describes its content and use.
 
-![Figure 5.5 — A placement policy: defaults, filters, exceptions and review](../../assets/diagrams/rendered/ch05-policy.png){#fig-5-5 width="97%"}
+![Figure 5.5 — A placement policy: defaults, filters, exceptions and review](../../assets/diagrams/rendered/ch05-policy.png){#fig-5-5 width="100%"}
 
 ### 5.5.1 Defaults
 
@@ -578,7 +578,7 @@ it in three slices. Licence and vendor support rules made a cloud move before th
 costly. Five store applications, such as store reporting, moved to the cloud because the autonomy
 test showed they did not need to run offline.
 
-![Figure 5.6 — Placing 150 applications: filters, then defaults, then exceptions. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch05-placing.png){#fig-5-6 width="55%"}
+![Figure 5.6 — Placing 150 applications: filters, then defaults, then exceptions. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch05-placing.png){#fig-5-6 width="100%"}
 
 **Failure scenario.** The price-label application was placed in the cloud because its owner answered
 the autonomy test for the application as a whole: price changes are planned centrally. In a store

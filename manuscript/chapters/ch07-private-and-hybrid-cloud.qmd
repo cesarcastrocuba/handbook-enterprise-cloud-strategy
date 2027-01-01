@@ -149,7 +149,7 @@ Decide the response to a large virtualization renewal increase.
 A private cloud adds self-service, automation and metering to dedicated infrastructure. This section
 covers what makes it worth the effort.
 
-![Figure 7.2 — Layers of a private cloud above virtualization](../../assets/diagrams/rendered/ch07-private.png){#fig-7-2 width="27%"}
+![Figure 7.2 — Layers of a private cloud above virtualization](../../assets/diagrams/rendered/ch07-private.png){#fig-7-2 width="100%"}
 
 ### 7.2.1 What Makes a Private Cloud
 
@@ -251,7 +251,7 @@ Decide how to offer infrastructure for workloads that stay on premises.
 Hardware for on-premises platforms has changed too. This section describes converged and
 hyperconverged options.
 
-![Figure 7.3 — Three-tier, converged and hyperconverged designs](../../assets/diagrams/rendered/ch07-hci.png){#fig-7-3 width="27%"}
+![Figure 7.3 — Three-tier, converged and hyperconverged designs](../../assets/diagrams/rendered/ch07-hci.png){#fig-7-3 width="100%"}
 
 ### 7.3.1 Three-Tier Infrastructure
 
@@ -346,7 +346,7 @@ Decide the hardware design for a small, long-lived on-premises estate.
 Public providers sell their stacks for installation in customers' sites. This section covers what
 they offer and when they fit.
 
-![Figure 7.4 — A hybrid stack: provider hardware or software on site, managed from the provider's cloud](../../assets/diagrams/rendered/ch07-hybrid.png){#fig-7-4 width="48%"}
+![Figure 7.4 — A hybrid stack: provider hardware or software on site, managed from the provider's cloud](../../assets/diagrams/rendered/ch07-hybrid.png){#fig-7-4 width="100%"}
 
 ### 7.4.1 What Hybrid Stacks Offer
 
@@ -451,7 +451,7 @@ Decide whether to use a provider's hybrid stack in a data centre.
 
 Workloads run in several places. This section covers how to keep operations consistent across them.
 
-![Figure 7.5 — Common layers that make several places one estate](../../assets/diagrams/rendered/ch07-one.png){#fig-7-5 width="83%"}
+![Figure 7.5 — Common layers that make several places one estate](../../assets/diagrams/rendered/ch07-one.png){#fig-7-5 width="100%"}
 
 ### 7.5.1 Common Identity and Access
 
@@ -563,7 +563,7 @@ cluster with another hypervisor in year 1. Data centre workloads left through th
 which ran through year 2. The renewal was extended in short steps for the hosts still needed until
 the last data centre server left in month 29.
 
-![Figure 7.6 — Leaving the virtualization contract: short renewal, early move of the remaining estate. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch07-leave.png){#fig-7-6 width="54%"}
+![Figure 7.6 — Leaving the virtualization contract: short renewal, early move of the remaining estate. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch07-leave.png){#fig-7-6 width="100%"}
 
 **Failure scenario.** The first move of the colocation estate was planned for month 4. A test found
 that the backup tool did not support the new hypervisor's snapshots. Moving would have left 140

@@ -172,7 +172,7 @@ Decide how to justify a data centre exit to the board.
 Cloud providers reward commitment with lower prices. This section explains the kinds of commitment
 and how to use them without losing flexibility.
 
-![Figure 4.2 — Kinds of commitment from narrow to broad, and the trade-off between discount and flexibility](../../assets/diagrams/rendered/ch04-commit.png){#fig-4-2 width="29%"}
+![Figure 4.2 — Kinds of commitment from narrow to broad, and the trade-off between discount and flexibility](../../assets/diagrams/rendered/ch04-commit.png){#fig-4-2 width="100%"}
 
 ### 4.2.1 Reservations and Savings Plans
 
@@ -385,7 +385,7 @@ Decide how to treat a provider's standard terms.
 Software licences written for physical servers do not always translate to cloud instances. This
 section covers the main issues.
 
-![Figure 4.4 — Licence choices when a workload moves to the cloud](../../assets/diagrams/rendered/ch04-licences.png){#fig-4-4 width="77%"}
+![Figure 4.4 — Licence choices when a workload moves to the cloud](../../assets/diagrams/rendered/ch04-licences.png){#fig-4-4 width="100%"}
 
 ### 4.4.1 Licence Metrics in the Cloud
 
@@ -489,7 +489,7 @@ Decide how to license a commercial database moving to the cloud.
 Enterprises increasingly buy access to AI models through clouds and directly from model developers.
 This section covers the contract and access questions that belong to infrastructure sourcing.
 
-![Figure 4.5 — Channels for buying model access and what to check in each](../../assets/diagrams/rendered/ch04-ai.png){#fig-4-5 width="80%"}
+![Figure 4.5 — Channels for buying model access and what to check in each](../../assets/diagrams/rendered/ch04-ai.png){#fig-4-5 width="100%"}
 
 ### 4.5.1 Channels for Model Access
 
@@ -615,7 +615,7 @@ could count for up to a fifth of the total. The commitment would be released in 
 retired a service the retailer used or changed data location terms. Exit assistance and data export
 terms were attached as a schedule.
 
-![Figure 4.6 — Sizing the commitment: the confident minimum, the licence check before migration, and the year-1 shortfall. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch04-commit6.png){#fig-4-6 width="59%"}
+![Figure 4.6 — Sizing the commitment: the confident minimum, the licence check before migration, and the year-1 shortfall. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch04-commit6.png){#fig-4-6 width="100%"}
 
 **Licences.** The commitment model at first assumed that the two largest database clusters would
 move to standard instances. A licence review found that this would double their licence cost, about

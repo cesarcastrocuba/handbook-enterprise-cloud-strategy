@@ -34,7 +34,7 @@ identity, not by joining the network.
 Dedicated interconnects link the enterprise's network privately to a cloud provider. This section
 covers what they are and how to use them.
 
-![Figure 12.1 — A resilient interconnect design: two locations, two links each](../../assets/diagrams/rendered/ch12-inter.png){#fig-12-1 width="43%"}
+![Figure 12.1 — A resilient interconnect design: two locations, two links each](../../assets/diagrams/rendered/ch12-inter.png){#fig-12-1 width="100%"}
 
 ### 12.1.1 What Interconnects Provide
 
@@ -161,7 +161,7 @@ Decide the interconnect design for important services.
 Colocation facilities are where carriers, clouds and partners meet. This section covers hubs and
 cloud exchanges.
 
-![Figure 12.2 — A colocation hub: one place where carriers, clouds and partners meet](../../assets/diagrams/rendered/ch12-hub.png){#fig-12-2 width="66%"}
+![Figure 12.2 — A colocation hub: one place where carriers, clouds and partners meet](../../assets/diagrams/rendered/ch12-hub.png){#fig-12-2 width="100%"}
 
 ### 12.2.1 Colocation Hubs
 
@@ -265,7 +265,7 @@ Decide how to connect to clouds and partners after the data centre closes.
 Inside each cloud, a transit hub connects workload networks to each other and to the outside. This
 section describes it as part of the landing zone.
 
-![Figure 12.3 — A network landing zone: transit hub, inspection, shared services and workload networks](../../assets/diagrams/rendered/ch12-transit.png){#fig-12-3 width="62%"}
+![Figure 12.3 — A network landing zone: transit hub, inspection, shared services and workload networks](../../assets/diagrams/rendered/ch12-transit.png){#fig-12-3 width="100%"}
 
 ### 12.3.1 The Transit Hub
 
@@ -383,7 +383,7 @@ Decide where traffic between cloud workloads is inspected.
 When workloads run in more than one cloud, their networks must connect. This section covers the
 options.
 
-![Figure 12.4 — Options for connecting two clouds](../../assets/diagrams/rendered/ch12-multi.png){#fig-12-4 width="78%"}
+![Figure 12.4 — Options for connecting two clouds](../../assets/diagrams/rendered/ch12-multi.png){#fig-12-4 width="100%"}
 
 ### 12.4.1 Through Hubs
 
@@ -485,7 +485,7 @@ Decide how to connect a second cloud with modest traffic.
 
 People and partners need access to applications from anywhere. This section covers the options.
 
-![Figure 12.5 — Remote access: from network VPN to application access by identity](../../assets/diagrams/rendered/ch12-access.png){#fig-12-5 width="46%"}
+![Figure 12.5 — Remote access: from network VPN to application access by identity](../../assets/diagrams/rendered/ch12-access.png){#fig-12-5 width="100%"}
 
 ### 12.5.1 Remote Access VPN
 
@@ -601,7 +601,7 @@ that all WAN links are encrypted ({SEC:11}). Network-layer tunnels would have ne
 per link at 10 Gbit/s. Partners were contacted in month 2 with a deadline of month
 20.
 
-![Figure 12.6 — Moving the network hub: from the data centre to two colocation hubs. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch12-hub6.png){#fig-12-6 width="54%"}
+![Figure 12.6 — Moving the network hub: from the data centre to two colocation hubs. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch12-hub6.png){#fig-12-6 width="100%"}
 
 **Failure scenario.** The payment processor confirmed its exchange connection only in month 22 and
 needed five more months to provision it. Without a path, store payments would have stopped when the

@@ -35,7 +35,7 @@ regional providers.
 
 Sovereignty has several dimensions. This section separates them so each can be assessed.
 
-![Figure 17.1 — Dimensions of sovereignty, from data location to technological independence](../../assets/diagrams/rendered/ch17-dims.png){#fig-17-1 width="30%"}
+![Figure 17.1 — Dimensions of sovereignty, from data location to technological independence](../../assets/diagrams/rendered/ch17-dims.png){#fig-17-1 width="100%"}
 
 ### 17.1.1 Data Sovereignty
 
@@ -244,7 +244,7 @@ Decide how to track regulatory change affecting cloud.
 Beyond EU-wide rules, sectors and countries add their own requirements. This section covers the main
 kinds.
 
-![Figure 17.3 — Layers of requirements: EU, country, sector and customer](../../assets/diagrams/rendered/ch17-sector.png){#fig-17-3 width="23%"}
+![Figure 17.3 — Layers of requirements: EU, country, sector and customer](../../assets/diagrams/rendered/ch17-sector.png){#fig-17-3 width="100%"}
 
 ### 17.3.1 Country Qualifications
 
@@ -339,7 +339,7 @@ Decide where health data of a retail pharmacy business is hosted.
 Providers offer sovereign clouds in several forms. This section examines what they provide and what
 they do not.
 
-![Figure 17.4 — Forms of sovereign offering and what each changes](../../assets/diagrams/rendered/ch17-offers.png){#fig-17-4 width="26%"}
+![Figure 17.4 — Forms of sovereign offering and what each changes](../../assets/diagrams/rendered/ch17-offers.png){#fig-17-4 width="100%"}
 
 ### 17.4.1 EU Regions and Data Boundaries
 
@@ -544,7 +544,7 @@ assessment in six weeks. They split the question into two: data access, and cont
 yearly review. It rejected moving everything to the provider's sovereign partition, which lacked two
 managed services and would have cost about 15 % more.
 
-![Figure 17.6 — Answering the sovereignty question: two concerns, levels and controls. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch17-sov.png){#fig-17-6 width="55%"}
+![Figure 17.6 — Answering the sovereignty question: two concerns, levels and controls. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch17-sov.png){#fig-17-6 width="100%"}
 
 **Failure scenario.** The first design for customer-managed keys used the provider's key service.
 Counsel noted that the provider could still be compelled to use keys it operated. For the five most

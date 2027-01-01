@@ -34,7 +34,7 @@ change the estate.
 An inventory starts with the physical and logical places where workloads run. This section describes
 what to record and how to collect it.
 
-![Figure 2.1 — The inventory as layers, from sites to services, each linked to an owner](../../assets/diagrams/rendered/ch02-layers.png){#fig-2-1 width="31%"}
+![Figure 2.1 — The inventory as layers, from sites to services, each linked to an owner](../../assets/diagrams/rendered/ch02-layers.png){#fig-2-1 width="100%"}
 
 ### 2.1.1 Sites and Locations
 
@@ -174,7 +174,7 @@ Decide how to build the first inventory.
 Infrastructure is paid for through contracts that outlive many technical decisions. This section
 explains how to record them so that the strategy can see what it is bound to.
 
-![Figure 2.2 — Contracts link to the assets they pay for and to the dates that constrain the strategy](../../assets/diagrams/rendered/ch02-contracts.png){#fig-2-2 width="48%"}
+![Figure 2.2 — Contracts link to the assets they pay for and to the dates that constrain the strategy](../../assets/diagrams/rendered/ch02-contracts.png){#fig-2-2 width="100%"}
 
 ### 2.2.1 The Contract Register
 
@@ -284,7 +284,7 @@ Decide where infrastructure contracts are recorded.
 What depends on what decides the order of every migration and the impact of every failure. This
 section covers how to find and record infrastructure dependencies.
 
-![Figure 2.3 — Dependencies are found from several sources and checked against each other](../../assets/diagrams/rendered/ch02-deps.png){#fig-2-3 width="72%"}
+![Figure 2.3 — Dependencies are found from several sources and checked against each other](../../assets/diagrams/rendered/ch02-deps.png){#fig-2-3 width="100%"}
 
 ### 2.3.1 Kinds of Dependency
 
@@ -390,7 +390,7 @@ Decide how dependencies are discovered.
 Every component of the estate ages, and each has a date after which its maker stops supporting it.
 This section shows how to record that and turn it into strategic choices.
 
-![Figure 2.4 — Each component moves through support stages, and the strategy plans before the last one](../../assets/diagrams/rendered/ch02-lifecycle.png){#fig-2-4 width="80%"}
+![Figure 2.4 — Each component moves through support stages, and the strategy plans before the last one](../../assets/diagrams/rendered/ch02-lifecycle.png){#fig-2-4 width="100%"}
 
 ### 2.4.1 Support Status
 
@@ -497,7 +497,7 @@ Decide what to do with unsupported systems in a data centre to be closed.
 An inventory that is correct on one day becomes wrong within weeks unless it is part of how the
 estate changes. This section describes how to keep it current.
 
-![Figure 2.5 — The inventory stays true when the processes that change the estate also update it](../../assets/diagrams/rendered/ch02-loop.png){#fig-2-5 width="34%"}
+![Figure 2.5 — The inventory stays true when the processes that change the estate also update it](../../assets/diagrams/rendered/ch02-loop.png){#fig-2-5 width="100%"}
 
 ### 2.5.1 Updating Through Change
 
@@ -640,7 +640,7 @@ them cloud instances created by teams. 71 instances had no owner. 118 servers ra
 past the end of extended support. 214 dependencies appeared only in network flows. The contract
 register had 63 infrastructure contracts; three cloud accounts were paid by business units on cards.
 
-![Figure 2.6 — Four sources reconciled into one inventory, and the restart of a needed server. Dashed arrows: the failure path](../../assets/diagrams/rendered/ch02-inventory.png){#fig-2-6 width="84%"}
+![Figure 2.6 — Four sources reconciled into one inventory, and the restart of a needed server. Dashed arrows: the failure path](../../assets/diagrams/rendered/ch02-inventory.png){#fig-2-6 width="100%"}
 
 **Failure scenario.** After notice, owners claimed 49 of the 71 instances. The other 22 were
 switched off, and three of them were needed. One was the

@@ -125,7 +125,7 @@ Decide the shape of the infrastructure scorecard.
 
 Unit costs make infrastructure economics comparable. This section covers how to build and use them.
 
-![Figure 23.2 — From bills to unit costs: allocation through tags and drivers](../../assets/diagrams/rendered/ch23-unit.png){#fig-23-2 width="21%"}
+![Figure 23.2 — From bills to unit costs: allocation through tags and drivers](../../assets/diagrams/rendered/ch23-unit.png){#fig-23-2 width="100%"}
 
 ### 23.2.1 Allocating Costs
 
@@ -215,7 +215,7 @@ Decide what to compare infrastructure costs against.
 AI tools now assist infrastructure work. This section covers where they help and the controls they
 need.
 
-![Figure 23.3 — AI assistance in infrastructure operations under human control](../../assets/diagrams/rendered/ch23-aiops.png){#fig-23-3 width="23%"}
+![Figure 23.3 — AI assistance in infrastructure operations under human control](../../assets/diagrams/rendered/ch23-aiops.png){#fig-23-3 width="100%"}
 
 ### 23.3.1 Where AI Helps
 
@@ -305,7 +305,7 @@ Decide how far AI may act on infrastructure.
 
 Measures are useful only if they lead to decisions. This section covers the review cycle.
 
-![Figure 23.4 — The review cycle: quarterly scorecard, yearly strategy](../../assets/diagrams/rendered/ch23-cycle.png){#fig-23-4 width="48%"}
+![Figure 23.4 — The review cycle: quarterly scorecard, yearly strategy](../../assets/diagrams/rendered/ch23-cycle.png){#fig-23-4 width="100%"}
 
 ### 23.4.1 Quarterly Scorecard Review
 
@@ -503,7 +503,7 @@ review's proposals: keep the primary provider, deepen the European provider for 
 workloads, and keep the quarterly AI capacity review. Retirements, SaaS consolidation and the ERP's
 retirement had cut the portfolio by about 29 applications.
 
-![Figure 23.6 — Scorecard after three years: most targets met; the indicator that was misleading and its fix. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch23-score3.png){#fig-23-6 width="51%"}
+![Figure 23.6 — Scorecard after three years: most targets met; the indicator that was misleading and its fix. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch23-score3.png){#fig-23-6 width="100%"}
 
 **Failure scenario.** In the three-year report to the board, total infrastructure cost appeared 12 % higher than
 in year 0. A board member asked why the cloud programme had raised costs. Online orders had grown by

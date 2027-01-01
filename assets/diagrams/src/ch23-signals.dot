@@ -1,3 +1,3 @@
 digraph G { rankdir=LR;
- rankdir=TB; s [class="focal", label="Strategy review"]; p [label="Provider prices\nand terms"]; r [label="Regulation and\nsovereignty"]; t [label="Technology:\nAI, chips, networks"]; e [label="Energy and\nclimate"]; m [label="Market structure"]; p -> s; r -> s; t -> s; e -> s; m -> s;
+ s [class="focal", label="Strategy review"]; p [label="Provider prices\nand terms"]; r [label="Regulation and\nsovereignty"]; t [label="Technology:\nAI, chips, networks"]; e [label="Energy and\nclimate"]; m [label="Market structure"]; p -> s; r -> s; t -> s; e -> s; m -> s;
 }

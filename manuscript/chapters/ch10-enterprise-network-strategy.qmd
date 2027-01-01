@@ -34,7 +34,7 @@ network strategy decides how they are delivered.
 A network strategy starts by describing what the network does for the business. This section frames
 the network as a capability.
 
-![Figure 10.1 — The network as a capability: services offered to users, sites, clouds and partners](../../assets/diagrams/rendered/ch10-cap.png){#fig-10-1 width="90%"}
+![Figure 10.1 — The network as a capability: services offered to users, sites, clouds and partners](../../assets/diagrams/rendered/ch10-cap.png){#fig-10-1 width="100%"}
 
 ### 10.1.1 Network Services
 
@@ -132,7 +132,7 @@ Decide how the network is presented to the business.
 The enterprise network consists of domains with different technologies and needs. This section
 describes them.
 
-![Figure 10.2 — Network domains and the connections between them](../../assets/diagrams/rendered/ch10-domains.png){#fig-10-2 width="52%"}
+![Figure 10.2 — Network domains and the connections between them](../../assets/diagrams/rendered/ch10-domains.png){#fig-10-2 width="100%"}
 
 ### 10.2.1 Branch and Store
 
@@ -230,7 +230,7 @@ Decide how network domains are organized.
 
 A network strategy states principles and describes the target state. This section covers both.
 
-![Figure 10.3 — From hub-and-spoke through the data centre to direct, identity-aware connectivity](../../assets/diagrams/rendered/ch10-target.png){#fig-10-3 width="52%"}
+![Figure 10.3 — From hub-and-spoke through the data centre to direct, identity-aware connectivity](../../assets/diagrams/rendered/ch10-target.png){#fig-10-3 width="100%"}
 
 ### 10.3.1 Network Principles
 
@@ -329,7 +329,7 @@ Decide how fast to move from data centre hub to direct breakout.
 Network decisions need governance like other architecture decisions. This section describes what to
 govern and how.
 
-![Figure 10.4 — Network governance within the design authority](../../assets/diagrams/rendered/ch10-gov.png){#fig-10-4 width="50%"}
+![Figure 10.4 — Network governance within the design authority](../../assets/diagrams/rendered/ch10-gov.png){#fig-10-4 width="100%"}
 
 ### 10.4.1 What to Govern
 
@@ -422,7 +422,7 @@ Decide how network changes are made in the target state.
 
 A network roadmap plans changes over time. This section covers how to build one.
 
-![Figure 10.5 — A network roadmap driven by contract dates, migration waves and refresh](../../assets/diagrams/rendered/ch10-road.png){#fig-10-5 width="36%"}
+![Figure 10.5 — A network roadmap driven by contract dates, migration waves and refresh](../../assets/diagrams/rendered/ch10-road.png){#fig-10-5 width="100%"}
 
 ### 10.5.1 Drivers of the Roadmap
 
@@ -529,7 +529,7 @@ in eight weeks, alongside the infrastructure strategy (Chapter 1).
 acquired stores, which had separate contracts ending in year 1, and in refurbished stores. The bulk
 moved at the end of the old contract.
 
-![Figure 10.6 — The network strategy: anchors, target and the conflict with the migration plan. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch10-net.png){#fig-10-6 width="29%"}
+![Figure 10.6 — The network strategy: anchors, target and the conflict with the migration plan. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch10-net.png){#fig-10-6 width="100%"}
 
 **Failure scenario.** The migration plan needed store-facing services in the cloud in wave 3, from
 month 9. Most stores would reach the cloud directly only after the old contract ended. The strategy
