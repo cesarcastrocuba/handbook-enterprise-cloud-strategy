@@ -1,0 +1,9 @@
+type: bands
+title: Service management practices adapted to cloud
+alt: Incident and problem management, change management with standard changes automated through pipelines, requests through a self-service catalogue and service levels with reporting, under ITIL 4 and ISO/IEC 20000-1:2018.
+across: "ITIL 4 and ISO/IEC 20000-1:2018"
+items:
+  - {label: Incident and problem, text: "monitoring routes to owning teams; post-incident reviews"}
+  - {label: Change, text: "standard changes pre-approved and automated", highlight: true}
+  - {label: Request and catalogue, text: "accounts, networks, environments, access by self-service"}
+  - {label: Service levels, text: "measured by monitoring, monthly reports"}

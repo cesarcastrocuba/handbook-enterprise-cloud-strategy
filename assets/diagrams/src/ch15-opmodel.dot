@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; c [label="Cloud team of 11:\nbuilds everything"]; p [class="focal", label="Platform teams\nand governance"]; t [label="Product teams\non call"]; f [label="Night incidents\nunowned"]; x [label="Fix: reliability team,\nescalation rota"]; c -> p; p -> t; t -> f [style=dashed]; f -> x [style=dashed];
+digraph G {
+ rankdir=TB;
+ c [class="titled", label="Year 0: one cloud team of 11\n31 accounts built by hand;\nweekly board for all changes"];
+ p [class="focal titled", label="Year 3: five infrastructure teams\nand a governance group of 3\n120 accounts vended; 80 % standard changes"];
+ t [label="Product teams\non call"];
+ f [label="Night incidents\nunowned"];
+ x [label="Fix: reliability team,\nescalation rota"];
+ c -> p; p -> t; t -> f [style=dashed]; f -> x [style=dashed];
 }

@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- rankdir=TB; c [label="Infrastructure\nas code"]; d [label="Cloud APIs and\ndiscovery"]; p [label="Pipelines:\nchange records"]; r [class="focal", label="Configuration records\nand inventory"]; c -> r; d -> r; p -> r;
+digraph G {
+ rankdir=LR;
+ c [class="titled", label="Infrastructure as code\nintended configuration, tags"];
+ d [class="titled", label="Cloud APIs and discovery\nresources without code\nor tags found"];
+ p [class="titled", label="Pipelines\na change record per run:\nwhat, who approved, tests"];
+ e [class="titled", label="Edge and network\nsource of truth, fleet\ninventory, circuits"];
+ r [class="focal titled", label="Configuration records\nand inventory\nnot typed by hand"];
+ a [class="titled", label="Audit evidence\nmapped to control\nframeworks"];
+ c -> r; d -> r; p -> r; e -> r; r -> a;
 }

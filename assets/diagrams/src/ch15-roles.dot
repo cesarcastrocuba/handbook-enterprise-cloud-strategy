@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- rankdir=TB; d [label="Data centre and\nserver roles"]; t [label="Training and\nrotation"]; p [class="focal", label="Platform engineering,\nautomation, reliability,\ncloud networking"]; f [label="FinOps, security\nengineering"]; d -> t; t -> p; t -> f;
+digraph G {
+ rankdir=TB;
+ d [class="titled", label="Data centre and server roles\nfive data centre engineers,\nnine server administrators"];
+ t [class="titled", label="Reskilling\ntraining paths, rotation,\nmentoring, time to learn"];
+ p [class="focal titled", label="Cloud roles\nplatform, network and automation\nengineers, site reliability,\nsecurity, cloud financial analysis"];
+ h [label="Hiring and partners\nfor scarce skills"];
+ d -> t; t -> p; h -> p [style=dashed];
 }

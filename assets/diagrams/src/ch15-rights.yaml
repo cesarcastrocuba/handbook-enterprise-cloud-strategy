@@ -1,0 +1,8 @@
+type: pyramid
+title: Decision rights by level
+alt: The CIO and board take strategic decisions such as providers and commitments above 1 million euros; the design authority takes architecture decisions such as standards and placement exceptions; platform teams decide guardrails and versions; product teams decide instance types, scaling and cost within guardrails.
+items:
+  - {label: Strategic, text: "CIO and board: strategy, providers, commitments above 1 M€"}
+  - {label: Architecture, text: "design authority: standards, placement, landing zone design", highlight: true}
+  - {label: Platform, text: "platform teams: guardrails, versions, support"}
+  - {label: Workload, text: "product teams: instances, scaling, cost within guardrails"}
