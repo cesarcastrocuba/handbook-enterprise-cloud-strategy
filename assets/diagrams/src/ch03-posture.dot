@@ -4,5 +4,5 @@ digraph G {
  p [class="focal titled", label="Primary provider\nwith exit plans\nrisk: reduced for important\nservices; cost: moderate"];
  b [class="titled", label="Best of breed\nrisk: spread, each\nworkload on one; cost: high"];
  a [class="titled", label="Active multi-cloud\nrisk: lowest for covered\nservices; cost: very high"];
- {rank=same; s p} {rank=same; b a} s -> p; p -> b; b -> a;
+ {rank=same; s p} {rank=same; b a} s -> b [style=invis]; p -> a [style=invis];
 }

@@ -32,7 +32,7 @@ copied.
 ## 9.1 Dispositions: the Seven Rs {#sec-dispositions-seven-rs}
 
 A disposition states what happens to an application in the migration. This section describes the
-common set and how to choose among them. Figure 9.1 illustrates this section.
+common set and how to choose among them. Figure 9.1 orders the dispositions by how much the application changes.
 
 ![Figure 9.1 — The dispositions ordered by how much the application changes](../../assets/diagrams/rendered/ch09-rs.png){#fig-9-1 width="100%"}
 
@@ -155,7 +155,7 @@ Decide the default disposition for stable internal applications under deadline.
 ## 9.2 Waves and Sequencing {#sec-waves-sequencing}
 
 A migration moves applications in groups called waves. This section covers how to form and order
-them. Figure 9.2 illustrates this section.
+them. Figure 9.2 shows dependency groups formed into waves and ordered by risk and deadline.
 
 ![Figure 9.2 — Forming waves from dependency groups and ordering them by risk and deadline](../../assets/diagrams/rendered/ch09-waves.png){#fig-9-2 width="100%"}
 
@@ -256,7 +256,7 @@ Decide how to order the waves of a data centre exit.
 ## 9.3 Mainframe and Large Legacy Platforms {#sec-mainframe-legacy}
 
 Some platforms are too large or too specific for standard migration. This section covers them.
-Figure 9.3 illustrates this section.
+Figure 9.3 shows the options for a mainframe or large legacy platform.
 
 ![Figure 9.3 — Options for a mainframe or large legacy platform](../../assets/diagrams/rendered/ch09-legacy.png){#fig-9-3 width="100%"}
 
@@ -353,7 +353,7 @@ Decide what to do with a large legacy platform during a data centre exit.
 ## 9.4 Migration Factories and Partners {#sec-migration-factories-partners}
 
 A large migration is run like a factory: standard steps, specialized teams and tools. This section
-describes how. Figure 9.4 illustrates this section.
+describes how. Figure 9.4 shows the standard steps of the factory and the team for each.
 
 ![Figure 9.4 — A migration factory: standard steps with teams specialized by step](../../assets/diagrams/rendered/ch09-factory.png){#fig-9-4 width="100%"}
 
@@ -458,7 +458,7 @@ Decide how to staff the migration factory.
 ## 9.5 Measuring Migration Progress {#sec-measuring-migration-progress}
 
 Migration programmes are measured by many numbers. This section names the ones that show real
-progress. Figure 9.5 illustrates this section.
+progress. Figure 9.5 orders the measures from activity to outcome.
 
 ![Figure 9.5 — Measures from activity to outcome](../../assets/diagrams/rendered/ch09-measure.png){#fig-9-5 width="100%"}
 
@@ -572,7 +572,7 @@ three more waves, each containing one difficult group, and a parallel track for 
 systems, so wave 2 held 31 applications. Wave 3 included the replenishment group, the hardest in dependencies, to discover
 problems in the middle of the programme. The ERP move to colocation was designed in month 3, though
 it moved in wave 4. Every rehosted application got a modernization review date within 18 months.
-Figure 9.6 illustrates the example.
+Figure 9.6 follows waves two to four and the store network dependency.
 
 ![Figure 9.6 — Waves two to four: one hard group per wave, with the store network dependency. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch09-waves6.png){#fig-9-6 width="100%"}
 

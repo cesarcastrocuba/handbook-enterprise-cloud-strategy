@@ -1,10 +1,14 @@
 digraph G {
- rankdir=LR; newrank=true;
- q [class="titled", label="Queue detection\nstore kit accelerator;\nedge, only counts\nsent centrally"];
- f [class="titled", label="Demand forecasting\nspot with checkpoints,\nreserved blocks in season;\nnext to the data platform"];
- a [class="focal titled", label="Agent copilot\nprovisioned throughput\n+ on-demand; EU region,\nprivate endpoint, gateway"];
+ rankdir=LR;
+ a [class="focal titled", label="Agent copilot\nEU region, private\nendpoint, gateway"];
+ pt [class="titled", label="Provisioned throughput\nabout 70 % of\nexpected load"];
+ od [class="titled", label="On-demand\nthe rest, at peak hours"];
  p [class="titled", label="December peak\nregional quota hit;\nabout two hours\nwithout suggestions"];
  x [class="titled", label="Fix\nquota raised in five days;\nroute to the\nsecond EU region"];
- {rank=same; q; f; a}
- a -> p [style=dashed]; p -> x [style=dashed];
+ f [class="titled", label="Demand forecasting\nnext to the data platform"];
+ fs [class="titled", label="Spot with checkpoints\nreserved blocks\nin peak season"];
+ q [class="titled", label="Queue detection\nedge; only counts\nsent centrally"];
+ qk [class="titled", label="Store kit accelerator\nsmall model,\nupdated monthly"];
+ a -> pt; a -> od; od -> p [style=dashed]; p -> x [style=dashed];
+ f -> fs; q -> qk;
 }

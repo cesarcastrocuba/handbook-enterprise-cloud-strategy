@@ -5,5 +5,5 @@ digraph G {
  z [class="focal titled", label="Zero trust application access\nper application and user group,\ndevice posture, each session logged"];
  p [class="titled", label="Privileged access\njust-in-time elevation,\nsession recording"];
  a [label="Applications in\ncloud and hubs"];
- u -> v [style=dotted, label=" retired by\n user group"]; v -> a [style=dotted]; u -> z; z -> a; u -> p; p -> a;
+ u -> v [style=dotted]; v -> a [style=dotted, xlabel="retired"]; u -> z; z -> a; u -> p; p -> a;
 }

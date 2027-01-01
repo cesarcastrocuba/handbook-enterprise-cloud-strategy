@@ -1,8 +1,8 @@
 digraph G {
  rankdir=TB;
- o [class="titled", label="Owned data centre\nenterprise owns\nand runs it all"];
- c [class="titled", label="Colocation\noperator hosts space and power;\nenterprise runs its equipment"];
+ o [class="titled", label="Owned data centre\nenterprise owns the facility\nand runs everything in it"];
+ c [class="titled", label="Colocation\noperator owns space and power;\nenterprise owns and runs equipment"];
  m [class="titled", label="Managed services\nprovider runs the\nenterprise's systems"];
  p [class="focal titled", label="Public cloud\nprovider owns\nand runs the platform"];
- {rank=same; o c} {rank=same; m p} o -> c; c -> m; m -> p;
+ {rank=same; o c} {rank=same; m p} o -> m [style=invis]; c -> p [style=invis];
 }

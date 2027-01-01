@@ -32,7 +32,7 @@ network strategy decides how they are delivered.
 ## 10.1 The Network as a Capability {#sec-network-as-capability}
 
 A network strategy starts by describing what the network does for the business. This section frames
-the network as a capability. Figure 10.1 illustrates this section.
+the network as a capability. Figure 10.1 shows the network services offered to users, sites, clouds and partners.
 
 ![Figure 10.1 — The network as a capability: services offered to users, sites, clouds and partners](../../assets/diagrams/rendered/ch10-cap.png){#fig-10-1 width="100%"}
 
@@ -130,7 +130,7 @@ Decide how the network is presented to the business.
 ## 10.2 Network Domains: Campus, Branch, Data Centre, Cloud {#sec-network-domains}
 
 The enterprise network consists of domains with different technologies and needs. This section
-describes them. Figure 10.2 illustrates this section.
+describes them. Figure 10.2 shows the five network domains and how they connect.
 
 ![Figure 10.2 — Network domains and the connections between them](../../assets/diagrams/rendered/ch10-domains.png){#fig-10-2 width="100%"}
 
@@ -229,7 +229,7 @@ Decide how network domains are organized.
 ## 10.3 Principles and Target State {#sec-network-principles-target}
 
 A network strategy states principles and describes the target state. This section covers both.
-Figure 10.3 illustrates this section.
+Figure 10.3 traces the move from hub-and-spoke to direct, identity-aware connectivity.
 
 ![Figure 10.3 — From hub-and-spoke through the data centre to direct, identity-aware connectivity](../../assets/diagrams/rendered/ch10-target.png){#fig-10-3 width="100%"}
 
@@ -328,7 +328,7 @@ Decide how fast to move from data centre hub to direct breakout.
 ## 10.4 Network Architecture Governance {#sec-network-governance}
 
 Network decisions need governance like other architecture decisions. This section describes what to
-govern and how. Figure 10.4 illustrates this section.
+govern and how. Figure 10.4 places network governance inside the design authority.
 
 ![Figure 10.4 — Network governance within the design authority](../../assets/diagrams/rendered/ch10-gov.png){#fig-10-4 width="100%"}
 
@@ -421,8 +421,7 @@ Decide how network changes are made in the target state.
 
 ## 10.5 Network Roadmaps {#sec-network-roadmaps}
 
-A network roadmap plans changes over time. This section covers how to build one. Figure 10.5
-illustrates this section.
+A network roadmap plans changes over time. This section covers how to build one. Figure 10.5 shows the roadmap set by contract dates, migration waves and refresh.
 
 ![Figure 10.5 — A network roadmap driven by contract dates, migration waves and refresh](../../assets/diagrams/rendered/ch10-road.png){#fig-10-5 width="100%"}
 
@@ -529,7 +528,7 @@ in eight weeks, alongside the infrastructure strategy (Chapter 1).
 
 **Decisions.** The retailer did not pay the early exit fee. It started the new WAN in the 40
 acquired stores, which had separate contracts ending in year 1, and in refurbished stores. The bulk
-moved at the end of the old contract. Figure 10.6 illustrates the example.
+moved at the end of the old contract. Figure 10.6 shows the anchors, the target and the conflict with the migration plan.
 
 ![Figure 10.6 — The network strategy: anchors, target and the conflict with the migration plan. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch10-net.png){#fig-10-6 width="100%"}
 

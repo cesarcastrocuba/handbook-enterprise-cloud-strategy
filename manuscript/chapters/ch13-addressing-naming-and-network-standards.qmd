@@ -32,7 +32,7 @@ automation.
 ## 13.1 IP Address Planning and Management {#sec-ip-address-planning}
 
 Every device and workload needs an address. This section covers how to plan and manage address space
-across the enterprise. Figure 13.1 illustrates this section.
+across the enterprise. Figure 13.1 shows the address blocks split by region, environment and site.
 
 ![Figure 13.1 — A hierarchical address plan: blocks by region, then environment, then site or network](../../assets/diagrams/rendered/ch13-ipam.png){#fig-13-1 width="100%"}
 
@@ -143,7 +143,7 @@ Decide how cloud networks receive address ranges.
 ## 13.2 IPv6 Adoption {#sec-ipv6-adoption}
 
 IPv6 removes the scarcity of IPv4, but adoption in enterprises is slow. This section covers when and
-how to adopt it. Figure 13.2 illustrates this section.
+how to adopt it. Figure 13.2 shows IPv6 adopted from the outside in.
 
 ![Figure 13.2 — IPv6 adoption from the outside in](../../assets/diagrams/rendered/ch13-v6.png){#fig-13-2 width="100%"}
 
@@ -241,7 +241,7 @@ Decide the IPv6 approach for the next three years.
 ## 13.3 Enterprise DNS {#sec-enterprise-dns}
 
 DNS translates names into addresses for every connection. This section covers an enterprise design
-that works across places. Figure 13.3 illustrates this section.
+that works across places. Figure 13.3 shows public and private DNS and the forwarding between places.
 
 ![Figure 13.3 — Enterprise DNS: public, private and forwarding between places](../../assets/diagrams/rendered/ch13-dns.png){#fig-13-3 width="100%"}
 
@@ -337,8 +337,7 @@ Decide where private DNS resolution is hosted.
 
 ## 13.4 Network Standards and Reference Designs {#sec-network-standards-reference}
 
-Standards and reference designs make the network repeatable. This section describes them. Figure
-13.4 illustrates this section.
+Standards and reference designs make the network repeatable. This section describes them. Figure 13.4 builds each site type's design from standard components.
 
 ![Figure 13.4 — Reference designs per site type, built from standard components](../../assets/diagrams/rendered/ch13-ref.png){#fig-13-4 width="100%"}
 
@@ -430,7 +429,7 @@ Decide how strictly sites must follow the reference design.
 ## 13.5 Source of Truth for the Network {#sec-network-source-of-truth}
 
 Automation needs a record of how the network should be. This section describes the network source of
-truth. Figure 13.5 illustrates this section.
+truth. Figure 13.5 shows the source of truth driving automation and checked against reality.
 
 ![Figure 13.5 — The source of truth drives automation and is checked against reality](../../assets/diagrams/rendered/ch13-sot.png){#fig-13-5 width="100%"}
 
@@ -545,7 +544,7 @@ automatically through the landing zone.
 
 **Decisions.** The acquired stores were readdressed during their WAN move, so each store changed
 only once. Cloud accounts with simple workloads were rebuilt from code in new ranges; four with
-complex databases were readdressed in place. Figure 13.6 illustrates the example.
+complex databases were readdressed in place. Figure 13.6 follows the new address plan and the readdressing done with the WAN and cloud moves.
 
 ![Figure 13.6 — Untangling addresses: one plan, readdressing with the WAN move and the cloud rebuild. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch13-addr.png){#fig-13-6 width="100%"}
 

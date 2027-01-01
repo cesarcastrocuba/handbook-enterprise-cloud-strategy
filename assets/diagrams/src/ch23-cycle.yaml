@@ -1,8 +1,0 @@
-type: cycle
-title: The review cycle
-alt: A quarterly scorecard review decides corrective actions, the yearly strategy review each January updates principles, standards and placement rules, the roadmap is updated, and a one-page scorecard goes to the executive committee; renewals and major events trigger reviews outside the cycle.
-items:
-  - {label: Quarterly scorecard, text: "actions with owners and dates", highlight: true}
-  - {label: Yearly strategy review, text: "each January"}
-  - {label: Roadmap update, text: "renewals and lifecycle dates"}
-  - {label: Report to leaders, text: "one-page scorecard"}

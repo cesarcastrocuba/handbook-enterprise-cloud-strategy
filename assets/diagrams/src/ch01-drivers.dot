@@ -5,9 +5,10 @@ digraph G {
   o2 [class="titled", label="Recovery within tolerances\ndriver: NIS2 and board tolerances\nmeasure: services passing recovery tests"];
   o3 [class="titled", label="Lower cost per order\ndriver: cost pressure on margins\nmeasure: cost per online order"];
   o4 [class="titled", label="Environments on demand\ndriver: faster digital delivery\nmeasure: lead time for an environment"];
-  o5 [class="titled", label="Lower emissions\ndriver: sustainability reporting\nmeasure: emissions per order"]; }
+  o5 [class="titled", label="Lower emissions\ndriver: sustainability reporting\nmeasure: emissions per order"];
+  o6 [class="titled", label="Reliable delivery and store systems\ndriver: compete on delivery reliability\nmeasure: availability at peak"]; }
  ra [label="Risk appetite:\nfour kinds of risk"]; c [label="Constraints: budget,\nskills, contracts"];
  dec [class="focal titled", label="Five core decisions\neach linked to the\nobjectives it serves"];
- o1 -> dec; o2 -> dec; o3 -> dec; o4 -> dec; o5 -> dec;
+ o1 -> dec; o2 -> dec; o3 -> dec; o4 -> dec; o5 -> dec; o6 -> dec;
  ra -> dec [label=" shapes"]; c -> dec [label=" limits"];
 }

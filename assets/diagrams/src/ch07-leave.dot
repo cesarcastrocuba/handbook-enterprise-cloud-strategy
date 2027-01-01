@@ -1,3 +1,3 @@
-digraph G { rankdir=LR;
+digraph G {
  rankdir=TB; r [label="Renewal offer:\n2.7x"]; s [class="focal", label="One-year renewal,\nhosts cut to minimum,\nshort extensions to month 29"]; c [label="Colocation estate to\nnew hypervisor"]; b [label="Backup tool lacks\nsupport for it"]; x [label="Fix: backup tool\nreplaced first"]; m [label="Data centre estate\nleaves in waves"]; r -> s; s -> c; s -> m; c -> b [style=dashed]; b -> x [style=dashed];
 }

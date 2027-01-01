@@ -1,3 +1,3 @@
-digraph G { rankdir=LR;
+digraph G {
  rankdir=TB; a [label="Retire, retain"]; b [label="Rehost, relocate:\nmove as is"]; c [class="focal", label="Replatform:\nchange some\nplatform parts"]; d [label="Refactor:\nrebuild for cloud"]; e [label="Repurchase:\nreplace with SaaS"]; a -> b [label="more change"]; b -> c; c -> d; a -> e [style=dotted];
 }

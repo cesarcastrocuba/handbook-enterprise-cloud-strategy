@@ -1,3 +1,3 @@
-digraph G { rankdir=LR;
+digraph G {
  rankdir=TB; w [label="Web and\ncustomer apps"]; e [label="ERP and\ncore systems"]; d [label="Analytics and\nAI training"]; s [label="Store and\nplant systems"]; c [class="focal", label="Public cloud"]; x [label="Edge"]; w -> c [label="elastic"]; e -> c [label="after\nlicence review"]; d -> c [label="burst capacity"]; s -> x [label="autonomy"];
 }

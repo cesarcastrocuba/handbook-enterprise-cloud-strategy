@@ -30,7 +30,7 @@ Placement is revisited when a workload changes, not only at migration.
 ## 5.1 Placement Criteria {#sec-placement-criteria}
 
 Placement is decided by a small number of criteria. This section describes each and how to weigh
-them. Figure 5.1 illustrates this section.
+them. Figure 5.1 groups the placement criteria by what they protect, leading to one decision per workload.
 
 ![Figure 5.1 — Placement criteria grouped by what they protect, feeding one decision per workload](../../assets/diagrams/rendered/ch05-criteria.png){#fig-5-1 width="100%"}
 
@@ -149,7 +149,7 @@ Decide how strictly to apply placement criteria to new workloads.
 ## 5.2 Public, Private, Hybrid and Edge {#sec-public-private-hybrid-edge}
 
 The places available to a workload have different strengths. This section describes them briefly;
-later chapters cover each in depth. Figure 5.2 illustrates this section.
+later chapters cover each in depth. Figure 5.2 orders the places a workload can run, from central to local.
 
 ![Figure 5.2 — Places where workloads can run, from central to local](../../assets/diagrams/rendered/ch05-places.png){#fig-5-2 width="100%"}
 
@@ -248,7 +248,7 @@ Decide the default place for new enterprise workloads.
 ## 5.3 Placement by Workload Type {#sec-placement-by-workload-type}
 
 Most workloads fall into recognizable types with typical placements. This section gives a starting
-point for each. Figure 5.3 illustrates this section.
+point for each. Figure 5.3 maps each workload type to its usual place, with the deciding criterion on the arrow.
 
 ![Figure 5.3 — Typical placement by workload type, with the deciding criterion on each arrow](../../assets/diagrams/rendered/ch05-types.png){#fig-5-3 width="100%"}
 
@@ -348,7 +348,7 @@ Decide the target place for a core ERP system.
 ## 5.4 Repatriation and Moving Back {#sec-repatriation}
 
 Not every workload stays in the cloud. This section covers when moving workloads back to owned or
-dedicated infrastructure makes sense. Figure 5.4 illustrates this section.
+dedicated infrastructure makes sense. Figure 5.4 shows the reasons to move a workload back and the checks before deciding.
 
 ![Figure 5.4 — Reasons to move a workload back and the checks before deciding](../../assets/diagrams/rendered/ch05-repat.png){#fig-5-4 width="100%"}
 
@@ -452,7 +452,7 @@ Decide what to do with a large, steady workload that costs more than expected in
 ## 5.5 A Placement Policy {#sec-placement-policy}
 
 A placement policy turns criteria into rules that teams apply without a meeting. This section
-describes its content and use. Figure 5.5 illustrates this section.
+describes its content and use. Figure 5.5 shows how defaults, filters, exceptions and review make up the policy.
 
 ![Figure 5.5 — A placement policy: defaults, filters, exceptions and review](../../assets/diagrams/rendered/ch05-policy.png){#fig-5-5 width="100%"}
 
@@ -576,7 +576,7 @@ warehouse systems tied to it went to colocation; the ERP stays there until its r
 Architecture Handbook*, Chapter 19 (Enterprise Transformation and Modernization) ({EA:19}), retires
 it in three slices. Licence and vendor support rules made a cloud move before that retirement
 costly. Five store applications, such as store reporting, moved to the cloud because the autonomy
-test showed they did not need to run offline. Figure 5.6 illustrates the example.
+test showed they did not need to run offline. Figure 5.6 follows 150 applications through filters, defaults and exceptions.
 
 ![Figure 5.6 — Placing 150 applications: filters, then defaults, then exceptions. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch05-placing.png){#fig-5-6 width="100%"}
 

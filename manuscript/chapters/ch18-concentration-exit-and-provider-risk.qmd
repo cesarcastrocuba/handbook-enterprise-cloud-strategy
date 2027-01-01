@@ -32,7 +32,7 @@ and a time, and those plans are tested. Portability is applied where exit risk j
 ## 18.1 Concentration Risk {#sec-concentration-risk}
 
 Concentration risk is the exposure from many important services depending on one provider, region or
-service. This section shows how to measure and treat it. Figure 18.1 illustrates this section.
+service. This section shows how to measure and treat it. Figure 18.1 maps business services to the providers, regions and services they depend on.
 
 ![Figure 18.1 — Mapping concentration: from business services to providers, regions and services](../../assets/diagrams/rendered/ch18-conc.png){#fig-18-1 width="100%"}
 
@@ -130,7 +130,7 @@ Decide how to treat concentration on the primary provider.
 ## 18.2 Third-Party Risk for Infrastructure Providers {#sec-third-party-risk-providers}
 
 Infrastructure providers are third parties whose risks the enterprise inherits. This section covers
-managing them. Figure 18.2 illustrates this section.
+managing them. Figure 18.2 shows the third-party risk lifecycle for a provider.
 
 ![Figure 18.2 — The third-party risk lifecycle for infrastructure providers](../../assets/diagrams/rendered/ch18-tpr.png){#fig-18-2 width="100%"}
 
@@ -228,7 +228,7 @@ Decide how deeply to assess the primary cloud provider.
 ## 18.3 Exit Strategies and Exit Plans {#sec-exit-strategies-plans}
 
 An exit strategy states how the enterprise would leave a provider; an exit plan makes it executable.
-This section covers both. Figure 18.3 illustrates this section.
+This section covers both. Figure 18.3 sets out an exit plan's trigger, target, data path, steps and time.
 
 ![Figure 18.3 — An exit plan: trigger, target, data path, steps and time](../../assets/diagrams/rendered/ch18-exit.png){#fig-18-3 width="100%"}
 
@@ -325,7 +325,7 @@ Decide the target environment for stressed exit of important services.
 ## 18.4 Portability in Practice {#sec-portability-practice}
 
 Portability makes exit and placement changes affordable. This section covers where and how to apply
-it. Figure 18.4 illustrates this section.
+it. Figure 18.4 stacks the portability layers, from data to operations.
 
 ![Figure 18.4 — Portability layers, from data to operations](../../assets/diagrams/rendered/ch18-port.png){#fig-18-4 width="100%"}
 
@@ -417,8 +417,7 @@ Decide the portability requirement for a new important service.
 
 ## 18.5 Testing an Exit {#sec-testing-exit}
 
-An exit plan is only credible if tested. This section covers how. Figure 18.5 illustrates this
-section.
+An exit plan is only credible if tested. This section covers how. Figure 18.5 orders the exit tests from paper exercise to full move.
 
 ![Figure 18.5 — Kinds of exit test, from paper to full move](../../assets/diagrams/rendered/ch18-test.png){#fig-18-5 width="100%"}
 
@@ -529,8 +528,7 @@ entity.
 : The retailer's provider exit strategy
 
 **Decisions.** The European provider was contracted for a minimal standing environment and storage.
-The order platform was rebuilt there in year 2 as the first rebuild test. Figure 18.6 illustrates
-the example.
+The order platform was rebuilt there in year 2 as the first rebuild test. Figure 18.6 follows the register, plans, data path and tests of the exit plan.
 
 ![Figure 18.6 — The exit plan: register, plans, data path and tests. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch18-exitplan.png){#fig-18-6 width="100%"}
 

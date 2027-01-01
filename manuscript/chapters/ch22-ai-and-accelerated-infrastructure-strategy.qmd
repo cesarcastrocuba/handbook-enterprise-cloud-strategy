@@ -32,8 +32,7 @@ infrastructure strategy secures the capacity and terms underneath.
 
 ## 22.1 Demand for Accelerated Compute {#sec-demand-accelerated-compute}
 
-AI demand comes in different shapes. This section describes them and how to forecast them. Figure
-22.1 illustrates this section.
+AI demand comes in different shapes. This section describes them and how to forecast them. Figure 22.1 compares the kinds of AI demand by infrastructure profile.
 
 ![Figure 22.1 — Kinds of AI demand and their infrastructure profile](../../assets/diagrams/rendered/ch22-demand.png){#fig-22-1 width="100%"}
 
@@ -127,9 +126,9 @@ Decide how to forecast AI capacity.
 ## 22.2 Buying, Renting or Using Services {#sec-buy-rent-use}
 
 Accelerated capacity can be owned, rented or consumed as a service. This section compares the
-options. Figure 22.2 illustrates this section.
+options. Figure 22.2 orders the capacity channels from most control and commitment to least.
 
-![Figure 22.2 — Channels for accelerated capacity from most to least control](../../assets/diagrams/rendered/ch22-brs.png){#fig-22-2 width="100%"}
+![Figure 22.2 — Five channels for accelerated capacity, from most control and commitment to least, with edge accelerators beside them](../../assets/diagrams/rendered/ch22-brs.png){#fig-22-2 width="100%"}
 
 ### 22.2.1 Model Services
 
@@ -228,7 +227,7 @@ Decide the channel for a steady, high-volume inference workload.
 ## 22.3 Specialized and Sovereign AI Clouds {#sec-specialized-sovereign-ai-clouds}
 
 New providers specialize in accelerated compute, and some offer sovereign AI capacity. This section
-covers them. Figure 22.3 illustrates this section.
+covers them. Figure 22.3 shows the sources of accelerated capacity beyond the primary cloud.
 
 ![Figure 22.3 — Sources of accelerated capacity beyond the primary cloud](../../assets/diagrams/rendered/ch22-neo.png){#fig-22-3 width="100%"}
 
@@ -248,7 +247,7 @@ platform. The table lists examples.
 | Specialized GPU clouds | [CoreWeave]{product=coreweave}, [Lambda]{product=lambda-cloud}, [Nebius]{product=nebius} | Hardware generations, cluster sizes, regions, managed services |
 | Accelerators in hyperscaler clouds | [AWS Trainium]{product=aws-trainium}, [Google Cloud TPU]{product=google-cloud-tpu}, [NVIDIA data centre GPUs]{product=nvidia-data-center-gpus}, offered by all major clouds | Custom chips versus general accelerators; software support |
 
-: Market examples of GPU capacity sources (December 2026)
+: Market examples of accelerator capacity sources (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -266,7 +265,7 @@ control, by providers or public initiatives.
 **What it includes.** European providers offering accelerators. Sovereign partitions of hyperscalers
 with AI services (Chapter 17). Public AI factories and supercomputing centres open to companies
 under conditions. Model availability in each. As of December 2026, the EuroHPC Joint Undertaking
-oversees 19 AI Factories and a network of AI Factory Antennas, and is selecting AI Gigafactories
+oversees the 19 AI Factories selected by October 2025, a network of AI Factory Antennas, and is selecting AI Gigafactories
 through a call launched in July 2026. The proposed [Cloud and AI Development
 Act]{source=european-commission-2026-proposal-cloud-ai} would create data centre acceleration zones
 with faster permitting (Chapter 17). Both may widen sovereign capacity after 2027.
@@ -335,7 +334,7 @@ Decide where to obtain training capacity when the primary cloud is short.
 ## 22.4 Access to Models through the Clouds {#sec-access-models-clouds}
 
 Clouds offer catalogues of models from many developers. This section covers what infrastructure
-strategy decides about them. Figure 22.4 illustrates this section.
+strategy decides about them. Figure 22.4 shows cloud model catalogues reached through the enterprise gateway.
 
 ![Figure 22.4 — Model access: catalogues in the clouds behind the enterprise gateway](../../assets/diagrams/rendered/ch22-access.png){#fig-22-4 width="100%"}
 
@@ -431,7 +430,7 @@ Decide how applications reach models.
 ## 22.5 Capacity, Power and Siting {#sec-capacity-power-siting}
 
 Accelerators change power and siting needs. This section covers capacity planning and facility
-constraints. Figure 22.5 illustrates this section.
+constraints. Figure 22.5 shows power, cooling and data location deciding where accelerated compute runs.
 
 ![Figure 22.5 — Siting accelerated compute by power, cooling and data location](../../assets/diagrams/rendered/ch22-power.png){#fig-22-5 width="100%"}
 
@@ -457,7 +456,9 @@ dense AI hardware needs.
 **Purpose.** They decide where owned accelerators can run.
 
 **What it includes.** Racks drawing tens to over a hundred kilowatts. Liquid cooling. Grid
-connection limits and lead times. Colocation offers designed for AI densities (Chapter 6).
+connection limits and lead times. Colocation offers designed for AI densities (Chapter 6). Large
+facilities and AI clusters also carry energy and water reporting duties: in the EU, yearly data centre indicators from 500 kW of IT power (Section
+6.2.4), and emissions reporting (Chapter 21).
 
 **Why it is needed.** Most enterprise facilities cannot host dense AI hardware. Siting follows power
 more than preference.
@@ -546,7 +547,9 @@ channel.
 copilot load. Four weekly capacity blocks of 8 accelerators secured retraining before Christmas,
 when spot capacity was scarce. Retraining used 8 accelerators for about 6 hours a week, under 4 % of
 the hours in a week. That is far below the break-even utilization at which owning pays (Section
-22.2). Figure 22.6 illustrates the example.
+22.2). The platform team put that break-even at about half of all hours in use, with a three-year
+purchase, colocation power and space, and the staff to run the cluster. Even the copilot's base load
+would not have reached it with owned accelerators. Figure 22.6 gives each workload its channel and follows the December quota problem.
 
 ![Figure 22.6 — Capacity for three AI workloads: channel per workload, and the December quota problem. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch22-ai3.png){#fig-22-6 width="100%"}
 

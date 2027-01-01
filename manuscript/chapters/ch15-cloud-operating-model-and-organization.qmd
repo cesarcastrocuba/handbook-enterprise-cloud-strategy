@@ -33,7 +33,7 @@ paths.
 ## 15.1 Cloud Centre of Excellence {#sec-cloud-centre-of-excellence}
 
 Many enterprises start their cloud journey with a central team. This section describes its role and
-how it evolves. Figure 15.1 illustrates this section.
+how it evolves. Figure 15.1 shows the centre of excellence moving from doing everything to enabling and governing.
 
 ![Figure 15.1 — The cloud centre of excellence: from doing everything to enabling and governing](../../assets/diagrams/rendered/ch15-ccoe.png){#fig-15-1 width="100%"}
 
@@ -134,7 +134,7 @@ Decide who runs cloud resources of applications.
 ## 15.2 Roles, Skills and Career Paths {#sec-roles-skills-careers}
 
 The cloud changes infrastructure roles. This section describes the roles needed and how people move
-into them. Figure 15.2 illustrates this section.
+into them. Figure 15.2 maps data centre roles to cloud roles.
 
 ![Figure 15.2 — From data centre roles to cloud roles](../../assets/diagrams/rendered/ch15-roles.png){#fig-15-2 width="100%"}
 
@@ -226,7 +226,7 @@ Decide how to staff new cloud platform roles.
 ## 15.3 Service Management: ITIL 4 and ISO/IEC 20000 {#sec-service-management}
 
 Service management keeps infrastructure services reliable and accountable. This section covers how
-it adapts to the cloud. Figure 15.3 illustrates this section.
+it adapts to the cloud. Figure 15.3 shows the service management practices and how each is automated.
 
 ![Figure 15.3 — Service management practices adapted to cloud: automated where possible](../../assets/diagrams/rendered/ch15-itsm.png){#fig-15-3 width="100%"}
 
@@ -323,7 +323,7 @@ Decide how cloud infrastructure changes are approved.
 ## 15.4 Configuration and Change Records {#sec-configuration-change-records}
 
 Records of configuration and changes support operations and audits. This section covers how to keep
-them in the cloud. Figure 15.4 illustrates this section.
+them in the cloud. Figure 15.4 shows records generated from code and discovery instead of typed by hand.
 
 ![Figure 15.4 — Records generated from code and discovery, not typed by hand](../../assets/diagrams/rendered/ch15-cmdb.png){#fig-15-4 width="100%"}
 
@@ -416,8 +416,7 @@ Decide the source of configuration records for cloud resources.
 
 ## 15.5 Decision Rights for Infrastructure {#sec-decision-rights}
 
-Decision rights state who decides what. This section sets them out for infrastructure. Figure 15.5
-illustrates this section.
+Decision rights state who decides what. This section sets them out for infrastructure. Figure 15.5 assigns decision rights at each level, from strategy to workload.
 
 ![Figure 15.5 — Decision rights by level, from strategy to workload](../../assets/diagrams/rendered/ch15-rights.png){#fig-15-5 width="100%"}
 
@@ -533,7 +532,7 @@ reskilling plans.
 
 **Decisions.** Product teams took on-call for their services, supported by a reliability team. The
 governance group kept standards, guardrails, cost and exceptions. Partners provided migration
-capacity but no permanent operations. Figure 15.6 illustrates the example.
+capacity but no permanent operations. Figure 15.6 follows the cloud team growing into an operating model.
 
 ![Figure 15.6 — From a cloud team to an operating model. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch15-opmodel.png){#fig-15-6 width="100%"}
 

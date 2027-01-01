@@ -1,6 +1,6 @@
 digraph G {
  rankdir=TB;
- o [class="titled", label="Interconnects and\nSD-WAN gateways"];
+ o [class="titled", label="Interconnects and SD-WAN gateways"];
  t [class="focal titled", label="Transit hub\nroute tables per environment"];
  i [class="titled", label="Inspection\ncentral firewalls, egress\nthrough approved paths"];
  s [class="titled", label="Shared services\nprivate DNS, identity"];
