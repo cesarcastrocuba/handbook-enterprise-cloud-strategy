@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; p [class="focal", label="Preventive: block\nbefore creation"]; d [label="Detective: find\nafter creation"]; c [label="Corrective: fix\nautomatically"]; r [label="Reports and\nexceptions"]; p -> r; d -> c; c -> r;
+digraph G {
+ rankdir=TB;
+ p [class="focal titled", label="Preventive\ndeny before creation: no public\nstorage, approved regions only"];
+ d [class="titled", label="Detective\nrules evaluate resources\ncontinuously; findings to owners"];
+ c [class="titled", label="Corrective\nsafe fixes, automatically,\nwith notification"];
+ x [class="titled", label="Exceptions\ncompensating controls,\nexpiry, read by the engine"];
+ r [class="titled", label="Policy as code\nreviewed, tested, rolled\nout in stages"];
+ r -> p; r -> d; d -> c; p -> x [style=dotted]; d -> x [style=dotted];
 }

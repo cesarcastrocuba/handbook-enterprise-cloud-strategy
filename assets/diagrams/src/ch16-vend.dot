@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=LR; r [label="Request:\nowner, purpose,\nsensitivity"]; v [class="focal", label="Vending pipeline"]; a [label="Account with network,\nroles, logs, policies,\nbudget"]; c [label="Close and\narchive"]; r -> v; v -> a; a -> c [style=dotted];
-}

@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- rankdir=TB; g [label="GDPR: personal\ndata and transfers"]; d [label="Data Act: switching\nand interoperability"]; n [label="NIS2: supply chain\nand risk measures"]; r [label="DORA: ICT third-party\nrisk for finance"]; s [class="focal", label="Infrastructure\nstrategy"]; g -> s; d -> s; n -> s; r -> s;
+digraph G {
+ rankdir=LR;
+ g [class="titled", label="GDPR\nlawful transfers, processing\nagreements, sub-processors"];
+ d [class="titled", label="Data Act\nswitching on two months' notice;\nswitching charges prohibited\nfrom 12 January 2027"];
+ n [class="titled", label="NIS2\nsupply chain and continuity;\nearly warning within 24 hours"];
+ r [class="titled", label="DORA\nthird-party registers and exit\nstrategies, for financial entities"];
+ e [class="titled", label="Emerging\nCloud and AI Development Act,\nproposed June 2026"];
+ s [class="focal titled", label="Infrastructure strategy\nplacement, contracts,\nexit plans"];
+ g -> s; d -> s; n -> s; r -> s; e -> s [style=dashed];
 }

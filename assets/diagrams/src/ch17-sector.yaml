@@ -1,0 +1,8 @@
+type: pyramid
+title: Layers of sovereignty requirements
+alt: EU rules apply to all, country qualifications and sector rules such as health, payment and public sector add to them, and customer contracts and commitments add the last layer.
+items:
+  - {label: Customer and contract terms, text: "data location clauses, privacy notices", highlight: true}
+  - {label: Sector rules, text: "health data, payment cards, public sector tenders"}
+  - {label: Country rules, text: "qualifications, hosting certifications"}
+  - {label: EU rules, text: "GDPR, Data Act, NIS2, DORA"}

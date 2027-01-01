@@ -1,0 +1,9 @@
+type: steps
+title: Account vending from request to ready account
+alt: A request with mandatory fields is validated and approved by sensitivity, the vending pipeline creates the account with network, roles, logging, security services, budgets and tags, landing zone updates keep it current and closure archives it.
+items:
+  - {label: Request, text: "owner, purpose, sensitivity; automatic for non-production"}
+  - {label: Vending pipeline, text: "group, network from the address plan, roles, logs, security, budget, tags", highlight: true}
+  - {label: Ready account, text: recorded in the inventory}
+  - {label: Landing zone updates, text: "versioned releases in stages"}
+  - {label: Closure, text: "data retention checked, inventory updated"}

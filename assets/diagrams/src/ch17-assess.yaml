@@ -1,0 +1,9 @@
+type: steps
+title: Assessing a sovereignty requirement
+alt: Clarify who asks and what they fear, classify data and obligations per workload, choose a level and controls per workload, accept the residual risk with a review date and review the position yearly; the retailer had 128 workloads at level 0, 19 at level 1, 3 at level 2 and none at level 3.
+items:
+  - {label: Clarify the question, text: "who asks, what they fear"}
+  - {label: Data and obligations, text: classes per workload}
+  - {label: Level and controls, text: "level 0: 128, level 1: 19, level 2: 3, level 3: none", highlight: true}
+  - {label: Residual risk, text: accepted with a review date}
+  - {label: Yearly review, text: "new laws, offerings, customers"}

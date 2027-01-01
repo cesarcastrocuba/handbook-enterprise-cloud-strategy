@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; d [label="Data sovereignty:\nlocation and access"]; o [label="Operational sovereignty:\nwho runs and supports"]; l [label="Legal sovereignty:\nwhich laws apply"]; t [class="focal", label="Technological\nsovereignty: ability\nto replace"]; d -> o; o -> l; l -> t;
-}
