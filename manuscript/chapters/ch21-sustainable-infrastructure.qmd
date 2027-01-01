@@ -534,9 +534,9 @@ third.
 : Levers of the retailer's technology footprint target
 
 **Decisions.** Both location-based and market-based figures were reported. AI workloads were tracked
-separately, with their own efficiency measures. Figure 21.6 shows the levers that halved emissions per order and the AI growth that offset part of it.
+separately, with their own efficiency measures. Figure 21.6 shows the levers that cut emissions per order by about 45 % and the AI growth that offset part of the gain.
 
-![Figure 21.6 — Halving emissions per order: levers and the AI growth that offset part of the gain. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch21-emis.png){#fig-21-6 width="100%"}
+![Figure 21.6 — Towards halving emissions per order: the levers, about 45 % lower by year 3, and the AI growth that offset part of the gain. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch21-emis.png){#fig-21-6 width="100%"}
 
 **Failure scenario.** In year 3, AI workloads grew faster than planned and added about 6 % to the
 technology footprint. Part of the growth came from a team using the largest available model for

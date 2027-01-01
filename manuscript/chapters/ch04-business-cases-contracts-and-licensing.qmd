@@ -170,9 +170,9 @@ Decide how to justify a data centre exit to the board.
 ## 4.2 Commitments, Discounts and Marketplaces {#sec-commitments-discounts-marketplaces}
 
 Cloud providers reward commitment with lower prices. This section explains the kinds of commitment
-and how to use them without losing flexibility. Figure 4.2 orders the commitments from narrow to broad, trading discount for flexibility.
+and how to use them without losing flexibility. Figure 4.2 orders the commitments from narrow to broad, each more flexible than the last.
 
-![Figure 4.2 — Kinds of commitment from narrow to broad, and the trade-off between discount and flexibility](../../assets/diagrams/rendered/ch04-commit.png){#fig-4-2 width="100%"}
+![Figure 4.2 — Kinds of commitment from narrow to broad, each more flexible than the last, with marketplace purchases counted against the agreement](../../assets/diagrams/rendered/ch04-commit.png){#fig-4-2 width="100%"}
 
 ### 4.2.1 Reservations and Savings Plans
 
