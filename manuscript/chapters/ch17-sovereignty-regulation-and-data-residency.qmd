@@ -33,7 +33,8 @@ regional providers.
 
 ## 17.1 Sovereignty: Data, Operations and Technology {#sec-sovereignty-dimensions}
 
-Sovereignty has several dimensions. This section separates them so each can be assessed.
+Sovereignty has several dimensions. This section separates them so each can be assessed. Figure 17.1
+illustrates this section.
 
 ![Figure 17.1 — Dimensions of sovereignty, from data location to technological independence](../../assets/diagrams/rendered/ch17-dims.png){#fig-17-1 width="100%"}
 
@@ -137,7 +138,7 @@ Decide the default sovereignty level for new workloads.
 ## 17.2 European Rules: Data Act, NIS2 and DORA {#sec-european-rules}
 
 Several EU rules affect cloud sovereignty and dependence. This section summarizes those that matter
-for infrastructure strategy.
+for infrastructure strategy. Figure 17.2 illustrates this section.
 
 ![Figure 17.2 — EU rules bearing on cloud dependence and what each asks](../../assets/diagrams/rendered/ch17-rules.png){#fig-17-2 width="100%"}
 
@@ -242,7 +243,7 @@ Decide how to track regulatory change affecting cloud.
 ## 17.3 Sector and Country Rules {#sec-sector-country-rules}
 
 Beyond EU-wide rules, sectors and countries add their own requirements. This section covers the main
-kinds.
+kinds. Figure 17.3 illustrates this section.
 
 ![Figure 17.3 — Layers of requirements: EU, country, sector and customer](../../assets/diagrams/rendered/ch17-sector.png){#fig-17-3 width="100%"}
 
@@ -337,7 +338,7 @@ Decide where health data of a retail pharmacy business is hosted.
 ## 17.4 Sovereign Offerings and Their Limits {#sec-sovereign-offerings-limits}
 
 Providers offer sovereign clouds in several forms. This section examines what they provide and what
-they do not.
+they do not. Figure 17.4 illustrates this section.
 
 ![Figure 17.4 — Forms of sovereign offering and what each changes](../../assets/diagrams/rendered/ch17-offers.png){#fig-17-4 width="100%"}
 
@@ -431,7 +432,8 @@ Decide where workloads with operational sovereignty needs run.
 
 ## 17.5 Assessing a Sovereignty Requirement {#sec-assessing-sovereignty}
 
-A sovereignty requirement must be turned into concrete controls. This section gives a method.
+A sovereignty requirement must be turned into concrete controls. This section gives a method. Figure
+17.5 illustrates this section.
 
 ![Figure 17.5 — Assessing a sovereignty requirement, from question to controls](../../assets/diagrams/rendered/ch17-assess.png){#fig-17-5 width="100%"}
 
@@ -542,7 +544,7 @@ assessment in six weeks. They split the question into two: data access, and cont
 
 **Decisions.** The board accepted the residual legal exposure with these controls, and asked for a
 yearly review. It rejected moving everything to the provider's sovereign partition, which lacked two
-managed services and would have cost about 15 % more.
+managed services and would have cost about 15 % more. Figure 17.6 illustrates the example.
 
 ![Figure 17.6 — Answering the sovereignty question: two concerns, levels and controls. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch17-sov.png){#fig-17-6 width="100%"}
 

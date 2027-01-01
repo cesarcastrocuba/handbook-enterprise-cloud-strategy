@@ -31,7 +31,7 @@ end date.
 ## 8.1 Edge as a Place to Run Workloads {#sec-edge-place-to-run}
 
 The edge is the place nearest to users and devices. This section describes what belongs there and
-why.
+why. Figure 8.1 illustrates this section.
 
 ![Figure 8.1 — What runs at the edge and what stays central](../../assets/diagrams/rendered/ch08-edge.png){#fig-8-1 width="100%"}
 
@@ -131,7 +131,7 @@ Decide the edge tier for a new video analytics workload in stores.
 ## 8.2 Store and Warehouse Infrastructure {#sec-store-warehouse-infrastructure}
 
 Stores and warehouses have specific infrastructure needs. This section describes the components of a
-typical site.
+typical site. Figure 8.2 illustrates this section.
 
 ![Figure 8.2 — Components of store infrastructure in one standard design](../../assets/diagrams/rendered/ch08-store.png){#fig-8-2 width="100%"}
 
@@ -228,6 +228,7 @@ Decide the level of site compute redundancy for stores.
 ## 8.3 Fleets of Thousands of Nodes {#sec-fleets-of-nodes}
 
 Edge infrastructure is managed as a fleet, not as individual servers. This section describes how.
+Figure 8.3 illustrates this section.
 
 ![Figure 8.3 — Central fleet management: one definition, many sites, staged rollout](../../assets/diagrams/rendered/ch08-fleet.png){#fig-8-3 width="100%"}
 
@@ -333,7 +334,7 @@ Decide how edge nodes receive configuration and software.
 ## 8.4 Workplace: Devices, Virtual Desktops and Management {#sec-workplace-devices-vdi}
 
 Workplace infrastructure serves every employee. This section covers devices, virtual desktops and
-their management.
+their management. Figure 8.4 illustrates this section.
 
 ![Figure 8.4 — Workplace options by user group](../../assets/diagrams/rendered/ch08-work.png){#fig-8-4 width="100%"}
 
@@ -441,7 +442,7 @@ Decide the home for virtual desktops when the data centre closes.
 ## 8.5 Edge Lifecycle and Support {#sec-edge-lifecycle-support}
 
 Edge and workplace assets are many, spread out and often forgotten. This section covers their
-lifecycle and support.
+lifecycle and support. Figure 8.5 illustrates this section.
 
 ![Figure 8.5 — Lifecycle of an edge kit version, from pilot to retirement](../../assets/diagrams/rendered/ch08-life.png){#fig-8-5 width="100%"}
 
@@ -551,7 +552,7 @@ till back end, local stock and prices, label printing and handheld scanning stay
 
 **Rollout.** The kit was piloted in 12 stores in year 1 and rolled out with store refurbishments and
 region by region over 18 months. The 40 acquired stores went first, because their servers were the
-oldest.
+oldest. Figure 8.6 illustrates the example.
 
 ![Figure 8.6 — Rolling out the standard store kit. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch08-kit.png){#fig-8-6 width="100%"}
 

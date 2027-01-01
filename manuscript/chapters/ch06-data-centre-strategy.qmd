@@ -30,7 +30,7 @@ programme with a fixed end date, and the last years of a facility need as much c
 ## 6.1 Owned, Colocation and Exit {#sec-owned-colocation-exit}
 
 Each facility the enterprise uses has a future: keep, consolidate, colocate or exit. This section
-describes the options and how to choose.
+describes the options and how to choose. Figure 6.1 illustrates this section.
 
 ![Figure 6.1 — Options for an owned data centre and the condition that usually decides each](../../assets/diagrams/rendered/ch06-options.png){#fig-6-1 width="100%"}
 
@@ -141,7 +141,7 @@ Decide the future of an owned primary data centre.
 ## 6.2 Data Centre Standards and Tiers {#sec-standards-and-tiers}
 
 Standards describe how data centres are designed, built and run, and give a common language for
-resilience. This section introduces the main ones.
+resilience. This section introduces the main ones. Figure 6.2 illustrates this section.
 
 ![Figure 6.2 — Resilience classes from basic to fault tolerant, by redundancy of power and cooling paths](../../assets/diagrams/rendered/ch06-tiers.png){#fig-6-2 width="100%"}
 
@@ -249,7 +249,8 @@ Decide the availability class required of a colocation facility.
 
 ## 6.3 Consolidation and Exit Programmes {#sec-consolidation-exit-programmes}
 
-A data centre exit is a programme that runs for years. This section describes its structure.
+A data centre exit is a programme that runs for years. This section describes its structure. Figure
+6.3 illustrates this section.
 
 ![Figure 6.3 — Phases of a data centre exit, from decision to handover](../../assets/diagrams/rendered/ch06-exit.png){#fig-6-3 width="100%"}
 
@@ -348,7 +349,7 @@ Decide how to sequence the halls of a data centre exit.
 ## 6.4 Energy, Cooling and Density {#sec-energy-cooling-density}
 
 Energy and cooling decide what a facility can host and what it costs. This section covers the issues
-that affect strategy.
+that affect strategy. Figure 6.4 illustrates this section.
 
 ![Figure 6.4 — Rising rack density and the cooling it requires](../../assets/diagrams/rendered/ch06-density.png){#fig-6-4 width="100%"}
 
@@ -449,7 +450,7 @@ Decide where to host a new cluster of AI accelerators.
 ## 6.5 Running the Last Years of a Data Centre {#sec-last-years-data-centre}
 
 A facility that will close still needs to run safely until its last day. This section covers how to
-run it.
+run it. Figure 6.5 illustrates this section.
 
 ![Figure 6.5 — Running a closing facility: risks rise while investment falls](../../assets/diagrams/rendered/ch06-last.png){#fig-6-5 width="100%"}
 
@@ -563,7 +564,8 @@ them. The facility had three halls with separate cooling, so the exit went hall 
 
 **Decisions.** The cooling refresh was cancelled; two rented cooling units covered hall A for its
 last year. The ERP and two warehouse systems moved to 12 racks in the existing colocation site,
-which also became the network hub. Five data centre engineers received retention bonuses.
+which also became the network hub. Five data centre engineers received retention bonuses. Figure 6.6
+illustrates the example.
 
 ![Figure 6.6 — Closing the primary data centre hall by hall. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch06-dc.png){#fig-6-6 width="100%"}
 

@@ -1,5 +1,5 @@
 {
-  "commit": "4386990c631587c594bf7e75814a38e8593d0e6e",
+  "commit": "46a00dfae4696c404a6a942410744494a52d113d",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "alkira": {
@@ -893,6 +893,7 @@
       "citation": "Telecommunications Industry Association. ANSI/TIA-942-C, *Telecommunications Infrastructure Standard for Data Centers*. 2024.",
       "kind": "standard",
       "label": "ANSI/TIA-942-C",
+      "reviewed": "2027-01-01",
       "title": "Telecommunications Infrastructure Standard for Data Centers",
       "url": "https://tiaonline.org/products-and-services/tia942certification/",
       "year": 2024
@@ -1051,6 +1052,7 @@
       ],
       "citation": "European Commission. *Cloud Sovereignty Framework*. Directorate-General for Digital Services, 2025-2026 (used in the Cloud III dynamic purchasing system).",
       "kind": "framework",
+      "reviewed": "2027-01-01",
       "title": "Cloud Sovereignty Framework",
       "url": "https://commission.europa.eu/news-and-media/news/sovereign-cloud-framework-explained-2026-06-01_en",
       "year": 2025

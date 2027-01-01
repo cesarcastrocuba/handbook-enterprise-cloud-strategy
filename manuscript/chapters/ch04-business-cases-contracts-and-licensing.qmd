@@ -32,7 +32,7 @@ before migrations, not after.
 ## 4.1 Building the Cloud Business Case {#sec-cloud-business-case}
 
 A business case for cloud or for a data centre exit must convince people who are not technologists.
-This section describes how to build one that holds.
+This section describes how to build one that holds. Figure 4.1 illustrates this section.
 
 ![Figure 4.1 — A cloud business case compares full costs over one horizon and adds benefits that the board values](../../assets/diagrams/rendered/ch04-case.png){#fig-4-1 width="100%"}
 
@@ -170,7 +170,7 @@ Decide how to justify a data centre exit to the board.
 ## 4.2 Commitments, Discounts and Marketplaces {#sec-commitments-discounts-marketplaces}
 
 Cloud providers reward commitment with lower prices. This section explains the kinds of commitment
-and how to use them without losing flexibility.
+and how to use them without losing flexibility. Figure 4.2 illustrates this section.
 
 ![Figure 4.2 — Kinds of commitment from narrow to broad, and the trade-off between discount and flexibility](../../assets/diagrams/rendered/ch04-commit.png){#fig-4-2 width="100%"}
 
@@ -275,7 +275,7 @@ Decide how much of the forecast cloud spend to commit.
 ## 4.3 Contract Terms That Matter {#sec-contract-terms-that-matter}
 
 Cloud and infrastructure contracts are long and mostly standard. A few clauses decide what happens
-when things go wrong. This section lists them.
+when things go wrong. This section lists them. Figure 4.3 illustrates this section.
 
 ![Figure 4.3 — Contract clauses grouped by the risk they address](../../assets/diagrams/rendered/ch04-terms.png){#fig-4-3 width="100%"}
 
@@ -383,7 +383,7 @@ Decide how to treat a provider's standard terms.
 ## 4.4 Software Licensing in the Cloud {#sec-software-licensing-cloud}
 
 Software licences written for physical servers do not always translate to cloud instances. This
-section covers the main issues.
+section covers the main issues. Figure 4.4 illustrates this section.
 
 ![Figure 4.4 — Licence choices when a workload moves to the cloud](../../assets/diagrams/rendered/ch04-licences.png){#fig-4-4 width="100%"}
 
@@ -487,7 +487,8 @@ Decide how to license a commercial database moving to the cloud.
 ## 4.5 Contracts with AI Model Providers {#sec-contracts-ai-model-providers}
 
 Enterprises increasingly buy access to AI models through clouds and directly from model developers.
-This section covers the contract and access questions that belong to infrastructure sourcing.
+This section covers the contract and access questions that belong to infrastructure sourcing. Figure
+4.5 illustrates this section.
 
 ![Figure 4.5 — Channels for buying model access and what to check in each](../../assets/diagrams/rendered/ch04-ai.png){#fig-4-5 width="100%"}
 
@@ -613,7 +614,7 @@ options from the migration forecast, with sensitivity to a six-month delay.
 of 10, 13 and 15 million. Unused amounts could move to the next year once, and marketplace purchases
 could count for up to a fifth of the total. The commitment would be released in part if the provider
 retired a service the retailer used or changed data location terms. Exit assistance and data export
-terms were attached as a schedule.
+terms were attached as a schedule. Figure 4.6 illustrates the example.
 
 ![Figure 4.6 — Sizing the commitment: the confident minimum, the licence check before migration, and the year-1 shortfall. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch04-commit6.png){#fig-4-6 width="100%"}
 

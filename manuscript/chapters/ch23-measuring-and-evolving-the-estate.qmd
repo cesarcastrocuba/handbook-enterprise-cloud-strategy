@@ -31,7 +31,7 @@ shortens work under human control.
 ## 23.1 Indicators for Infrastructure {#sec-indicators-infrastructure}
 
 Indicators turn strategy into numbers that leaders can follow. This section describes a balanced
-set.
+set. Figure 23.1 illustrates this section.
 
 ![Figure 23.1 — A balanced infrastructure scorecard across six dimensions](../../assets/diagrams/rendered/ch23-scorecard.png){#fig-23-1 width="100%"}
 
@@ -124,6 +124,7 @@ Decide the shape of the infrastructure scorecard.
 ## 23.2 Unit Costs and Benchmarks {#sec-unit-costs-benchmarks}
 
 Unit costs make infrastructure economics comparable. This section covers how to build and use them.
+Figure 23.2 illustrates this section.
 
 ![Figure 23.2 — From bills to unit costs: allocation through tags and drivers](../../assets/diagrams/rendered/ch23-unit.png){#fig-23-2 width="100%"}
 
@@ -213,7 +214,7 @@ Decide what to compare infrastructure costs against.
 ## 23.3 AI in Infrastructure Operations {#sec-ai-infrastructure-operations}
 
 AI tools now assist infrastructure work. This section covers where they help and the controls they
-need.
+need. Figure 23.3 illustrates this section.
 
 ![Figure 23.3 — AI assistance in infrastructure operations under human control](../../assets/diagrams/rendered/ch23-aiops.png){#fig-23-3 width="100%"}
 
@@ -303,7 +304,8 @@ Decide how far AI may act on infrastructure.
 
 ## 23.4 Reviews and Roadmap Updates {#sec-reviews-roadmap-updates}
 
-Measures are useful only if they lead to decisions. This section covers the review cycle.
+Measures are useful only if they lead to decisions. This section covers the review cycle. Figure
+23.4 illustrates this section.
 
 ![Figure 23.4 — The review cycle: quarterly scorecard, yearly strategy](../../assets/diagrams/rendered/ch23-cycle.png){#fig-23-4 width="100%"}
 
@@ -388,6 +390,7 @@ Decide how often to review infrastructure strategy.
 ## 23.5 Signals to Watch {#sec-signals-to-watch}
 
 A few external signals can change an infrastructure strategy. This section lists the ones to track.
+Figure 23.5 illustrates this section.
 
 ![Figure 23.5 — External signals that can change infrastructure strategy](../../assets/diagrams/rendered/ch23-signals.png){#fig-23-5 width="100%"}
 
@@ -501,7 +504,7 @@ year 0 baselines and year 3 values.
 **Decisions.** The committee accepted the results and set year 4 targets. It approved the yearly
 review's proposals: keep the primary provider, deepen the European provider for the sovereign
 workloads, and keep the quarterly AI capacity review. Retirements, SaaS consolidation and the ERP's
-retirement had cut the portfolio by about 29 applications.
+retirement had cut the portfolio by about 29 applications. Figure 23.6 illustrates the example.
 
 ![Figure 23.6 — Scorecard after three years: most targets met; the indicator that was misleading and its fix. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch23-score3.png){#fig-23-6 width="100%"}
 

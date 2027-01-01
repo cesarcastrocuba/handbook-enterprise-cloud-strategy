@@ -31,7 +31,7 @@ business, tracked yearly and included in the enterprise's sustainability report.
 ## 21.1 Measuring Infrastructure Emissions {#sec-measuring-infrastructure-emissions}
 
 Emissions must be measured before they can be managed. This section describes what to measure and
-how.
+how. Figure 21.1 illustrates this section.
 
 ![Figure 21.1 — Where infrastructure emissions arise and in which reporting scope](../../assets/diagrams/rendered/ch21-scopes.png){#fig-21-1 width="100%"}
 
@@ -131,7 +131,7 @@ Decide the method for cloud emissions in the footprint.
 ## 21.2 Energy and Data Centre Efficiency {#sec-energy-data-centre-efficiency}
 
 Facilities and the equipment in them use energy. This section covers efficiency for those the
-enterprise controls.
+enterprise controls. Figure 21.2 illustrates this section.
 
 ![Figure 21.2 — Sources of energy savings in facilities and estates](../../assets/diagrams/rendered/ch21-eff.png){#fig-21-2 width="100%"}
 
@@ -223,7 +223,7 @@ Decide the main lever to cut facility emissions.
 ## 21.3 Cloud Carbon and Provider Data {#sec-cloud-carbon-provider-data}
 
 Cloud emissions depend on providers' facilities and energy. This section covers how to use provider
-data.
+data. Figure 21.3 illustrates this section.
 
 ![Figure 21.3 — Cloud emissions: provider data, region choice and efficient use](../../assets/diagrams/rendered/ch21-cloudc.png){#fig-21-3 width="100%"}
 
@@ -328,7 +328,7 @@ Decide whether to place flexible workloads by grid intensity.
 ## 21.4 Hardware Lifecycle and Circularity {#sec-hardware-lifecycle-circularity}
 
 Manufacturing is a large share of hardware emissions. This section covers keeping hardware longer
-and reusing it.
+and reusing it. Figure 21.4 illustrates this section.
 
 ![Figure 21.4 — Circular hardware: longer life, reuse, refurbish, recycle](../../assets/diagrams/rendered/ch21-circ.png){#fig-21-4 width="100%"}
 
@@ -421,7 +421,7 @@ Decide the laptop refresh cycle.
 ## 21.5 Reporting and Targets {#sec-reporting-targets}
 
 Infrastructure emissions feed the enterprise's sustainability report and targets. This section
-covers both.
+covers both. Figure 21.5 illustrates this section.
 
 ![Figure 21.5 — From measurement to targets and reporting](../../assets/diagrams/rendered/ch21-rep.png){#fig-21-5 width="100%"}
 
@@ -534,7 +534,7 @@ third.
 : Levers of the retailer's technology footprint target
 
 **Decisions.** Both location-based and market-based figures were reported. AI workloads were tracked
-separately, with their own efficiency measures.
+separately, with their own efficiency measures. Figure 21.6 illustrates the example.
 
 ![Figure 21.6 — Halving emissions per order: levers and the AI growth that offset part of the gain. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch21-emis.png){#fig-21-6 width="100%"}
 
