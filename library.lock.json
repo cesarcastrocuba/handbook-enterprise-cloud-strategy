@@ -1,5 +1,5 @@
 {
-  "commit": "4e16f7122ac77c7cc2324edb62ddd1e66e12ae9b",
+  "commit": "4386990c631587c594bf7e75814a38e8593d0e6e",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "alkira": {
@@ -484,8 +484,9 @@
     },
     "juniper-mist": {
       "category": "cloud-managed-network-platforms-offered-as-a-service",
-      "licence": "proprietary service (verify brand after HPE acquisition)",
+      "licence": "proprietary service",
       "name": "Juniper Mist",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.juniper.net/us/en/products/mist-ai.html"
     },
