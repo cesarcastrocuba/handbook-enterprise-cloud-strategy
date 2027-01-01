@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; s [label="Sites: data centres,\ncolocation, cloud regions,\nstores"]; h [label="Hosts: physical servers,\nvirtual machines,\ncloud instances"]; p [label="Platforms: clusters,\ndatabases, shared\nservices"]; a [class="focal", label="Applications and\nbusiness services"]; o [label="Owners and\ncost centres"]; s -> h; h -> p; p -> a; a -> o [style=dotted];
-}

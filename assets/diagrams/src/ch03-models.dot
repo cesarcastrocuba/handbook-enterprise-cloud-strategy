@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- rankdir=TB; o [label="Owned data centre:\nenterprise owns\nand runs"]; c [label="Colocation:\nenterprise runs,\noperator hosts"]; m [label="Managed hosting:\nprovider runs\nenterprise's systems"]; p [class="focal", label="Public cloud:\nprovider owns\nand runs platform"]; o -> c; c -> m; m -> p;
+digraph G {
+ rankdir=TB;
+ o [class="titled", label="Owned data centre\nenterprise owns\nand runs it all"];
+ c [class="titled", label="Colocation\noperator hosts space and power;\nenterprise runs its equipment"];
+ m [class="titled", label="Managed services\nprovider runs the\nenterprise's systems"];
+ p [class="focal titled", label="Public cloud\nprovider owns\nand runs the platform"];
+ {rank=same; o c} {rank=same; m p} o -> c; c -> m; m -> p;
 }

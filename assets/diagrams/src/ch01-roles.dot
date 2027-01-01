@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; b [label="Executive board:\napproves appetite\nand investment"]; c [class="focal", label="CIO or CTO:\nowns the strategy"]; a [label="Chief architect and\ninfrastructure lead:\nwrite and maintain"]; da [label="Design authority:\napplies and reviews"]; t [label="Platform and\nproduct teams:\nfollow and feed back"]; b -> c; c -> a; a -> da; da -> t; t -> a [style=dotted];
+digraph G {
+ rankdir=TB;
+ b [class="titled", label="Executive board\napproves appetite and investment;\nreviews the scorecard yearly"];
+ c [class="focal titled", label="CIO or CTO\nowns the strategy; reviews\nthe scorecard quarterly"];
+ a [class="titled", label="Writers and maintainers\nchief architect, head of cloud platform,\nnetwork lead, security"];
+ da [class="titled", label="Design authority\napplies the strategy every week;\ndecides exceptions in its mandate"];
+ t [class="titled", label="Platform and product teams\nbuild the easy path;\nreport where it does not fit"];
+ b -> c; c -> a; a -> da; da -> t; t -> a [style=dotted, label=" feedback"];
 }

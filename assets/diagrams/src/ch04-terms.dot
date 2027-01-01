@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- rankdir=TB; s [label="Service: levels,\ncredits, support"]; d [label="Data: location,\naccess, processing"]; c [label="Change: notice of\nprice and service\nchanges"]; x [class="focal", label="Exit: assistance,\nexport, switching"]; a [label="Assurance: audit,\nreports, incidents"]; s -> x [style=invis]; d -> x [style=invis]; c -> x [style=invis]; a -> x [style=invis];
+digraph G {
+ rankdir=LR;
+ k [label="Contract clauses\nby the risk\nthey address"];
+ s [class="titled", label="Service\nlevels of 99.9 % to 99.99 %,\ncredits, support"];
+ d [class="titled", label="Data\nlocation, access, processing,\nsupport and backups included"];
+ c [class="titled", label="Change\nnotice of price and\nservice changes"];
+ a [class="titled", label="Assurance\naudit rights, reports,\nincident notice"];
+ x [class="focal titled", label="Exit\nassistance, data export,\nswitching"];
+ k -> s; k -> d; k -> c; k -> a; k -> x;
 }

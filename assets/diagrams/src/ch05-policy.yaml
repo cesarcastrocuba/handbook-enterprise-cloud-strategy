@@ -1,0 +1,9 @@
+type: steps
+title: A placement policy
+alt: Defaults by workload type, four tests on data and law, autonomy, licences and resilience, exceptions with reasons, owners and expiry dates, placement records in the inventory and a yearly review.
+items:
+  - {label: Defaults, text: "five, one place per workload type"}
+  - {label: Four tests, text: "data and law, autonomy, licences, resilience"}
+  - {label: Exceptions, text: "reason, owner, expiry date", highlight: true}
+  - {label: Placement records, text: in the inventory}
+  - {label: Yearly review, text: "move, optimize or keep"}

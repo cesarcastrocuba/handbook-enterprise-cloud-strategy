@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; w [label="Workload with\nlicensed software"]; b [label="Bring your own\nlicence"]; i [label="Licence included\nin the service price"]; r [class="focal", label="Re-platform to\nopen or managed\nalternative"]; w -> b; w -> i; w -> r;
+digraph G {
+ rankdir=TB;
+ w [class="titled", label="Workload with licensed software\nmetric: cores, sockets, hosts or users"];
+ b [class="titled", label="Bring your own licence\nmobility rights; often cheaper\nfor steady workloads"];
+ i [class="titled", label="Licence included\nin the price by the hour;\nwins for short or variable use"];
+ r [class="focal titled", label="Re-platform\nto an open or managed\nalternative"];
+ v [class="titled", label="Licence changes by vendors\nsubscriptions, bundles,\ncloud eligibility"];
+ w -> b; w -> i; w -> r; v -> w [style=dashed, label=" can force\n a new choice"];
 }

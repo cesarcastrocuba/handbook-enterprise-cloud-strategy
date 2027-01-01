@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- rankdir=TB; d [label="Developer's own\nAPI service"]; c [class="focal", label="Cloud catalogue\nunder existing\ncloud contract"]; o [label="Open-weight models\nrun by the enterprise"]; t [label="Terms to check:\nretention, training,\nregion, quotas"]; d -> t; c -> t; o -> t;
+digraph G {
+ rankdir=TB;
+ d [class="titled", label="Developer's own service\nunder the developer's terms"];
+ c [class="focal titled", label="Cloud catalogue\nunder the cloud agreement;\nregional processing, cloud\nidentity and network controls"];
+ o [class="titled", label="Open-weight models\nrun by the enterprise\nunder the model's licence"];
+ t [class="titled", label="Terms to check in each channel\ndata use and retention, training on\nprompts, quotas, capacity and regions"];
+ d -> t; c -> t; o -> t;
 }

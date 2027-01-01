@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- rankdir=TB; f [label="Fit: services,\nregions, skills"]; c [label="Commercial:\nprice, terms,\ncommitments"]; r [label="Risk: resilience,\nsecurity, jurisdiction"]; e [label="Exit: portability,\nexport, assistance"]; s [class="focal", label="Weighted score\nwith evidence"]; f -> s; c -> s; r -> s; e -> s;
+digraph G {
+ rankdir=LR;
+ f [class="titled", label="Fit\nservices for planned workloads,\nregions, skills"];
+ c [class="titled", label="Commercial\nprice for a representative bill,\nterms, commitments"];
+ r [class="titled", label="Risk\noutage track record, certifications,\nsecurity, jurisdiction"];
+ e [class="titled", label="Exit\nportability, data export,\nexit assistance"];
+ dd [label="Due diligence evidence:\nproofs of concept, reports,\ncontract review"];
+ s [class="focal titled", label="Weighted score\nwith evidence\nbehind each criterion"];
+ f -> s; c -> s; r -> s; e -> s; dd -> s [style=dashed, label=" backs"];
 }

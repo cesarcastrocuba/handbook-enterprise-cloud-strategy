@@ -1,0 +1,12 @@
+type: bands
+title: Infrastructure principles between strategy decisions and standards
+alt: Seven typical principles, from cloud by default to pay for what is used, each with a statement, a rationale and implications; together they turn strategy decisions into standards, and managed before self-run conflicts with exit is designed.
+across: "Each: statement, rationale, implications"
+items:
+  - {label: Cloud by default, text: placement assessment for exceptions}
+  - {label: Managed before self-run, text: "conflicts with exit is designed"}
+  - {label: Everything as code, text: manual changes are exceptions}
+  - {label: Recoverable by design, text: recovery tests in acceptance}
+  - {label: Identity first, text: no long-lived keys for people}
+  - {label: Exit is designed, text: exports and portability tests funded}
+  - {label: Pay for what is used, text: untagged resources blocked}

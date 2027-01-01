@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- rankdir=TB; n [label="Network flows"]; c [label="Configuration and\nconnection strings"]; i [label="Interviews and\nrunbooks"]; m [class="focal", label="Dependency map:\nservice to service,\nservice to platform"]; g [label="Migration groups\nand failure impact"]; n -> m; c -> m; i -> m; m -> g;
+digraph G {
+ rankdir=TB;
+ n [class="titled", label="Network flows\n30 to 90 days of records"]; c [class="titled", label="Configuration\nconnection strings"]; i [class="titled", label="Interviews\nand runbooks"];
+ m [class="focal titled", label="Dependency map\nsources checked against each other;\nservice to service and to platform"];
+ g [class="titled", label="Migration groups\nsized to fit a wave"]; f [class="titled", label="Failure impact\nwhat stops with what"];
+ n -> m; c -> m; i -> m;
+ m -> g; m -> f;
 }
