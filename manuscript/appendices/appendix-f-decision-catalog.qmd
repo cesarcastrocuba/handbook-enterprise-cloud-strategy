@@ -18,7 +18,6 @@ time on these.
 principles, sourcing posture, tiers and sovereignty levels are valid for several years. Write the
 expiry into the record.
 
-
 ## F.1 Chapter 1: Cloud and Infrastructure Strategy Foundations
 
 | Decision | Options compared | Section |
@@ -156,7 +155,7 @@ expiry into the record.
 | Decision | Options compared | Section |
 | :--- | :--- | :--- |
 | Decide the interconnect design for important services. | Two links in two locations; Two links in one location; One link with internet backup | 12.1 |
-| Decide how to connect to clouds and partners after the data centre closes. | Own hubs in colocation; Cloud exchange through a colocation provider; Network-as-a-service only | 12.2 |
+| Decide how to connect to clouds and partners after the data centre closes. | Own hubs in colocation; Cloud exchange through a colocation provider; Network-as-a-service only; Provider-managed global network | 12.2 |
 | Decide where traffic between cloud workloads is inspected. | Central firewalls in the transit hub; Distributed controls per network; Mixed: central for zones, distributed within | 12.3 |
 | Decide how to connect a second cloud with modest traffic. | Through the colocation hub; Direct cross-cloud interconnect; Internet tunnels | 12.4 |
 | Decide the target for remote user access. | Zero trust application access for all; Zero trust plus VPN for exceptions; VPN in the cloud | 12.5 |
