@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- rankdir=TB; a [label="Applications\nand agents"]; g [class="focal", label="AI platform\ngateway"]; c1 [label="Primary cloud\nmodel catalogue"]; c2 [label="Developer\nenterprise service"]; o [label="Self-hosted\nopen-weight models"]; a -> g; g -> c1; g -> c2; g -> o;
+digraph G {
+ rankdir=TB;
+ a [class="titled", label="Applications and agents"];
+ g [class="focal titled", label="AI platform gateway\npolicy, logging, routing;\nprivate endpoints"];
+ c1 [class="titled", label="Primary cloud catalogue\nmodels per region;\nquotas and throughput"];
+ c2 [class="titled", label="Developer enterprise service\negress through inspection"];
+ a -> g; g -> c1; g -> c2;
 }

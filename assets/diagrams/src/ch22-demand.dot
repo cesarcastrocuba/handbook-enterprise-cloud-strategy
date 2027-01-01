@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; t [label="Training: bursty,\nhours to weeks;\nrent clusters"]; f [label="Fine-tuning: periodic,\nhours to days;\nmanaged or short rental"]; i [class="focal", label="Inference: steady,\ngrowing, latency-\nsensitive; services\nor reserved"]; e [label="Edge inference:\nstore kit accelerators;\nfleet model updates"];
+digraph G {
+ rankdir=LR;
+ c [class="titled", label="Demand forecast\nfrom the AI portfolio;\nreviewed quarterly"];
+ t [class="titled", label="Training\nbursty; hours to weeks;\nlarge clusters"];
+ f [class="titled", label="Fine-tuning\nperiodic; hours to days"];
+ i [class="focal titled", label="Inference\nsteady, follows business;\nlatency and throughput"];
+ e [class="titled", label="Edge inference\nsmall models on site nodes;\nlimited power and cooling"];
+ c -> t; c -> f; c -> i; c -> e;
 }

@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; b [label="Bills and\ninternal costs"]; t [label="Tags and\nallocation rules"]; s [label="Costs per\nservice"]; u [class="focal", label="Unit cost:\nper order, store"]; k [label="Benchmarks\nand trends"]; b -> t; t -> s; s -> u; u -> k [style=dotted];
-}

@@ -1,0 +1,8 @@
+type: steps
+title: AI assistance in infrastructure operations under human control
+alt: Assistants summarize incidents and draft runbooks, a read-only agent runs diagnostics on alerts, and from year 3 an agent takes six approved actions in shared clusters; every change goes through the normal pipelines and approvals and AI actions are logged.
+items:
+  - {label: Assistant, text: "summarizes incidents, drafts runbooks"}
+  - {label: Read-only agent, text: "diagnostics on alerts, from year 2"}
+  - {label: Agent with limits, text: "six approved actions, year 3", highlight: true}
+  - {label: Normal change process, text: "same pipelines and approvals; AI actions logged"}
