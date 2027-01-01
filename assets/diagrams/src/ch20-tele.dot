@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- rankdir=TB; a [label="Standard agents\nor collectors"]; f [class="focal", label="Open formats:\nmetrics, logs,\ntraces"]; t [label="Common tools:\nmonitoring, security,\ninventory"]; a -> f; f -> t;
+digraph G {
+ rankdir=TB;
+ a [class="titled", label="Standard agents\nsecurity, monitoring, configuration,\nbackup; in base images"];
+ g [class="titled", label="Mandatory tags\napplication, owner, tier,\ndata classification"];
+ f [class="focal titled", label="Open telemetry formats\nmetrics, logs, traces;\ncommon names and attributes"];
+ t [class="titled", label="Common tools\nmonitoring, security, inventory;\nchange tools without re-instrumenting"];
+ a -> f; g -> f [style=dashed]; f -> t;
 }

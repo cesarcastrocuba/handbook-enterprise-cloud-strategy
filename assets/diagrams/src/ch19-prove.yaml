@@ -1,0 +1,8 @@
+type: steps
+title: Resilience tests from components to the whole enterprise
+alt: Component tests such as zone failover and restore quarterly, service tests such as a yearly regional failover of each tier 1 service, isolated recovery exercises yearly and a yearly enterprise exercise with business teams; the retailer's first regional failover of the order platform took 5 hours 40 minutes against a 4-hour target.
+items:
+  - {label: Component tests, text: "zone failover; restore quarterly"}
+  - {label: Service tests, text: "regional failover yearly; first: 5 h 40 min against 4 h"}
+  - {label: Isolated recovery exercise, text: yearly, highlight: true}
+  - {label: Enterprise exercise, text: "yearly, with business teams"}

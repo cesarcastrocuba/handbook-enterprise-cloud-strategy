@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- rankdir=TB; b [label="Important business\nservices and\nimpact tolerances"]; t [class="focal", label="Resilience tiers\nwith targets"]; d [label="Standard designs\nper tier"]; s [label="Shared dependencies\nat highest tier served"]; b -> t; t -> d; t -> s;
+digraph G {
+ rankdir=TB;
+ b [class="titled", label="Important business services\nimpact tolerances 2 to 72 hours,\nsuch as 2 hours for store sales"];
+ t [class="focal titled", label="Resilience tiers\ntier 1: second region within hours;\ntier 2: within a day; tier 3: restore"];
+ d [class="titled", label="Standard designs per tier\ntemplates in landing zones\nand platforms"];
+ s [class="titled", label="Tier 0 shared dependencies\nidentity, transit hubs, DNS,\nkey management; recovered first"];
+ b -> t; t -> d; t -> s;
 }

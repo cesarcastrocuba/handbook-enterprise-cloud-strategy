@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; i [label="Inventory:\nage, support dates"]; p [label="Placement plan:\nwhat stays"]; r [class="focal", label="Refresh plan:\nreplace, extend,\nretire"]; b [label="Budget by year"]; i -> r; p -> r; r -> b;
+digraph G {
+ rankdir=TB;
+ i [class="titled", label="Inventory\nage and support dates"];
+ p [class="titled", label="Placement plan\nwhat stays"];
+ c [class="titled", label="Refresh cycles\nservers 5-7 years,\nnetwork 7-10 years"];
+ r [class="focal titled", label="Refresh plan\nbuy only for what stays;\nextend safely or retire"];
+ b [label="Budget by year"];
+ i -> r; p -> r; c -> r; r -> b;
 }

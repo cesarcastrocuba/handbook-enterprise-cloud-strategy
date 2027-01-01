@@ -1,0 +1,8 @@
+type: steps
+title: A base image pipeline
+alt: One or two Linux distributions and one Windows Server family, images hardened, scanned and signed with agents included, published to a registry, rebuilt weekly and on critical patches and redeployed within 14 days; the retailer started with 17 server and 41 container base images.
+items:
+  - {label: Approved operating systems, text: "one or two Linux, one Windows Server family"}
+  - {label: Image pipeline, text: "harden, add agents, scan, sign", highlight: true}
+  - {label: Registry, text: approved images only}
+  - {label: Rebuild and redeploy, text: "weekly; redeploy within 14 days"}

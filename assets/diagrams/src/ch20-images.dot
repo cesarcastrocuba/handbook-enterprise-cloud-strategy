@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; s [label="Approved OS\nand versions"]; b [class="focal", label="Image pipeline:\nharden, scan, sign"]; r [label="Registry of\napproved images"]; w [label="Workloads redeploy\nwithin days"]; s -> b; b -> r; r -> w;
-}

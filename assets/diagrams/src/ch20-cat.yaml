@@ -1,0 +1,9 @@
+type: steps
+title: Lifecycle states in the standards catalogue
+alt: A product version moves from emerging, in trial only, to preferred, the default for new work, then allowed with a reason, contained with no new use and retired by a date.
+items:
+  - {label: Emerging, text: trial only}
+  - {label: Preferred, text: default for new work, highlight: true}
+  - {label: Allowed, text: with a reason}
+  - {label: Contained, text: no new use}
+  - {label: Retired, text: removed by a date}

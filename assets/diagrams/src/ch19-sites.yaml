@@ -1,0 +1,9 @@
+type: bands
+title: Continuity layers for sites
+alt: Diverse links and two hubs, local backup power, offline modes for tills and handhelds and warehouse management, and manual procedures with communication independent of affected systems keep sites working.
+across: "Incident command and communication"
+items:
+  - {label: Network, text: "diverse links, two hubs, interconnects in pairs"}
+  - {label: Power and spares, text: "local backup power, courier replacement"}
+  - {label: Offline applications, text: "tills, handhelds, warehouse management for hours"}
+  - {label: Manual procedures, text: "printed card and handhelds", highlight: true}
