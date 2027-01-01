@@ -283,7 +283,7 @@ network, where clean copies are kept and services can be rebuilt.
 
 **What it includes.** A separate cloud organization or account set. Independent identity and
 break-glass access. One-way data transfer from production. A clean room for scanning and restoring.
-Rebuild from code. The *Security Architecture Handbook*, Section 21.2 ({SEC:21}), describes vaults
+Rebuild from code. The *Security Architecture Handbook*, {SEC:21.2}, describes vaults
 and clean rooms.
 
 **Why it is needed.** Restoring into compromised infrastructure re-infects it. An isolated

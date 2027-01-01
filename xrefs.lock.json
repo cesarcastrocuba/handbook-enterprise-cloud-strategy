@@ -174,6 +174,11 @@
       "title": "4. Model Selection and Sourcing",
       "url": "https://cesarcastrocuba.github.io/handbook-ai-systems-architecture/manuscript/chapters/ch04-model-selection-and-sourcing.html#sec-model-selection-sourcing"
     },
+    "AIS:4.4": {
+      "number": "4.4",
+      "title": "4.4 Hosted, Self-Hosted and Edge Models",
+      "url": "https://cesarcastrocuba.github.io/handbook-ai-systems-architecture/manuscript/chapters/ch04-model-selection-and-sourcing.html#sec-hosted-self-hosted-edge"
+    },
     "DA:10": {
       "number": "10",
       "title": "10. Distributed Data Systems",
@@ -279,6 +284,16 @@
       "title": "11. Network Security Architecture",
       "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch11-network-security-architecture.html#sec-network-security-architecture"
     },
+    "SEC:11.1": {
+      "number": "11.1",
+      "title": "11.1 Segmentation and Microsegmentation",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch11-network-security-architecture.html#sec-segmentation"
+    },
+    "SEC:11.4": {
+      "number": "11.4",
+      "title": "11.4 DNS, Email and Domain Security",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch11-network-security-architecture.html#sec-dns-email-domain"
+    },
     "SEC:11.6": {
       "number": "11.6",
       "title": "11.6 Worked Example \u2014 Segmenting the Cardholder Data Environment",
@@ -308,6 +323,11 @@
       "number": "21",
       "title": "21. Cyber Resilience Architecture",
       "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch21-cyber-resilience-architecture.html#sec-cyber-resilience-architecture"
+    },
+    "SEC:21.2": {
+      "number": "21.2",
+      "title": "21.2 Cyber Recovery: Immutable Backups, Vaults and Clean Rooms",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch21-cyber-resilience-architecture.html#sec-cyber-recovery"
     },
     "SEC:22": {
       "number": "22",

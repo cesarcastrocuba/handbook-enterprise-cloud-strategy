@@ -254,7 +254,7 @@ partners can find its services.
 
 **What it includes.** Authoritative DNS hosted by resilient providers. Domain registrations with
 registrars under enterprise control. Security extensions to sign zones. Monitoring of records and
-expiry. Consolidation of domains and registrars. The *Security Architecture Handbook*, Section 11.4 ({SEC:11}), covers DNS and domain security.
+expiry. Consolidation of domains and registrars. The *Security Architecture Handbook*, {SEC:11.4}, covers DNS and domain security.
 
 **Why it is needed.** A lapsed domain or hijacked DNS record can take a web shop offline or redirect
 customers. Consolidated, monitored domains reduce the risk.
@@ -375,7 +375,7 @@ include.
 
 **What it includes.** The enterprise's zones, such as payment, store devices, staff, guest,
 management and building systems. Rules between zones. Mapping of zones to segments in each design.
-The *Security Architecture Handbook*, Section 11.1 ({SEC:11}), sets the zones; this standard maps
+The *Security Architecture Handbook*, {SEC:11.1}, sets the zones; this standard maps
 them to network designs.
 
 **Why it is needed.** Segmentation is only as good as its most inconsistent site. Standards make the
