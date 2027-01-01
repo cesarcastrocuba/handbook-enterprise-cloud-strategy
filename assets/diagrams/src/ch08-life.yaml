@@ -1,0 +1,9 @@
+type: steps
+title: Lifecycle of an edge kit version
+alt: A kit version is piloted, rolled out in rings, supported and updated, refreshed or extended by site group and finally retired with its data wiped.
+items:
+  - {label: Pilot, text: lab and pilot sites}
+  - {label: Rollout, text: rings and waves}
+  - {label: Support and updates, text: "remote support, spare pools by region", highlight: true}
+  - {label: Refresh or extend, text: "by kit version and site group, with refurbishments"}
+  - {label: Retire and wipe, text: secure disposal}

@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; m [label="Mainframe or\nlarge legacy"]; k [label="Keep and\nintegrate"]; h [label="Rehost on\nemulation"]; c [class="focal", label="Convert code\nor rebuild\nin stages"]; r [label="Replace with\na package"]; m -> k; m -> h; m -> c; m -> r;
+digraph G {
+ rankdir=LR;
+ m [class="titled", label="Mainframe or large legacy platform\nproprietary hardware or operating system"];
+ k [class="titled", label="Keep and integrate\nin colocation or a managed\nfacility, with interfaces"];
+ h [class="titled", label="Rehost on emulation\nlegacy code on\nstandard servers"];
+ c [class="focal titled", label="Convert or rebuild in stages\nautomated conversion, strangler\npattern, often several years"];
+ r [class="titled", label="Replace with a package\na business programme\nwith its own sponsor"];
+ m -> k; m -> h; m -> c; m -> r;
 }

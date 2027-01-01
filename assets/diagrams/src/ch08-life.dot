@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=LR; p [label="Pilot"]; r [label="Rollout"]; s [class="focal", label="Support and\nupdates"]; e [label="Refresh or\nextend"]; x [label="Retire and\nwipe"]; p -> r; r -> s; s -> e; e -> x;
-}

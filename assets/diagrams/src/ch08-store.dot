@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; w [label="WAN and\ninternet links"]; n [label="Site network:\nswitches, Wi-Fi,\nsegments"]; s [class="focal", label="Edge node or\nsmall cluster"]; d [label="Tills, handhelds,\nprinters, cameras"]; p [label="Power: UPS,\nenvironment"]; w -> n; n -> s; n -> d; p -> s [style=dotted];
+digraph G {
+ rankdir=TB;
+ w [class="titled", label="WAN and internet links\n(Chapter 11)"];
+ n [class="titled", label="Site network\nswitches, wireless access points"];
+ s [class="focal titled", label="Site compute\none node, or two or three\nin large sites"];
+ d [class="titled", label="Devices\ntills and payment terminals,\nhandhelds, printers, cameras"];
+ p [class="titled", label="Power and environment\nUPS"];
+ w -> n; n -> s; n -> d; p -> s [style=dotted];
 }

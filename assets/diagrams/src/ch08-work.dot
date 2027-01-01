@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- rankdir=TB; o [label="Office staff:\nlaptops"]; s [label="Store staff:\nshared devices,\nhandhelds"]; p [label="Partners and\ncontractors:\nvirtual desktops"]; m [class="focal", label="One endpoint\nmanagement and\nidentity"]; o -> m; s -> m; p -> m;
+digraph G {
+ rankdir=LR;
+ o [class="titled", label="Office staff\npersonal laptops"];
+ s [class="titled", label="Store and warehouse staff\nshared devices, handhelds"];
+ e [class="titled", label="Engineers\npowerful machines"];
+ p [class="titled", label="Contractors and partners\nvirtual desktops,\nlimited access"];
+ x [class="titled", label="Executives\nmobile needs"];
+ m [class="focal titled", label="One endpoint management and identity\nenrolment at purchase, central updates,\nstandard devices per group"];
+ o -> m; s -> m; e -> m; p -> m; x -> m;
 }

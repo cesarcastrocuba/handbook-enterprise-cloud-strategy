@@ -1,0 +1,8 @@
+type: steps
+title: Migration measures from activity to outcome
+alt: Throughput per step, quality after cut-over, the decommissioning rate and cost and value against the business case.
+items:
+  - {label: Throughput, text: "assessed, migrated, cut over per wave"}
+  - {label: Quality, text: "incidents in the 30 days after cut-over, rollbacks"}
+  - {label: Decommissioning rate, text: servers switched off per wave, highlight: true}
+  - {label: Cost and value, text: against the business case}
