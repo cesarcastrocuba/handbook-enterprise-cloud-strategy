@@ -1,5 +1,5 @@
 {
-  "commit": "9468ad211aaad7e2451ce6bd080dac7d683b9a6b",
+  "commit": "fd911f1a4bb70dacec256aa273a727f87be564e1",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "alkira": {
@@ -244,6 +244,7 @@
       "category": "security-service-edge-and-sase-platforms",
       "licence": "proprietary service",
       "name": "Cloudflare One",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.cloudflare.com/zero-trust/"
     },
@@ -593,6 +594,7 @@
       "category": "security-service-edge-and-sase-platforms",
       "licence": "proprietary service",
       "name": "Netskope One",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.netskope.com/netskope-one"
     },
@@ -879,6 +881,7 @@
       "category": "security-service-edge-and-sase-platforms",
       "licence": "proprietary service",
       "name": "Zscaler Zero Trust Exchange",
+      "reviewed": "2026-12-31",
       "status": "active",
       "url": "https://www.zscaler.com/products-and-solutions/zero-trust-exchange-zte"
     }
@@ -929,6 +932,7 @@
       ],
       "citation": "Cloud Security Alliance. *Cloud Controls Matrix (CCM)* and *Consensus Assessments Initiative Questionnaire (CAIQ)*.",
       "kind": "web",
+      "reviewed": "2026-12-31",
       "title": "Cloud Controls Matrix (CCM)"
     },
     "en-50600": {
@@ -943,9 +947,10 @@
         "Corporate Sustainability Reporting Directive",
         "CSRD"
       ],
-      "citation": "Directive (EU) 2022/2464 of the European Parliament and of the Council of 14 December 2022 as regards corporate sustainability reporting (CSRD).",
+      "citation": "Directive (EU) 2022/2464 of the European Parliament and of the Council of 14 December 2022 as regards corporate sustainability reporting (CSRD), as amended by the Omnibus I Directive published on 26 February 2026.",
       "kind": "law",
       "label": "Directive (EU) 2022/2464",
+      "reviewed": "2027-01-01",
       "url": "https://eur-lex.europa.eu/eli/dir/2022/2464/oj",
       "year": 2022
     },
@@ -957,6 +962,7 @@
       "citation": "Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the Union (NIS2).",
       "kind": "law",
       "label": "Directive (EU) 2022/2555",
+      "reviewed": "2026-12-31",
       "url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj",
       "year": 2022
     },
@@ -977,6 +983,7 @@
       "citation": "Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.",
       "kind": "law",
       "label": "Regulation (EU) 2016/679",
+      "reviewed": "2026-12-31",
       "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
       "year": 2016
     },
@@ -988,6 +995,7 @@
       "citation": "Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA).",
       "kind": "law",
       "label": "Regulation (EU) 2022/2554",
+      "reviewed": "2026-10-19",
       "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
       "year": 2022
     },
@@ -998,6 +1006,7 @@
       "citation": "Regulation (EU) 2023/2854. *Data Act*. 2023.",
       "kind": "law",
       "label": "Regulation (EU) 2023/2854",
+      "reviewed": "2026-12-31",
       "title": "Data Act",
       "url": "https://eur-lex.europa.eu/eli/reg/2023/2854/oj",
       "year": 2023
@@ -1006,6 +1015,7 @@
       "citation": "Commission Delegated Regulation (EU) 2024/1364 of 14 March 2024 on the first phase of the establishment of a common Union rating scheme for data centres.",
       "kind": "law",
       "label": "Delegated Regulation (EU) 2024/1364",
+      "reviewed": "2027-01-01",
       "url": "https://eur-lex.europa.eu/eli/reg_del/2024/1364/oj",
       "year": 2024
     },
@@ -1018,6 +1028,7 @@
       "citation": "Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI).",
       "kind": "law",
       "label": "AI Act",
+      "reviewed": "2027-01-01",
       "status": "current",
       "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
       "year": 2026
@@ -1060,6 +1071,7 @@
       "citation": "Sotos, M. *GHG Protocol Scope 2 Guidance*. World Resources Institute, 2015.",
       "kind": "standard",
       "label": "GHG Protocol Scope 2 Guidance",
+      "reviewed": "2027-01-01",
       "title": "GHG Protocol Scope 2 Guidance",
       "url": "https://ghgprotocol.org/scope-2-guidance",
       "year": 2015
@@ -1078,10 +1090,11 @@
       "aliases": [
         "ISO 22301"
       ],
-      "citation": "ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*.",
+      "citation": "ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*, with Amendment 1:2024 (climate action changes).",
       "edition": "2019",
       "kind": "standard",
       "label": "ISO 22301:2019",
+      "reviewed": "2027-01-01",
       "title": "Security and Resilience — Business Continuity Management Systems — Requirements",
       "url": "https://www.iso.org/standard/22301",
       "year": 2019
@@ -1090,17 +1103,19 @@
       "aliases": [
         "ISO/IEC 19086-1"
       ],
-      "citation": "ISO/IEC 19086-1:2016. *Information Technology — Cloud Computing — Service Level Agreement (SLA) Framework — Part 1: Overview and Concepts*.",
+      "citation": "ISO/IEC 19086-1:2016. *Information Technology — Cloud Computing — Service Level Agreement (SLA) Framework — Part 1: Overview and Concepts*, with Amendment 1:2025.",
       "kind": "standard",
       "label": "ISO/IEC 19086-1:2016",
+      "reviewed": "2027-01-01",
       "title": "Information Technology — Cloud Computing — Service Level Agreement (SLA) Framework — Part 1: Overview and Concepts",
       "url": "https://www.iso.org/standard/67545.html",
       "year": 2016
     },
     "iso-iec-19770-1": {
-      "citation": "ISO/IEC 19770-1:2017. *Information Technology — IT Asset Management — Part 1: IT Asset Management Systems — Requirements*.",
+      "citation": "ISO/IEC 19770-1:2017. *Information Technology — IT Asset Management — Part 1: IT Asset Management Systems — Requirements*, with Amendment 1:2024 (climate action changes).",
       "kind": "standard",
       "label": "ISO/IEC 19770-1:2017",
+      "reviewed": "2027-01-01",
       "title": "Information Technology — IT Asset Management — Part 1: IT Asset Management Systems — Requirements",
       "url": "https://www.iso.org/standard/68531.html",
       "year": 2017
@@ -1128,8 +1143,9 @@
       "citation": "ISO/IEC 22123-1:2023. *Information Technology — Cloud Computing — Part 1: Vocabulary*.",
       "kind": "standard",
       "label": "ISO/IEC 22123-1:2023",
+      "reviewed": "2027-01-01",
       "title": "Information Technology — Cloud Computing — Part 1: Vocabulary",
-      "url": "https://www.iso.org/standard/80351.html",
+      "url": "https://www.iso.org/standard/82758.html",
       "year": 2023
     },
     "iso-iec-27001": {
@@ -1140,22 +1156,31 @@
       "edition": "2022",
       "kind": "standard",
       "label": "ISO/IEC 27001:2022",
+      "reviewed": "2027-01-01",
       "title": "Information Security, Cybersecurity and Privacy Protection — Information Security Management Systems — Requirements",
       "url": "https://www.iso.org/standard/27001",
       "year": 2022
     },
     "iso-iec-27017": {
+      "aliases": [
+        "ISO/IEC 27017"
+      ],
       "citation": "ISO/IEC 27017:2026. *Information Security, Cybersecurity and Privacy Protection — Information Security Controls Based on ISO/IEC 27002 for Cloud Services*.",
       "kind": "standard",
       "label": "ISO/IEC 27017:2026",
+      "reviewed": "2027-01-01",
       "title": "Information Security, Cybersecurity and Privacy Protection — Information Security Controls Based on ISO/IEC 27002 for Cloud Services",
       "url": "https://www.iso.org/standard/27017",
       "year": 2026
     },
     "iso-iec-27018": {
+      "aliases": [
+        "ISO/IEC 27018"
+      ],
       "citation": "ISO/IEC 27018:2025. *Information Security, Cybersecurity and Privacy Protection — Code of Practice for Protection of PII in Public Clouds Acting as PII Processors*.",
       "kind": "standard",
       "label": "ISO/IEC 27018:2025",
+      "reviewed": "2027-01-01",
       "title": "Information Security, Cybersecurity and Privacy Protection — Code of Practice for Protection of PII in Public Clouds Acting as PII Processors",
       "url": "https://www.iso.org/standard/27018",
       "year": 2025
@@ -1167,18 +1192,20 @@
       "citation": "ISO/IEC 27036 series. *Cybersecurity — Supplier Relationships*.",
       "kind": "standard",
       "label": "ISO/IEC 27036 series",
+      "reviewed": "2026-12-31",
       "title": "Cybersecurity — Supplier Relationships"
     },
-    "iso-iec-30134-2": {
+    "iso-iec-30134-2-2026": {
       "aliases": [
         "ISO/IEC 30134-2"
       ],
-      "citation": "ISO/IEC 30134-2:2016. *Information Technology — Data Centres — Key Performance Indicators — Part 2: Power Usage Effectiveness (PUE)*.",
+      "citation": "ISO/IEC 30134-2:2026. *Information Technology — Data Centres Key Performance Indicators — Part 2: Power Usage Effectiveness (PUE)*.",
       "kind": "standard",
-      "label": "ISO/IEC 30134-2:2016",
-      "title": "Information Technology — Data Centres — Key Performance Indicators — Part 2: Power Usage Effectiveness (PUE)",
-      "url": "https://www.iso.org/standard/63451.html",
-      "year": 2016
+      "label": "ISO/IEC 30134-2:2026",
+      "reviewed": "2027-01-01",
+      "title": "Information Technology — Data Centres Key Performance Indicators — Part 2: Power Usage Effectiveness (PUE)",
+      "url": "https://www.iso.org/standard/30134-2",
+      "year": 2026
     },
     "microsoft-cloud-adoption-framework": {
       "aliases": [
@@ -1194,6 +1221,7 @@
       "citation": "Mell, P. and Grance, T. *The NIST Definition of Cloud Computing*. NIST SP 800-145, September 2011.",
       "kind": "standard",
       "label": "NIST SP 800-145",
+      "reviewed": "2027-01-01",
       "title": "The NIST Definition of Cloud Computing",
       "url": "https://csrc.nist.gov/pubs/sp/800/145/final",
       "year": 2011
@@ -1202,14 +1230,16 @@
       "citation": "Rose, S., Borchert, O., Mitchell, S. and Connelly, S. *Zero Trust Architecture*. NIST Special Publication 800-207. National Institute of Standards and Technology, 2020.",
       "kind": "standard",
       "label": "NIST SP 800-207",
+      "reviewed": "2027-01-01",
       "title": "Zero Trust Architecture",
       "url": "https://doi.org/10.6028/NIST.SP.800-207",
       "year": 2020
     },
     "nist-sp-800-215": {
-      "citation": "Chandramouli, R. and Butcher, Z. *Guide to a Secure Enterprise Network Landscape*. NIST Special Publication 800-215. National Institute of Standards and Technology, 2022.",
+      "citation": "Chandramouli, R. *Guide to a Secure Enterprise Network Landscape*. NIST Special Publication 800-215. National Institute of Standards and Technology, 2022.",
       "kind": "standard",
       "label": "NIST SP 800-215",
+      "reviewed": "2027-01-01",
       "title": "Guide to a Secure Enterprise Network Landscape",
       "url": "https://doi.org/10.6028/NIST.SP.800-215",
       "year": 2022
@@ -1228,6 +1258,7 @@
       "citation": "Rekhter, Y. et al. *Address Allocation for Private Internets*. RFC 1918. IETF, 1996.",
       "kind": "standard",
       "label": "RFC 1918",
+      "reviewed": "2027-01-01",
       "title": "Address Allocation for Private Internets",
       "url": "https://www.rfc-editor.org/rfc/rfc1918",
       "year": 1918
@@ -1236,6 +1267,7 @@
       "citation": "Weil, J. et al. *IANA-Reserved IPv4 Prefix for Shared Address Space*. RFC 6598. IETF, 2012.",
       "kind": "standard",
       "label": "RFC 6598",
+      "reviewed": "2027-01-01",
       "title": "IANA-Reserved IPv4 Prefix for Shared Address Space",
       "url": "https://www.rfc-editor.org/rfc/rfc6598",
       "year": 2012
@@ -1244,6 +1276,7 @@
       "citation": "Deering, S. and Hinden, R. *Internet Protocol, Version 6 (IPv6) Specification*. RFC 8200. IETF, 2017.",
       "kind": "standard",
       "label": "RFC 8200",
+      "reviewed": "2027-01-01",
       "title": "Internet Protocol, Version 6 (IPv6) Specification",
       "url": "https://www.rfc-editor.org/rfc/rfc8200",
       "year": 2017
@@ -1681,6 +1714,7 @@
         "SEC": "Trust between identity providers and applications so that users authenticate once and present assertions or tokens elsewhere."
       },
       "definition": "Signing in to a service with the enterprise identity, without separate user accounts in that service.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:16.3.1",
       "term": "Federation"
     },
@@ -1791,6 +1825,7 @@
         "SEC": "The maximum tolerable disruption to an important business service, expressed as time or volume."
       },
       "definition": "The maximum disruption that an important business service can bear, set by the business.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:19.1.1",
       "term": "Impact tolerance"
     },
@@ -1874,6 +1909,7 @@
         "SEC": "The pre-configured cloud foundation of accounts, networks, identity, logging and guardrails into which workloads are deployed."
       },
       "definition": "A pre-configured cloud environment with the structure, identity, network, logging, security and policies that workloads need.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:16.1.1",
       "term": "Landing zone"
     },
@@ -1945,6 +1981,7 @@
         "SEC": "The smallest set of services, data and people the organization needs to keep operating after a severe attack."
       },
       "definition": "The smallest set of services and infrastructure the enterprise needs to keep trading after a destructive attack.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:19.3.4",
       "term": "Minimum viable company"
     },
@@ -2083,6 +2120,7 @@
         "SSD": "Expressing rules as code that engines evaluate automatically, with tests and versioning."
       },
       "definition": "Guardrails written as versioned code, tested and deployed through pipelines.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:16.4.4",
       "term": "Policy as code"
     },
@@ -2315,6 +2353,7 @@
         "SEC": "Secure access service edge: networking and security services delivered together from the cloud."
       },
       "definition": "Secure access service edge: wide-area connectivity and security services delivered together from the cloud; its security part is the security service edge.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:11.4.1",
       "term": "SASE"
     },
@@ -2369,6 +2408,7 @@
       },
       "definition": "Security service edge",
       "full_name": "Security service edge",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:11.4.1",
       "term": "SSE"
     },
@@ -2502,6 +2542,7 @@
         "SSD": "An identity bound to a running workload, used to call APIs and cloud services without stored keys."
       },
       "definition": "An identity given to an application or automation so that it can authenticate to services without stored secrets.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:16.3.4",
       "term": "Workload identity"
     },
@@ -2541,6 +2582,7 @@
       },
       "definition": "Zero trust network access",
       "full_name": "Zero trust network access",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:11.4.3",
       "term": "ZTNA"
     }

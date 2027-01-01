@@ -186,7 +186,7 @@ sources.
 **Purpose.** They track efficiency and support reporting obligations.
 
 **What it includes.** Power usage effectiveness, defined in [ISO/IEC
-30134-2]{source=iso-iec-30134-2}: total facility energy divided by IT equipment energy. Water usage
+30134-2]{source=iso-iec-30134-2-2026}: total facility energy divided by IT equipment energy. Water usage
 effectiveness. Renewable energy factor. Energy reuse factor, such as heat sent to district heating.
 Metrics measured continuously, not estimated once.
 
@@ -616,7 +616,7 @@ services in the first month of any future exit.
   Infrastructures*.
 - [ANSI/TIA-942-C]{source=ansi-tia-942}, *Telecommunications Infrastructure Standard for Data
   Centers*.
-- [ISO/IEC 30134-2]{source=iso-iec-30134-2}, *Data Centres — Key Performance Indicators — Part 2:
+- [ISO/IEC 30134-2]{source=iso-iec-30134-2-2026}, *Data Centres — Key Performance Indicators — Part 2:
   Power Usage Effectiveness (PUE)*.
 - [Energy Efficiency Directive]{source=eu-directive-2023-1791}, Article 12 on data centres, and
   [Delegated Regulation (EU) 2024/1364]{source=eu-regulation-2024-1364} on the rating scheme.

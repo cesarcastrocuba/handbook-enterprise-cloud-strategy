@@ -16,7 +16,7 @@ the next edition. The full citations are in the References.
 | [ISO/IEC 27018:2025]{source=iso-iec-27018} | Information Security, Cybersecurity and Privacy Protection — Code of Practice for Protection of PII in Public Clouds Acting as PII Processors | 3 |
 | [EN 50600]{source=en-50600} | Information Technology — Data Centre Facilities and Infrastructures | 6 |
 | [ANSI/TIA-942-C]{source=ansi-tia-942} | Telecommunications Infrastructure Standard for Data Centers | 6 |
-| [ISO/IEC 30134-2:2016]{source=iso-iec-30134-2} | Information Technology — Data Centres — Key Performance Indicators — Part 2: Power Usage Effectiveness (PUE) | 6, 21 |
+| [ISO/IEC 30134-2:2026]{source=iso-iec-30134-2-2026} | Information Technology — Data Centres Key Performance Indicators — Part 2: Power Usage Effectiveness (PUE) | 6, 21 |
 
 : Cloud Computing and Data Centres cited in this book
 

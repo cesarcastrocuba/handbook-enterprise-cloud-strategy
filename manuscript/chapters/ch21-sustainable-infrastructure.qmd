@@ -155,7 +155,7 @@ measured as power usage effectiveness.
 
 **Purpose.** It shows overhead from cooling and power distribution.
 
-**What it includes.** Measurement under [ISO/IEC 30134-2]{source=iso-iec-30134-2}. Containment,
+**What it includes.** Measurement under [ISO/IEC 30134-2]{source=iso-iec-30134-2-2026}. Containment,
 warmer set points, free cooling. Efficient power equipment. Reporting under the [Energy Efficiency
 Directive]{source=eu-directive-2023-1791} for larger facilities (Chapter 6).
 
@@ -586,4 +586,4 @@ fell by about 30 % after the data centre exit alone, in line with earlier estima
 - [GHG Protocol Corporate Standard]{source=ghg-protocol-corporate-standard} and [Scope 2
   Guidance]{source=ghg-protocol-scope-2-guidance}.
 - [ISO/IEC 21031:2024]{source=iso-iec-21031}, *Software Carbon Intensity (SCI) Specification*.
-- [ISO/IEC 30134-2]{source=iso-iec-30134-2}, *Power Usage Effectiveness (PUE)*.
+- [ISO/IEC 30134-2]{source=iso-iec-30134-2-2026}, *Power Usage Effectiveness (PUE)*.

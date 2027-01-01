@@ -22,9 +22,9 @@ handbooks, with their sites and licences.
   (NIS2).
 - Google Cloud. *Google Cloud Adoption Framework*. Consulted December 2026.
 - ISO/IEC 19086-1:2016. *Information Technology — Cloud Computing — Service Level Agreement (SLA)
-  Framework — Part 1: Overview and Concepts*.
+  Framework — Part 1: Overview and Concepts*, with Amendment 1:2025.
 - ISO/IEC 19770-1:2017. *Information Technology — IT Asset Management — Part 1: IT Asset Management
-  Systems — Requirements*.
+  Systems — Requirements*, with Amendment 1:2024 (climate action changes).
 - ISO/IEC 22123-1:2023. *Information Technology — Cloud Computing — Part 1: Vocabulary*.
 - ISO/IEC 27001:2022. *Information Security, Cybersecurity and Privacy Protection — Information
   Security Management Systems — Requirements*.
@@ -52,9 +52,10 @@ handbooks, with their sites and licences.
   establishment of a common Union rating scheme for data centres.
 - Directive (EU) 2023/1791 of the European Parliament and of the Council of 13 September 2023 on
   energy efficiency (Energy Efficiency Directive).
-- ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*.
-- ISO/IEC 30134-2:2016. *Information Technology — Data Centres — Key Performance Indicators — Part
-  2: Power Usage Effectiveness (PUE)*.
+- ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*,
+  with Amendment 1:2024 (climate action changes).
+- ISO/IEC 30134-2:2026. *Information Technology — Data Centres Key Performance Indicators — Part 2:
+  Power Usage Effectiveness (PUE)*.
 - Telecommunications Industry Association. ANSI/TIA-942-C, *Telecommunications Infrastructure
   Standard for Data Centers*. 2024.
 
@@ -63,8 +64,8 @@ handbooks, with their sites and licences.
 ## Enterprise Networks
 
 <!-- library:references enterprise-networks -->
-- Chandramouli, R. and Butcher, Z. *Guide to a Secure Enterprise Network Landscape*. NIST Special
-  Publication 800-215. National Institute of Standards and Technology, 2022.
+- Chandramouli, R. *Guide to a Secure Enterprise Network Landscape*. NIST Special Publication
+  800-215. National Institute of Standards and Technology, 2022.
 - Deering, S. and Hinden, R. *Internet Protocol, Version 6 (IPv6) Specification*. RFC 8200. IETF,
   2017.
 - Rekhter, Y. et al. *Address Allocation for Private Internets*. RFC 1918. IETF, 1996.
@@ -90,7 +91,8 @@ handbooks, with their sites and licences.
 
 <!-- library:references standards-value-and-evolution -->
 - Directive (EU) 2022/2464 of the European Parliament and of the Council of 14 December 2022 as
-  regards corporate sustainability reporting (CSRD).
+  regards corporate sustainability reporting (CSRD), as amended by the Omnibus I Directive published
+  on 26 February 2026.
 - ISO/IEC 21031:2024. *Information Technology — Software Carbon Intensity (SCI) Specification*.
 - OpenTelemetry Authors. *OpenTelemetry Specification*. Cloud Native Computing Foundation.
 - Sotos, M. *GHG Protocol Scope 2 Guidance*. World Resources Institute, 2015.
