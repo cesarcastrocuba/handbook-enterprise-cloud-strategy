@@ -569,6 +569,8 @@ core system.
 | Store and warehouse systems | 12 | Edge for till, stock and scanning; 5 move to cloud | Autonomy test decided |
 | Internal and supporting | 55 | 18 SaaS, 29 public cloud, 8 retired | Retirements found in discovery |
 
+: The retailer's placement of about 150 applications
+
 **Decisions.** Retirement and SaaS removed 35 applications from the hosting plan. The ERP and two
 warehouse systems tied to it went to colocation; the ERP stays there until its retirement in year 3. The *Enterprise
 Architecture Handbook*, Chapter 19 (Enterprise Transformation and Modernization) ({EA:19}), retires

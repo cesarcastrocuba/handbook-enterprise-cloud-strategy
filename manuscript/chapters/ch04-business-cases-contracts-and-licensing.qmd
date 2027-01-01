@@ -607,6 +607,8 @@ options from the migration forecast, with sensitivity to a six-month delay.
 | Confident minimum (80 %) | ~38 million euros | About 2 points lower | Nil over three years (yearly gaps carried over) |
 | No commitment | None | None | Nil |
 
+: The retailer's commitment options
+
 **Decision.** The retailer committed about 38 million euros over three years, with yearly minimums
 of 10, 13 and 15 million. Unused amounts could move to the next year once, and marketplace purchases
 could count for up to a fifth of the total. The commitment would be released in part if the provider

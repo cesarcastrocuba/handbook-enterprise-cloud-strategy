@@ -525,6 +525,8 @@ entity.
 | Target | European provider with managed Kubernetes and open-source databases; minimal landing zone in code |
 | Tests | Yearly data restore for all 19; one service rebuild per year, rotating |
 
+: The retailer's provider exit strategy
+
 **Decisions.** The European provider was contracted for a minimal standing environment and storage.
 The order platform was rebuilt there in year 2 as the first rebuild test.
 

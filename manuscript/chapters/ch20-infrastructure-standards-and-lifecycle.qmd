@@ -169,13 +169,13 @@ the attack surface and vulnerability count.
 vulnerability fixes. Software bills of materials. Signing. Choice between building in house and
 subscribing. The table lists kinds.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Enterprise Linux distributions | [Debian]{product=debian}, [Red Hat Enterprise Linux]{product=rhel}, [SUSE Linux Enterprise Server]{product=sles}, [Ubuntu]{product=ubuntu} | Support length, subscription model, ecosystem certification |
 | Hardened and minimal container images | [Chainguard Containers]{product=chainguard-containers}, [Docker Hardened Images]{product=docker-hardened-images}, [Red Hat Hardened Images]{product=red-hat-hardened-images} | Base distribution, update speed, licence and price |
 | Open-source minimal images | [Distroless]{product=distroless} | Community-maintained minimal runtimes |
+
+: Market examples of operating systems and base images (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -521,6 +521,8 @@ container base images, rebuilt weekly. Cloud workloads would be redeployed withi
 | Redeploy | Patch in place | Cloud workloads redeployed within 14 days |
 | Agents | Up to six | Three standard, in images |
 | Time to patch a critical vulnerability | 37 days | 6 days |
+
+: The retailer's base images and lifecycle in year 0 and year 2
 
 **Decisions.** The landing zone allowed only images from the central registry. Teams extended base
 images in their own pipelines but could not replace them. Long-lived systems in colocation stayed on

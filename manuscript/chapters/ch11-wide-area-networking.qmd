@@ -201,11 +201,11 @@ devices and its controller.
 security service edge services. Cloud on-ramp support for the enterprise's providers. Management and
 automation interfaces. Device lifecycle and licensing. The table lists main products.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | SD-WAN platforms | [Cisco Catalyst SD-WAN]{product=cisco-catalyst-sd-wan}, [Fortinet Secure SD-WAN]{product=fortinet-secure-sd-wan}, [HPE Aruba Networking EdgeConnect]{product=hpe-aruba-edgeconnect}, [Prisma SD-WAN]{product=prisma-sd-wan}, [VeloCloud SD-WAN]{product=velocloud-sd-wan} | Integrated security, cloud on-ramps, management and licensing |
+
+: Market examples of SD-WAN platforms (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -409,11 +409,11 @@ proxies. Measure at each step.
 **Why it is needed.** Big-bang moves to SASE disrupt users and sites at once. A path by function and
 user group spreads the change.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Security service edge and SASE platforms | [Cloudflare One]{product=cloudflare-one}, [Netskope One]{product=netskope-one}, [Prisma SASE]{product=prisma-sase}, [Zscaler Zero Trust Exchange]{product=zscaler-zero-trust-exchange} | Breadth of functions, own SD-WAN or partner, points of presence, data location options |
+
+: Market examples of security service edge and SASE platforms (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -548,6 +548,8 @@ Payment paths were designed with the deputy CISO and the payment card compliance
 | Breakout | Local, through security service edge for web and SaaS; payment to processors by defined paths |
 | Hubs | Colocation hubs, two metros by month 24 (Chapter 12), and SD-WAN gateways in two cloud regions |
 | Resilience | Network equipment on UPS; offline card limits set per country; monthly failover tests |
+
+: The retailer's standard store WAN
 
 **Rollout.** The 40 acquired stores moved first in year 1, then 60 stores early for wave 3 (Chapter
 10), then refurbished stores. The remaining stores moved in the last four months of year 2.

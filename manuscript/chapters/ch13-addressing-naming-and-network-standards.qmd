@@ -78,13 +78,13 @@ or automation, never by hand in spreadsheets. Integration with cloud providers' 
 Discovery to find addresses in use but not recorded. Reports of use and remaining space. The table
 lists kinds of tools.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | DNS, DHCP and IP address management suites | [BlueCat]{product=bluecat}, [EfficientIP]{product=efficientip}, [Infoblox]{product=infoblox} | Integrated DNS and DHCP, cloud discovery, security features |
 | Cloud provider address management | [Amazon VPC IP Address Manager]{product=amazon-vpc-ipam}, [Azure Virtual Network Manager]{product=azure-virtual-network-manager} | Allocation within one provider's networks |
 | Open-source source of truth and IPAM | [NetBox]{product=netbox}, [phpIPAM]{product=phpipam} | Self-hosted; NetBox also models devices, circuits and sites |
+
+: Market examples of DNS, DHCP and IP address management tools (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -539,6 +539,8 @@ automatically through the landing zone.
 | Overlapping country ranges | Two countries overlapped cloud | Cloud networks moved; store ranges kept |
 | Allocation | Spreadsheets and defaults | IP address management tool, automated through landing zone |
 | Kubernetes clusters | Large IPv4 networks per cluster | IPv6 inside clusters from year 2 |
+
+: The retailer's addressing before and after the new plan
 
 **Decisions.** The acquired stores were readdressed during their WAN move, so each store changed
 only once. Cloud accounts with simple workloads were rebuilt from code in new ranges; four with

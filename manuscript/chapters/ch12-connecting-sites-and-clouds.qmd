@@ -128,11 +128,11 @@ gateways in the cloud (Chapter 11).
 **Why it is needed.** Not all traffic justifies interconnects. Internet tunnels serve small volumes
 and backup paths at much lower cost.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Provider dedicated interconnects | [AWS Direct Connect]{product=aws-direct-connect}, [Azure ExpressRoute]{product=azure-expressroute}, [Google Cloud Interconnect]{product=google-cloud-interconnect}, [Oracle Cloud Infrastructure FastConnect]{product=oci-fastconnect} | Port sizes, locations, encryption options, transfer charges |
+
+: Market examples of dedicated cloud interconnects (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -231,11 +231,11 @@ zones for partner traffic. Contracts with security requirements.
 **Why it is needed.** Partners often connect through legacy links into the data centre. Moving them
 to hubs is part of every exit, and often the slowest part, because partners must change too.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Cloud exchanges and NaaS interconnection | [Console Connect]{product=console-connect}, [Equinix Fabric]{product=equinix-fabric}, [Megaport]{product=megaport}, [PacketFabric]{product=packetfabric} | Metros covered, clouds and partners reachable, virtual routing, pricing model |
+
+: Market examples of cloud exchanges and network as a service (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -452,12 +452,12 @@ connections.
 **Why it is needed.** Every cross-cloud path costs money and adds failure points. Placing workloads
 to minimize them is cheaper than building them.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Multicloud network platforms | [Alkira]{product=alkira}, [Aviatrix]{product=aviatrix} | Delivered as a service or as gateways in each cloud; policy and visibility depth |
 | Provider cross-cloud interconnects | [AWS Interconnect – multicloud]{product=aws-interconnect-multicloud}, [Google Cross-Cloud Interconnect]{product=google-cross-cloud-interconnect}, [Oracle Interconnect for Microsoft Azure]{product=oracle-interconnect-azure} | Provider pairs and metros covered |
+
+: Market examples of multicloud network platforms (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -593,6 +593,8 @@ second colocation facility in another metro for resilience.
 | Store WAN hub | Data centre | SD-WAN hubs in both colocation sites and gateways in two cloud regions |
 | Partners | 14 private links into the data centre | 9 through the exchange, 5 moved to APIs over the internet |
 | Remote access | VPN in the data centre | Zero trust access for users; VPN for 40 administrators until month 28 |
+
+: Network hub roles before and after the data centre exit
 
 **Decisions.** Interconnects used link-layer encryption on the dedicated ports, following the policy
 that all WAN links are encrypted ({SEC:11}). Network-layer tunnels would have needed many tunnels

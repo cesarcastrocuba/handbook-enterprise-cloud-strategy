@@ -203,12 +203,12 @@ with the cloud platform. Security edge: with the security function.
 **Why it is needed.** One model for all domains rarely fits. Choosing per domain keeps control where
 change is frequent and buys capacity where scale dominates.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Cloud-managed network platforms offered as a service | [Cisco Meraki]{product=cisco-meraki}, [HPE Aruba Networking Central]{product=hpe-aruba-central}, [Juniper Mist]{product=juniper-mist} | Device range, AI-assisted operations, subscription terms |
 | Open-source network operating systems | [SONiC]{product=sonic} | Disaggregated switching on standard hardware; mostly data centre and large campus use |
+
+: Market examples of cloud-managed and open-source network platforms (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -404,12 +404,12 @@ to Wi-Fi.
 **Why it is needed.** A private network outside enterprise controls becomes a shadow network.
 Integrating it keeps security and operations consistent.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Private cellular platforms | [Celona]{product=celona}, [Ericsson Private 5G]{product=ericsson-private-5g}, [Nokia Digital Automation Cloud]{product=nokia-dac} | Indoor focus versus industrial campuses, core hosting, partner channels |
 | Open-source cellular cores | [free5GC]{product=free5gc}, [Open5GS]{product=open5gs} | Self-built cores; needs specialist skills |
+
+: Market examples of private cellular platforms and cores (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -538,6 +538,8 @@ country, cellular backup across all countries, and the managed SD-WAN service.
 | Fixed access | 4 national carriers, 2 aggregators | Aggregator in six countries, national carrier in three | Best local link per site; national carriers stronger where fibre was theirs |
 | Cellular backup | 3 operators, 1 aggregator of SIMs | SIM aggregator with two networks per SIM | Coverage across countries; network fallback |
 | Managed SD-WAN | 3 providers | Incumbent managed service provider, co-managed | Knowledge of stores; retained policy |
+
+: The retailer's network tender
 
 **Decisions.** Contracts set co-terminus dates for all sites and cancellation rights. These covered
 closed stores and repeated breaches of the repair time. Contracts also set a time to repair of

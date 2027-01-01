@@ -256,13 +256,13 @@ one place.
 Remote updates and rollbacks. Inventory and health reporting per node. Out-of-band access for
 recovery. The table lists kinds of tools.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Lightweight Kubernetes for the edge | [K3s]{product=k3s}, [k0s]{product=k0s}, [MicroK8s]{product=microk8s} | Footprint, packaging and support options |
 | Edge platforms from vendors and providers | [Azure Arc]{product=azure-arc}, [Red Hat Device Edge]{product=red-hat-device-edge}, [SUSE Edge]{product=suse-edge} | Central management, integration with a cloud or a Linux distribution |
 | Fleet GitOps and configuration | [Ansible]{product=ansible}, [Fleet]{product=rancher-fleet}, [Flux]{product=flux} | Pull-based reconciliation at scale versus push-based configuration |
+
+: Market examples of edge platforms and fleet tools (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -376,13 +376,13 @@ enterprise. Use for contractors, call centres, secure administration and legacy 
 per user per month, plus network and storage. Performance limits for graphics and video. The table
 lists main options.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Desktop as a service from cloud providers | [Amazon WorkSpaces]{product=amazon-workspaces}, [Azure Virtual Desktop]{product=azure-virtual-desktop}, [Windows 365]{product=windows-365} | Pricing per user or per hour, integration with the provider's cloud |
 | Virtual desktop platforms | [Citrix DaaS]{product=citrix-daas}, [Omnissa Horizon]{product=omnissa-horizon} | Hybrid deployment, protocol performance, management depth |
 | Endpoint management | [Jamf Pro]{product=jamf-pro}, [Microsoft Intune]{product=microsoft-intune}, [Omnissa Workspace ONE]{product=omnissa-workspace-one} | Platforms supported, rugged device support, integration with identity |
+
+: Market examples of virtual desktop and endpoint management tools (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -546,6 +546,8 @@ till back end, local stock and prices, label printing and handheld scanning stay
 | Network | Standard switch and Wi-Fi, SD-WAN router, cellular backup | Chapter 11 |
 | Management | Central GitOps with rings: lab, 12 pilot stores, regions | Zero-touch provisioning |
 | Support | Courier replacement next day; remote first | Field visits only for network faults |
+
+: The retailer's store infrastructure kit
 
 **Rollout.** The kit was piloted in 12 stores in year 1 and rolled out with store refurbishments and
 region by region over 18 months. The 40 acquired stores went first, because their servers were the

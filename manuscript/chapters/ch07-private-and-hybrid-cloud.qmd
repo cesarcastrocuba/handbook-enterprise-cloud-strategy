@@ -92,13 +92,13 @@ hypervisors with community or paid support. Tools to convert virtual machine ima
 backup, monitoring, automation and networking. Retraining of operations staff. Testing of every
 workload type.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Commercial virtualization platforms | [Microsoft Hyper-V]{product=microsoft-hyper-v}, [Nutanix AHV]{product=nutanix-ahv}, [VMware vSphere]{product=vmware-vsphere} | Management suites, ecosystem of backup and monitoring tools, licensing models |
 | Open-source virtualization | [OpenStack]{product=openstack}, [Proxmox Virtual Environment]{product=proxmox-ve}, [XCP-ng]{product=xcp-ng} | Free to use with paid support options; tooling and scale differ |
 | Virtual machines on Kubernetes | [KubeVirt]{product=kubevirt}, [Red Hat OpenShift Virtualization]{product=openshift-virtualization} | Run VMs next to containers with one control plane; maturity for large VM estates varies |
+
+: Market examples of virtualization platforms (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -359,11 +359,11 @@ site, running a subset of the provider's services.
 A subset of compute, storage, container and database services. Management through the provider's
 cloud console and APIs. Billing as a subscription. The table lists main offerings.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Provider stacks on premises | [AWS Outposts]{product=aws-outposts}, [Azure Local]{product=azure-local}, [Google Distributed Cloud]{product=google-distributed-cloud}, [Oracle Cloud@Customer]{product=oracle-cloud-at-customer} | Hardware supplied or certified, services offered, connected or disconnected operation |
+
+: Market examples of provider stacks on premises (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -554,6 +554,8 @@ colocation. After migrations, fewer than 60 workloads would remain on premises.
 | Renew for three years | ~5.7 million euros | None | Paying for a shrinking estate |
 | Renew one year, then move remainder | ~1.9 million + ~0.3 million | Moderate, in year 2 | Tight timing |
 | Move colocation estate now, data centre by exit | ~0.6 million | High, in year 1 | Tool replacement under pressure |
+
+: Options for the retailer's virtualization renewal
 
 **Decision.** The retailer cut hosts to the minimum and negotiated a one-year renewal for the data
 centre hosts only, at about 1.2 million euros. The colocation estate moved to a hyperconverged

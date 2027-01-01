@@ -538,6 +538,8 @@ assessment in six weeks. They split the question into two: data access, and cont
 | Health data | National rules apply | Certified national hosting for 3 workloads |
 | Lock-in | Data Act switching rights from 2025; no switching charges from 2027 | Portable formats for order, stock and payment data |
 
+: The retailer's sovereignty assessment
+
 **Decisions.** The board accepted the residual legal exposure with these controls, and asked for a
 yearly review. It rejected moving everything to the provider's sovereign partition, which lacked two
 managed services and would have cost about 15 % more.

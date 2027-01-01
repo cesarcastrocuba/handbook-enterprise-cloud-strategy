@@ -82,6 +82,8 @@ short statement, the reasons behind it and the conditions under which it would b
 | Operating model | Who builds, runs and pays? | Platform teams run shared infrastructure as products; consumers pay by use |
 | Risk posture | Which risks do we accept? | Concentration on one provider accepted for most workloads; important services keep a tested exit plan |
 
+: Core decisions of an infrastructure strategy
+
 **Why it is needed.** Without a fixed shape, strategies drift into lists of projects or lists of
 technologies. The five decisions are the ones that later choices depend on. A project can decide its
 database; it should not decide the enterprise's cloud provider.
@@ -208,6 +210,8 @@ usually four to seven. Each names its owner.
 | Faster delivery of digital services | Environments on demand | Lead time for a new environment |
 | Sustainability reporting | Lower emissions of the estate | Technology emissions per order |
 
+: Business drivers, infrastructure objectives and measures
+
 **Why it is needed.** Without objectives, an infrastructure strategy can only be judged by whether
 its projects finished. Projects can finish while costs rise and outages continue. Objectives with
 measures make the strategy accountable.
@@ -332,6 +336,8 @@ plants may need an edge principle stronger than a bank does.
 | Identity first | Access to infrastructure goes through central identity, never shared accounts | No long-lived keys for people |
 | Exit is designed | Important services keep a documented and tested exit path | Data exports and portability tests are funded |
 | Pay for what is used | Costs are tagged, shown to owners and charged back | Untagged resources are blocked |
+
+: Common infrastructure principles
 
 **Why it is needed.** Starting from a known set speeds up the work and shows gaps. Adapting each
 principle to the enterprise makes it its own. Copying a list unchanged produces principles nobody
@@ -642,6 +648,8 @@ decisions first, then the principles, then the target state.
 | Network and telecom | ~9 million euros | Store circuits: year 2 |
 | Workplace and store device infrastructure | ~6 million euros | Rolling refresh |
 | Total | ~41 million euros | |
+
+: The retailer's infrastructure spend at the start
 
 **Decisions.** Placement: customer-facing and analytical workloads in the primary public cloud;
 store systems on a standard edge kit; the remaining hosting in colocation until each system is

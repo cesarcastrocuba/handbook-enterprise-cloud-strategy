@@ -527,6 +527,8 @@ reskilling plans.
 | Records | Configuration database 19 % short | Generated from code and discovery, gap under 2 % |
 | People | 14 data centre and server staff | 11 in platform, migration and edge roles |
 
+: The retailer's operating model in year 0 and year 3
+
 **Decisions.** Product teams took on-call for their services, supported by a reliability team. The
 governance group kept standards, guardrails, cost and exceptions. Partners provided migration
 capacity but no permanent operations.

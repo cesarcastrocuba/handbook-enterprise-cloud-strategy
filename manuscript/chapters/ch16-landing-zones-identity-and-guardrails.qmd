@@ -92,12 +92,12 @@ cloud providers and partners.
 create and govern accounts. Community modules. Customization for the enterprise's hierarchy, network
 and controls. The table lists main options.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Provider landing zone services and accelerators | [AWS Control Tower]{product=aws-control-tower}, [Azure Landing Zones]{product=azure-landing-zones}, [Google Cloud Foundation Fabric]{product=google-cloud-foundation-fabric}, [OCI Landing Zones]{product=oci-landing-zones} | Managed service or code only, depth of controls, extensibility |
 | Open-source policy engines for guardrails | [Cloud Custodian]{product=cloud-custodian}, [Open Policy Agent]{product=open-policy-agent} | Detective and preventive rules across providers; skills needed |
+
+: Market examples of landing zone services and guardrail engines (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -540,6 +540,8 @@ policies.
 | Guardrails | 21 preventive on about half | 34 preventive on 98 % of accounts, 60 detective on all, as code |
 | Vending | Manual, 2-3 weeks | Pipeline: under 1 hour non-production, 1 day production |
 | Versions | None | Quarterly releases; 95 % of accounts on current version |
+
+: The retailer's landing zone at the end of wave 1 and in year 3
 
 **Decisions.** A sixth group was added in year 2 for AI workloads that used customer data, with
 policies on model endpoints and data egress. The landing zone was copied in principle, not in code,

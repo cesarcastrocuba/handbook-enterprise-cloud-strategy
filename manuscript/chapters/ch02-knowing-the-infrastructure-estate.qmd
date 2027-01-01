@@ -133,13 +133,13 @@ database add contracts and owners. Interviews with teams fill purposes and depen
 reconciled: one host found by three sources must become one record. The first full inventory usually
 takes six to twelve weeks for a mid-size enterprise.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Cloud-native inventories | [AWS Config]{product=aws-config}, [Azure Resource Graph]{product=azure-resource-graph}, [Google Cloud Asset Inventory]{product=google-cloud-asset-inventory} | Free or low cost; one provider each; no on-premises view |
 | IT asset and discovery suites | [Flexera One]{product=flexera-one}, [Lansweeper]{product=lansweeper}, [ServiceNow Discovery]{product=servicenow-discovery} | Many sources and licence data; licence cost; needs integration work |
 | Open-source asset and infrastructure records | [GLPI]{product=glpi}, [NetBox]{product=netbox} | Free to run; NetBox is strong on networks and racks, GLPI on assets and tickets |
+
+: Market examples of infrastructure inventory and discovery tools (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -632,6 +632,8 @@ owner reviewed the hosts linked to their applications.
 | Cloud asset inventory | 450 | 31 accounts at the time |
 | Store management system | 260 | One or two per store |
 | Total | 1,900 | CMDB had listed 1,540 |
+
+: Sources of the retailer's infrastructure inventory
 
 **Findings.** About 360 instances were missing from the configuration management database, most of
 them cloud instances created by teams. 71 instances had no owner. 118 servers ran operating systems

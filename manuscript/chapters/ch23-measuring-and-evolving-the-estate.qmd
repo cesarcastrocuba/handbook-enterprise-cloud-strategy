@@ -496,6 +496,8 @@ year 0 baselines and year 3 values.
 | Modernization | Number of applications | About 150 | About 121 |
 | Modernization | Applications on retiring technology | 23 | 6 |
 
+: The retailer's infrastructure scorecard
+
 **Decisions.** The committee accepted the results and set year 4 targets. It approved the yearly
 review's proposals: keep the primary provider, deepen the European provider for the sovereign
 workloads, and keep the quarterly AI capacity review. Retirements, SaaS consolidation and the ERP's

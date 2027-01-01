@@ -380,12 +380,12 @@ Without them, each migration is a new project with new mistakes.
 replication for rehosting. Database migration services. Validation tools that compare data.
 Infrastructure as code for target environments. The table lists kinds.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Provider migration services | [AWS Application Migration Service]{product=aws-application-migration-service}, [Azure Migrate]{product=azure-migrate}, [Google Cloud Migration Center]{product=google-cloud-migration-center} | Discovery, assessment and replication into one provider's cloud |
 | Database migration services | [AWS Database Migration Service]{product=aws-database-migration-service}, [Azure Database Migration Service]{product=azure-database-migration-service}, [Google Cloud Database Migration Service]{product=google-cloud-database-migration-service} | Engines supported, online replication, schema conversion |
+
+: Market examples of migration services (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -564,6 +564,8 @@ three more waves, each containing one difficult group, and a parallel track for 
 | 3 | 9-18 | 46 | Customer-facing services, data platform, replenishment and supplier payment group |
 | 4 | 16-26 | 46 | Remaining internal systems, store back ends, shared services, ERP to colocation |
 | SaaS track | 3-24 | 13 | Replacements not yet cut over in waves 2-4 |
+
+: The retailer's migration waves
 
 **Decisions.** Seven internal systems moved from wave 2 to wave 4, beside the remaining internal
 systems, so wave 2 held 31 applications. Wave 3 included the replenishment group, the hardest in dependencies, to discover

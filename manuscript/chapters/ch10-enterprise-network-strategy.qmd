@@ -523,6 +523,8 @@ in eight weeks, alongside the infrastructure strategy (Chapter 1).
 | Governance | Network architect on the design authority; standards and changes as code |
 | Roadmap | New WAN from year 1 in new and refurbished stores; full cut-over at contract end in year 2; hub to colocation by month 24 |
 
+: The retailer's network strategy
+
 **Decisions.** The retailer did not pay the early exit fee. It started the new WAN in the 40
 acquired stores, which had separate contracts ending in year 1, and in refurbished stores. The bulk
 moved at the end of the old contract.

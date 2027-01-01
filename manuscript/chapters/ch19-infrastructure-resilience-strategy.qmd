@@ -568,6 +568,8 @@ provider's status page gave no recovery estimate.
 | 3:20 | Click and collect running; stores back online with central systems |
 | 7:05 | Primary region recovered; failback planned for Tuesday night |
 
+: Timeline of the regional outage
+
 **Decisions.** Stores were told to stay in offline mode until 3:20, beyond the 2-hour design limit.
 Offline card limits were raised by the payment team for the afternoon after a risk decision. Store
 replenishment ran with a delay of six hours, within its 24-hour tolerance.

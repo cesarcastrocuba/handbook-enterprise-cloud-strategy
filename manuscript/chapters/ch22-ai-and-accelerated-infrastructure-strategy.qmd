@@ -242,12 +242,12 @@ newer hardware or lower prices than general clouds.
 Reserved and on-demand offers. Fewer managed services. Data transfer from the enterprise's data
 platform. The table lists examples.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Specialized GPU clouds | [CoreWeave]{product=coreweave}, [Lambda]{product=lambda-cloud}, [Nebius]{product=nebius} | Hardware generations, cluster sizes, regions, managed services |
 | Accelerators in hyperscaler clouds | [AWS Trainium]{product=aws-trainium}, [Google Cloud TPU]{product=google-cloud-tpu}, [NVIDIA data centre GPUs]{product=nvidia-data-center-gpus}, offered by all major clouds | Custom chips versus general accelerators; software support |
+
+: Market examples of GPU capacity sources (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -538,6 +538,8 @@ channel.
 | Agent copilot | ~2.6 million contacts a year handled by agents; peaks in December | Model service in primary cloud catalogue with provisioned throughput for the base, on-demand for peaks | EU region, private endpoint, through gateway |
 | Demand forecasting | Weekly retraining, about 6 hours on 8 accelerators | Spot capacity with checkpoints; weekly reserved blocks in peak season | Primary region, next to the data platform |
 | Queue detection | Stores with the kit (about 150 in year 2, all 220 in year 3), cameras at checkouts | Accelerator in store kit; small model updated monthly | Edge; only counts sent centrally |
+
+: The retailer's AI capacity plan per workload
 
 **Decisions.** No accelerators were bought. Provisioned throughput covered about 70 % of expected
 copilot load. Four weekly capacity blocks of 8 accelerators secured retraining before Christmas,

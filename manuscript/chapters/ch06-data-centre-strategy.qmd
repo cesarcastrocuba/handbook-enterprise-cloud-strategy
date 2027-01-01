@@ -76,12 +76,12 @@ temporary second environment. New network connections, including on-ramps to clo
 space and power. Remote hands for simple tasks. Operators differ in reach, interconnection and
 density more than in basic services.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Global colocation and interconnection | [Digital Realty]{product=digital-realty}, [Equinix]{product=equinix}, [NTT Global Data Centers]{product=ntt-global-data-centers} | Many metros, dense carrier and cloud on-ramp ecosystems |
 | European colocation operators | [Data4]{product=data4}, [Iron Mountain Data Centers]{product=iron-mountain-data-centers}, [Telehouse]{product=telehouse} | Regional footprint, campuses near major cities, varying interconnection depth |
+
+: Market examples of colocation and interconnection providers (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -558,6 +558,8 @@ them. The facility had three halls with separate cooling, so the exit went hall 
 | Hall B | 10-24 | Applications in waves two and three; hall shut in month 24 |
 | Hall A | 18-30 | Shared services, network hub and last systems; ERP to colocation |
 | Handover | 30 | Building returned; contracts ended |
+
+: Phases of the retailer's data centre exit
 
 **Decisions.** The cooling refresh was cancelled; two rented cooling units covered hall A for its
 last year. The ERP and two warehouse systems moved to 12 racks in the existing colocation site,

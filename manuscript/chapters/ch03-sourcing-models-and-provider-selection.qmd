@@ -49,13 +49,13 @@ identity. Regions on several continents, each with several zones. Marketplaces o
 software billed through the provider. Partner networks for migration and operations. Strong
 investment in security certifications. The table names the main providers.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Global hyperscalers | [Amazon Web Services]{product=aws}, [Google Cloud]{product=google-cloud}, [Microsoft Azure]{product=microsoft-azure}, [Oracle Cloud Infrastructure]{product=oracle-cloud-infrastructure} | Breadth of managed services, regions, partner ecosystem and enterprise software ties differ |
 | Regional and European providers | [IONOS Cloud]{product=ionos-cloud}, [OVHcloud]{product=ovhcloud}, [Scaleway]{product=scaleway}, [STACKIT]{product=stackit}, [T Cloud Public]{product=t-cloud-public} | European jurisdiction; fewer managed services; some offer national security qualifications |
 | Sovereign offerings with hyperscaler technology | [AWS European Sovereign Cloud]{product=aws-european-sovereign-cloud}, [Bleu]{product=bleu}, [Delos Cloud]{product=delos-cloud}, [S3NS]{product=s3ns} | Separate operations or joint ventures under European control; service catalogue lags the global one |
+
+: Market examples of cloud and infrastructure providers (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -354,6 +354,8 @@ primary provider for the rest.
 | Best of breed | Spread, but each workload depends on one | High | Enterprises with strong platform teams |
 | Active multi-cloud | Lowest for covered services | Very high | A few critical services |
 
+: Provider postures compared
+
 **Why it is needed.** Postures chosen implicitly lead to the worst mix: the complexity of several
 providers without the protection of tested exits. Choosing deliberately and by tier aligns cost with
 risk.
@@ -603,6 +605,8 @@ in the process for the recovery and analytics scenarios.
 | Commercial (30 %) | Good after negotiation | Good, with migration credits | Best for standard compute |
 | Risk (25 %) | Good; two outages in three years explained | Good | Good; EU jurisdiction |
 | Exit (15 %) | Improved by new clauses | Similar | Strong; open-source services |
+
+: The retailer's provider evaluation
 
 **Decision.** The retailer stayed with the incumbent. The competition improved the offer. Effective
 rates fell by about 22 % for the same usage. The commitment matched the migration plan, with the
