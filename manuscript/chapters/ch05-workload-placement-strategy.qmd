@@ -571,7 +571,7 @@ core system.
 
 : The retailer's placement of about 150 applications
 
-**Decisions.** Retirement and SaaS removed 35 applications from the hosting plan. The ERP and two
+**Decisions.** Retirement and SaaS removed 35 applications from the hosting plan. In total, 105 applications went to public cloud, 27 to SaaS, 7 to the edge and 3 to colocation, and 8 were retired. The ERP and two
 warehouse systems tied to it went to colocation; the ERP stays there until its retirement in year 3. The *Enterprise
 Architecture Handbook*, Chapter 19 (Enterprise Transformation and Modernization) ({EA:19}), retires
 it in three slices. Licence and vendor support rules made a cloud move before that retirement

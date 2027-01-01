@@ -1,0 +1,7 @@
+# Figures that draw on sections other than the one they sit in (HandbookForge `check`, step `figures`).
+# Figure 17.6 sits in the worked example and quotes the assessment levels of Section 17.5.
+ch17-sov:
+  sections: ["17.5"]
+# Figure 2.6 quotes the 30-day claim period from the example in Section 2.5.
+ch02-inventory:
+  sections: ["2.5"]
