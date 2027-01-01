@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; e [label="Enterprise private\naddress space"]; r1 [label="Region or\ncloud block"]; r2 [label="Sites block"]; v [label="Environment:\nprod, non-prod"]; n [class="focal", label="Networks and\nsubnets"]; e -> r1; e -> r2; r1 -> v; v -> n; r2 -> n;
+digraph G {
+ rankdir=TB;
+ e [class="titled", label="Enterprise private space\n10.0.0.0/8, 172.16.0.0/12,\n192.168.0.0/16"];
+ r1 [class="titled", label="Cloud block\nper region"]; r2 [class="titled", label="Sites block\nstandard size per store,\nwarehouse and office"];
+ h [label="Data centres\nand hubs block"]; g [label="Reserved: growth,\nacquisitions, partners"];
+ v [label="Environment:\nprod, non-prod"];
+ n [class="focal titled", label="Networks and subnets\nallocated by the IP address\nmanagement tool, never by hand"];
+ e -> r1; e -> r2; e -> h; e -> g [style=dotted]; r1 -> v; v -> n; r2 -> n;
 }

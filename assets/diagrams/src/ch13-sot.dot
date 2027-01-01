@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; s [class="focal", label="Source of truth:\nsites, devices,\naddresses, circuits"]; a [label="Automation:\ntemplates, pipelines"]; n [label="Network devices\nand cloud networks"]; d [label="Discovery and\ndrift checks"]; s -> a; a -> n; n -> d; d -> s [style=dotted];
+digraph G {
+ rankdir=TB;
+ s [class="focal titled", label="Source of truth\nsites, devices, interfaces, circuits,\naddress allocations and VLANs"];
+ a [class="titled", label="Automation\ntemplates per role and site type;\npipelines render, test, apply"];
+ n [label="Network devices\nand cloud networks"];
+ d [class="titled", label="Discovery\ndevice configurations and\ncloud APIs; differences reported"];
+ m [label="Monitoring targets\ngenerated from it"];
+ s -> a; a -> n; n -> d; d -> s [style=dotted, label=" intent wins for\n configuration"]; s -> m [style=dashed];
 }

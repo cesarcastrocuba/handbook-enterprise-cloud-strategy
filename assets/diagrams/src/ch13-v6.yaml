@@ -1,0 +1,8 @@
+type: steps
+title: IPv6 adoption from the outside in
+alt: Start with dual stack on public services, then new Kubernetes clusters with address pressure, then mobile and device networks, and leave stable internal legacy on IPv4; disable IPv6 where it is not managed.
+items:
+  - {label: Public services, text: dual stack on internet-facing load balancers}
+  - {label: New Kubernetes clusters, text: where address pressure is high, highlight: true}
+  - {label: Mobile and device networks, text: where carriers prefer IPv6}
+  - {label: Internal legacy, text: stays on IPv4}
