@@ -913,6 +913,7 @@
       ],
       "citation": "AXELOS. *ITIL 4: Foundation*, ITIL 4 edition. TSO, 2019.",
       "kind": "framework",
+      "reviewed": "2027-01-01",
       "title": "ITIL 4: Foundation",
       "year": 2019
     },
@@ -1254,6 +1255,15 @@
       "title": "OpenTelemetry Specification",
       "url": "https://opentelemetry.io/docs/specs/otel/"
     },
+    "peoplecert-itil-5": {
+      "citation": "PeopleCert. *ITIL Foundation (Version 5)*. PeopleCert, 2026.",
+      "kind": "framework",
+      "label": "ITIL (Version 5)",
+      "reviewed": "2027-01-01",
+      "title": "ITIL Foundation (Version 5)",
+      "url": "https://itil.com/Itil-News-and-Announcements/itil-version-5-foundation-whats-new-guide",
+      "year": 2026
+    },
     "rfc-1918": {
       "citation": "Rekhter, Y. et al. *Address Allocation for Private Internets*. RFC 1918. IETF, 1996.",
       "kind": "standard",
@@ -1287,6 +1297,7 @@
       ],
       "citation": "Storment, J.R. and Fuller, M. *Cloud FinOps*. O'Reilly Media, 2nd edition, 2023.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Cloud FinOps",
       "year": 2023
     }

@@ -238,7 +238,8 @@ delivering and improving IT services.
 **Purpose.** They give a shared vocabulary and audit basis.
 
 **What it includes.** [ITIL 4]{source=axelos-itil-4}, a framework of guiding principles, a service
-value system and 34 practices. [ISO/IEC 20000-1:2018]{source=iso-iec-20000-1}, a certifiable
+value system and 34 practices; its successor, [ITIL (Version 5)]{source=peoplecert-itil-5}, began
+rolling out in 2026, and ITIL 4 certifications keep their value. [ISO/IEC 20000-1:2018]{source=iso-iec-20000-1}, a certifiable
 standard for service management systems. Both apply to cloud services, with methods suited to
 automation.
 

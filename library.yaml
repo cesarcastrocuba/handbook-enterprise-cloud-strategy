@@ -5,6 +5,7 @@ references:
     strategy-and-sourcing:
     - aws-cloud-adoption-framework
     - axelos-itil-4
+    - peoplecert-itil-5
     - briggs-2017-enterprise-cloud-strategy
     - cloud-security-alliance-cloud-controls-matrix
     - eu-directive-2022-2555

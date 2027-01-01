@@ -15,6 +15,7 @@ handbooks, with their sites and licences.
 <!-- library:references strategy-and-sourcing -->
 - Amazon Web Services. *AWS Cloud Adoption Framework (AWS CAF)*. Consulted December 2026.
 - AXELOS. *ITIL 4: Foundation*, ITIL 4 edition. TSO, 2019.
+- PeopleCert. *ITIL Foundation (Version 5)*. PeopleCert, 2026.
 - Briggs, B. and Kassner, E. *Enterprise Cloud Strategy*, 2nd edition. Microsoft Press, 2017.
 - Cloud Security Alliance. *Cloud Controls Matrix (CCM)* and *Consensus Assessments Initiative
   Questionnaire (CAIQ)*.
