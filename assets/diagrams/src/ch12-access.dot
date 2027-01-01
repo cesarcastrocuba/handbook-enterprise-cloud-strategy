@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; u [label="Users and\npartners"]; v [label="VPN: access\nto networks"]; z [class="focal", label="Zero trust access:\nper application"]; a [label="Applications in\ncloud and hubs"]; u -> v [style=dotted]; v -> a [style=dotted]; u -> z; z -> a;
+digraph G {
+ rankdir=TB;
+ u [class="titled", label="Users and partners\n2,100 remote users and about\n300 partner accounts in year 0"];
+ v [class="titled", label="VPN\naccess to network ranges;\nconcentrators are attacked"];
+ z [class="focal titled", label="Zero trust application access\nper application and user group,\ndevice posture, each session logged"];
+ p [class="titled", label="Privileged access\njust-in-time elevation,\nsession recording"];
+ a [label="Applications in\ncloud and hubs"];
+ u -> v [style=dotted, label=" retired by\n user group"]; v -> a [style=dotted]; u -> z; z -> a; u -> p; p -> a;
 }

@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; d [label="Data centre hub:\nall roles"]; c [class="focal", label="Two colocation hubs:\ninterconnects, WAN,\nexchange"]; p [label="Payment processor\nlink late"]; x [label="Fix: temporary\ntunnel, then exchange"]; z [label="Zero trust access"]; d -> c; c -> z; c -> p [style=dashed]; p -> x [style=dashed];
+digraph G {
+ rankdir=TB;
+ d [class="titled", label="Data centre hub, before\none 1 Gbit/s interconnect,\n14 partner links, VPN, store WAN hub"];
+ c [class="focal titled", label="Two colocation hubs, month 24\ntwo 10 Gbit/s links from each hub,\nSD-WAN hubs, exchange connection"];
+ z [class="titled", label="Remote access\nzero trust for users; VPN for\n40 administrators until month 28"];
+ q [class="titled", label="Partners\n9 through the exchange,\n5 moved to APIs"];
+ p [label="Payment processor\nlink late"]; x [label="Fix: temporary\ntunnel, then exchange"];
+ d -> c; c -> z; c -> q; c -> p [style=dashed]; p -> x [style=dashed];
 }

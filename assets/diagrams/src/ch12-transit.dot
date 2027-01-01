@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- rankdir=TB; o [label="Interconnects,\nSD-WAN gateways"]; t [class="focal", label="Transit hub"]; i [label="Inspection:\nfirewalls"]; s [label="Shared services:\nDNS, identity"]; w1 [label="Workload\nnetworks"]; o -> t; t -> i; t -> s; t -> w1;
+digraph G {
+ rankdir=TB;
+ o [class="titled", label="Interconnects and\nSD-WAN gateways"];
+ t [class="focal titled", label="Transit hub\nroute tables per environment"];
+ i [class="titled", label="Inspection\ncentral firewalls, egress\nthrough approved paths"];
+ s [class="titled", label="Shared services\nprivate DNS, identity"];
+ w1 [class="titled", label="Workload networks\nfrom templates; private\nendpoints to services"];
+ n [label="Internet"];
+ o -> t; t -> i [label=" between zones\n and to the internet"]; i -> w1; i -> n; t -> s;
 }
