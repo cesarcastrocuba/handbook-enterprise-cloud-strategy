@@ -84,7 +84,7 @@ through the library's dictionary.
 | Multi-cloud | The use of more than one cloud provider; in its active form, the same workload runs on several providers at once. | 3.3.4 |
 | Multicloud network platform | A product that provides a common network overlay and management across several clouds. | 12.4.3 |
 | Network as a service | Network equipment, software and operation delivered as a subscription, priced per site, user or port. | 14.2.2 |
-| Network domain | A part of the enterprise network with its own design and owner: branch and store, campus, data centre, cloud, wide area and internet. | 10.2.1 |
+| Network domain | A part of the enterprise network with its own design and owner: branch and store, campus and office, data centre and colocation hubs, cloud, and internet and security edge. | 10.2.1 |
 | Network landing zone | The standard network foundation of a cloud landing zone: transit hub, inspection, DNS, address plan and rules for workload networks. | 12.3.2 |
 | Network service | A function the network offers its users, such as site connectivity, cloud connectivity, internet access or remote access. | 10.1.1 |
 | Network source of truth | The authoritative record of the intended network: sites, devices, interfaces, addresses, circuits and their relationships. | 13.5.1 |
