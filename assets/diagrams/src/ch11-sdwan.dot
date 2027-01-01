@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; c [class="focal", label="Controller and\norchestrator"]; e1 [label="Store edge\ndevice"]; e2 [label="Hub edge\ndevice"]; l1 [label="Fibre link"]; l2 [label="Cellular link"]; c -> e1; c -> e2; e1 -> l1; e1 -> l2; l1 -> e2 [style=dotted];
+digraph G {
+ rankdir=TB;
+ c [class="focal titled", label="Controller and orchestrator\ncentral policy, configuration,\nmonitoring, zero-touch provisioning"];
+ e1 [class="titled", label="Store edge device\nsteers each class to the best link:\npayment, till, voice, guest"];
+ e2 [class="titled", label="Regional hub edge\nin colocation"];
+ l1 [label="Fibre link"]; l2 [label="Cellular link"];
+ c -> e1; c -> e2; e1 -> l1; e1 -> l2;
+ l1 -> e2 [style=dashed, label=" encrypted tunnel"]; l2 -> e2 [style=dashed];
 }

@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- rankdir=TB; o [label="Today: all traffic\nthrough the data\ncentre"]; t [class="focal", label="Target: sites to\ninternet and cloud\ndirectly, inspected"]; z [label="Access by identity,\nnot location"]; h [label="Hubs in colocation\nand cloud"]; o -> t; t -> z; t -> h;
+digraph G {
+ rankdir=TB;
+ o [class="titled", label="Today\nsite traffic through\nthe data centre"];
+ t1 [class="titled", label="Transition states\ntied to waves and contracts;\nold and new WAN coexist"];
+ t [class="focal titled", label="Target state\ninternet transport with SD-WAN and backup,\nlocal breakout with cloud inspection"];
+ z [class="titled", label="Zero trust access\nby identity and device,\nnot location"];
+ h [class="titled", label="Hubs in colocation\nand cloud regions"];
+ c [class="titled", label="Network as code\none source of truth"];
+ o -> t1; t1 -> t; t -> z; t -> h; t -> c;
 }

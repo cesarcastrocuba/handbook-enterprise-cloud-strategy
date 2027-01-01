@@ -1,0 +1,9 @@
+type: bands
+title: Layers of branch resilience
+alt: Two links with automatic failover, power for network equipment matched to the site's tolerance, offline operation of tills and payment with store-and-forward, and monitoring and tests, together keep a site working when its links fail.
+across: "Tested per site type: failover and offline mode"
+items:
+  - {label: Links and devices, text: "two links with SD-WAN failover; second device in large sites"}
+  - {label: Power and environment, text: "UPS for routers, switches, access points"}
+  - {label: Offline operation, text: "tills and payment with store-and-forward, floor limits", highlight: true}
+  - {label: Monitoring and response, text: "link alerts, automatic carrier tickets"}

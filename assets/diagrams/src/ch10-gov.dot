@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- rankdir=TB; d [label="Design authority"]; s [class="focal", label="Network standards\nand reference designs"]; e [label="Exceptions with\nexpiry"]; c [label="Changes through\ncode and pipelines"]; d -> s; s -> e; s -> c;
+digraph G {
+ rankdir=TB;
+ d [class="titled", label="Design authority\nthe network architect\nis a member"];
+ s [class="focal titled", label="Network standards\nreference designs per site type,\nversions, address rules, baselines"];
+ e [class="titled", label="Exceptions\nrisk assessment,\nexpiry, register"];
+ c [class="titled", label="Changes as code\nsource of truth, tests,\nstaged pipelines"];
+ r [class="titled", label="Routine changes\ninside standards:\nnot governed centrally"];
+ g [class="titled", label="Supplier governance\nservice reviews,\nrenewals, escalation"];
+ d -> s; d -> e; d -> g; s -> c; s -> r [style=dotted];
 }
