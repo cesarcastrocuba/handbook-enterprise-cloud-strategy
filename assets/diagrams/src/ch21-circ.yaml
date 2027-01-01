@@ -1,0 +1,8 @@
+type: steps
+title: Circular hardware from purchase to recycling
+alt: Procurement criteria favour durable, repairable hardware; device life is extended, returned hardware is reused or resold, and recycling with certificates is the last step; of about 1,300 items released by the data centre exit, about 30 % were resold, 10 % kept as spares and the rest recycled.
+items:
+  - {label: Buy durable, text: "repairability, warranty, take-back"}
+  - {label: Extend life, text: "handhelds four to five years", highlight: true}
+  - {label: Reuse or resell, text: "exit: 30 % resold, 10 % spares"}
+  - {label: Recycle last, text: "certified recyclers, certificates"}

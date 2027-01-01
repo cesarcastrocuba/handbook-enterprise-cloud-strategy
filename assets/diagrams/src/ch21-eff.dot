@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; i [label="Remove idle\nand unused"]; c [label="Consolidate and\nvirtualize"]; f [label="Facility efficiency:\ncooling, power"]; e [class="focal", label="Lower energy\nper unit of work"]; i -> e; c -> e; f -> e;
+digraph G {
+ rankdir=LR;
+ i [class="titled", label="Remove idle capacity\n22 unused servers off"];
+ f [class="titled", label="Facility efficiency\nPUE 1.9; two aisles contained"];
+ h [class="titled", label="Efficient hardware\nperformance per watt"];
+ s [class="titled", label="Edge and store energy\nlow-power nodes, out-of-hours off"];
+ e [class="focal titled", label="Lower energy per unit of work\nabout 40 kW saved"];
+ i -> e; f -> e; h -> e; s -> e;
 }

@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=LR; m [label="Measure"]; t [class="focal", label="Targets per unit\nand in total"]; a [label="Actions in\nthe roadmap"]; r [label="Report and\nassurance"]; m -> t; t -> a; a -> r; r -> m [style=dotted];
-}
