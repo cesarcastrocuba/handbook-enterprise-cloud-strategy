@@ -11,7 +11,7 @@
 | Date | December 2026 |
 | Language | English |
 | License | Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) |
-| Scope | The Cloud Strategist Role, Chapters 1–23, Conclusions, Appendices A–H and References |
+| Scope | The Cloud Strategist Role, Chapters 1–23, Conclusions, Appendices A–I and References |
 | Companion works | The architecture, security, AI and data trilogies, and the sibling books of this series, *Cloud and Network Architecture Handbook* and *Infrastructure Engineering Handbook*; all are cross-referenced rather than repeated |
 | Review cycle | At least every six months, and whenever a referenced standard, regulation or provider offer changes materially |
 

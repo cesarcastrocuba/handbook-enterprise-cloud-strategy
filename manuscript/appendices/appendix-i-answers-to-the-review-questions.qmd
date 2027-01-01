@@ -1,0 +1,606 @@
+# Appendix I — Answers to the Review Questions
+
+This appendix gives a short answer to each review question at the end of every chapter. Each answer
+restates what the cited section says and ends with that section, which gives the full reasoning, the
+decision table and the worked example. Try each question before reading its answer.
+
+## I.1 Chapter 1. Cloud and Infrastructure Strategy Foundations
+
+1. Check each of the five core decisions (placement, sourcing, connectivity, operating model and
+   risk posture) and ask whether a project settled it on its own. These are the decisions later
+   choices depend on: a project can decide its database, but it should not decide the enterprise's
+   cloud provider. Where projects decide them, the strategy drifts into a list of projects or
+   technologies. The retailer's first 60-page draft did exactly that, and nobody outside
+   infrastructure read it (Section 1.1).
+2. State it as one of four risk statements, the one on concentration: how much may depend on one
+   provider, approved by the board or its risk committee and then used by the strategy as given. The
+   test question is whether it is acceptable that 80 % of revenue depends on one cloud provider.
+   Without an agreed appetite, each project answers it differently (Section 1.2).
+3. A real principle is one that has decided a disputed case; decision records cite the principles
+   they follow or break, and exceptions name the principle, the reason and an expiry date. Review
+   the exceptions yearly, because many exceptions to one principle mean the principle is wrong or
+   premature. At the retailer, "cloud by default" would have needed 14 exceptions, nine for store
+   systems, so an edge principle was added before approval (Section 1.3).
+4. List the dates of data centre leases (five to fifteen years), network contracts (three to five
+   years), cloud commitments (one to three years) and hardware (four to seven years) that fall
+   inside a three-year horizon with a five-year view. These longer cycles are why the strategy is
+   reviewed yearly and its roadmap quarterly, with events such as an acquisition triggering an early
+   review (Section 1.4).
+5. The strategy needs an executive owner outside the infrastructure department alone, writers from
+   architecture, platform, network and security, and a design authority. The board learns whether it
+   works from a scorecard of the strategy's objectives. At the retailer, the CIO owns the strategy,
+   the design authority meets every Tuesday, and the six objectives became the infrastructure
+   scorecard reported to the board each year (Section 1.5).
+
+## I.2 Chapter 2. Knowing the Infrastructure Estate
+
+1. Compare discovery from hypervisor managers, cloud asset APIs, network scans and endpoint agents
+   with the configuration management database, and reconcile so that one host found by three sources
+   becomes one record. Counting only what the CMDB knows leaves the strategy blind. The retailer's
+   first discovery found about 1,900 instances where the CMDB listed 1,540; after six months of
+   weekly reconciliation, 98 % matched a record and 96 % had an owner (Section 2.1).
+2. Keep a contract register that shows each infrastructure contract's end and notice dates to those
+   who plan, because contract dates are often the real constraints of the strategy: a data centre
+   exit that misses a lease notice date costs another five years of rent. The retailer's register
+   listed 63 contracts worth about 34 million euros a year; the primary data centre lease needed 18
+   months' notice, and the store network contract ran to the end of year 2 with an early-exit fee of
+   about 1.2 million euros (Section 2.2).
+3. Collect flows long enough to see monthly and quarterly jobs, usually 30 to 90 days, and review
+   unexpected flows with the application owners; a one-week window misses jobs that run less often.
+   The retailer collected flows for 60 days in halls B and C and found 214 undocumented
+   dependencies, including a nightly payment reconciliation job that read a file share; hall A was
+   not covered (Section 2.3).
+4. Rank unsupported components by support status, network exposure, data sensitivity and the
+   importance of the services that depend on them. Components that a planned migration will retire
+   within the support gap may need only extended support; components that will stay must be
+   upgraded. The ranking keeps money away from systems about to be retired and feeds the roadmap
+   (Section 2.4).
+5. An asset with no owner should be given a deadline to be claimed and then switched off, with the
+   inventory kept current rather than produced once. After its first discovery the retailer found 71
+   instances with no owner and gave owners 30 days: 49 were claimed, the rest were switched off, and
+   three of those were found to be needed and restarted within a day (Section 2.5).
+
+## I.3 Chapter 3. Sourcing Models and Provider Selection
+
+1. Ask each SaaS supplier which provider and region host it, because moving an application to SaaS
+   removes servers from the inventory but not risk: several suppliers may run on the same
+   hyperscaler region and create concentration the enterprise cannot see without asking. In year 0,
+   two of the retailer's SaaS services (among its file-transfer service, HR system and identity
+   service) ran in the same hyperscaler region as its own workloads (Section 3.1).
+2. A posture is a decision when the enterprise chose, for itself and for each tier of workload, how
+   many providers to use, from its risk appetite, regulation, skills, scale and workloads. Multi-
+   cloud by accident, where each acquisition and team brings its own provider, is history. The
+   retailer chose a primary provider with exit plans and one time-limited exception, the online
+   division's analytics platform until its contract ended in year 2 (Section 3.3).
+3. Weight exit explicitly beside fit, commercial terms and risk, and demand evidence for each
+   criterion (a document, a test result or a reference call) rather than counting features. An
+   enterprise that signs without exit terms cannot use its exit plans later. The retailer weighted
+   fit 30 %, commercial 30 %, risk 25 % and exit 15 %, and the board accepted the result with the
+   exit plans of Chapter 18 as a condition (Sections 3.4 and 3.6).
+4. Look for evidence on who holds the keys, who can push updates and what happens if the parent
+   company is ordered to act, because the real independence of a hyperscaler's sovereign offering
+   varies. Chapter 17 shows how to assess these questions (Section 3.1).
+5. Start the selection early enough to finish before the renewal, with time for proofs of concept on
+   representative workloads; a selection run after a deal is agreed is only a formality. The
+   retailer's selection took 14 weeks from requirements to signature, with three representative
+   workloads on each short-listed provider, and the next one is due before the following renewal
+   three years later (Sections 3.5 and 3.6).
+
+## I.4 Chapter 4. Business Cases, Contracts and Licensing
+
+1. Build a full baseline that includes costs paid by facilities and finance as well as by
+   technology: power and cooling, rent or depreciation, network, licences, managed services, staff
+   and planned refreshes. When power, rent and refresh are missing, cloud looks expensive. The
+   retailer's five-year case for the data centre exit included about 2.1 million euros a year of
+   power and cooling paid by facilities, which earlier technology budgets had never shown (Section
+   4.1).
+2. Commit the part of the forecast you are confident of rather than the full migration plan, because
+   an unmet commitment is a debt to the provider that makes leaving expensive; manage it over time
+   in a register with quarterly reviews. The retailer committed about 38 million euros over three
+   years (minimums of 10, 13 and 15 million) against a forecast rising to about 19 million a year,
+   with one carry-over of unused amounts and release terms, and paid no penalty when wave three
+   slipped (Sections 4.2 and 4.6).
+3. Check each critical contract against a list of required clauses, such as exit assistance, data
+   export and notice of changes, instead of accepting a provider's standard online terms for a
+   service that runs checkout. The retailer's legal team required eleven clauses in every
+   infrastructure contract above 500,000 euros a year, and seven were missing from the old cloud
+   agreement (Section 4.3).
+4. Check licence metrics before the move: a database licensed for one large physical server may need
+   many more licences when split across cloud instances, and the difference can exceed the
+   infrastructure cost. The retailer found that moving its two largest database clusters one to one
+   would have doubled their licence cost, about 900,000 euros a year more; one cluster moved to
+   dedicated hosts with existing licences and the other was replatformed to a managed open-source
+   database (Sections 4.4 and 4.6).
+5. List the channels: a model developer's service under the developer's terms, a cloud catalogue
+   under the enterprise's cloud agreement, and open-weight models on the enterprise's own
+   infrastructure under the model's licence. Personal accounts under consumer terms may allow
+   retention and training on confidential data. The retailer offered model access only through its
+   cloud provider's catalogue and one developer's enterprise service, both behind its model gateway,
+   with enterprise terms that excluded training on its data (Section 4.5).
+
+## I.5 Chapter 5. Workload Placement Strategy
+
+1. Ask which functions must keep working during a network outage, such as a till that must sell
+   offline, and which only have chatty dependencies or habits that make local placement seem
+   necessary. Local operations stop when local systems fail whatever the cloud's availability, so
+   only their critical functions need edge placement. At the retailer, autonomy sent the till and
+   store stock systems to the edge; the rest went to central places (Sections 5.1 and 5.3).
+2. Look for steady, very large loads, whose cost on owned or dedicated hardware can be lower once
+   transfer charges and staff are counted; variable and growing loads usually cost less in the
+   cloud. Most enterprises repatriate only a few workloads, often only their steady base. The
+   retailer's year-2 review moved back one workload, a 380 TB image archive with steady access, and
+   solved two other candidates by storage tiering in place (Sections 5.1 and 5.4).
+3. A placement record states where a workload runs, why, and when the decision will be reviewed,
+   with the filters and scores that led to it recorded in the inventory. Without it, later teams
+   cannot tell a reasoned placement from an accident. The retailer's plan for 150 applications gave
+   the migration programme a target for each application and fixed the colocation need after the
+   data centre exit at about 12 racks (Section 5.5).
+4. Every exception should carry a reason, the alternative considered, an owner, design-authority
+   approval and an expiry or review date, be registered in the inventory and appear in a yearly
+   report to the strategy owner. An exception with no expiry date is a second policy nobody approved
+   (Section 5.5).
+5. Core business systems often follow the vendor's roadmap as much as the enterprise's preference,
+   so check which places and dates the vendor supports before choosing. They are often the last to
+   move and the most expensive to move wrongly. The retailer's 150 applications included 23 core
+   systems (Section 5.3).
+
+## I.6 Chapter 6. Data Centre Strategy
+
+1. Give each facility one of four futures (keep, consolidate, colocate or exit) with a date and a
+   reason, based on its age, plant condition, capacity, costs, lease terms and risks, and review the
+   choice when facts change. Refreshing plant in a facility that will close wastes money. In year 0
+   the retailer's owned primary data centre, built in 2009, faced a cooling replacement of about 2.4
+   million euros in year 2; it chose exit and handed the building over in month 30 (Sections 6.1 and
+   6.6).
+2. Inventory shared services early, such as network hubs, backup, directory and time services,
+   because no application owner claims them and missing one can cut off stores or offices after the
+   facility closes. The retailer's exit covered 34 network and shared services; the store WAN hub
+   and the store backup system were the hardest to move, and its closing report recommended
+   inventorying shared services in the first month of any future exit (Sections 6.3 and 6.6).
+3. Name a standard availability class in the contract, which is easier to verify than a promise of
+   "high availability", and match it to the workloads instead of paying for the highest tier
+   everywhere. Most workloads are better protected by spreading across two facilities or zones than
+   by one facility of the highest class. The retailer's colocation site was concurrently
+   maintainable and certified to ISO/IEC 27001 (Section 6.2).
+4. Check the power and cooling each rack can draw before buying dense hardware: traditional racks
+   draw 5 to 10 kW, modern general compute 10 to 20 kW, and AI accelerator racks from tens of kW to
+   more than 100 kW with liquid cooling. A hall built for 8 kW per rack cannot take racks that need
+   40 kW, and the servers wait in boxes while works are planned (Section 6.4).
+5. The few engineers who know the power, cooling and building plant are a risk in any exit, because
+   their knowledge is needed until the last day. The retailer gave retention bonuses to its five
+   data centre engineers, payable on the handover date, and four took roles in the cloud platform
+   and colocation teams afterwards (Section 6.5).
+
+## I.7 Chapter 7. Private and Hybrid Cloud
+
+1. Count the workloads that must stay on premises for law, latency, licences or cost and their
+   expected lifetime, because a private cloud for a shrinking estate rarely pays. In year 0 the
+   retailer ran 980 virtual machines on 46 hosts in its primary data centre and 140 in colocation,
+   all on one platform; fewer than 60 workloads would stay after year 3, so it chose simple
+   virtualization with automation and ran one hypervisor from month 29 (Sections 7.1, 7.2 and 7.6).
+2. List backup, monitoring, automation and networking tools that depend on the hypervisor, and the
+   skills of operations staff, because the cost of a hypervisor move lies less in converting images
+   than in replacing those tools and skills. The retailer's first move of the colocation estate was
+   paused when a test showed that its backup tool did not support the new hypervisor's snapshots;
+   replacing the tool took two months (Sections 7.1 and 7.6).
+3. A private cloud run as a product has an owning team with users, a roadmap and service levels, and
+   measures time to provision and the share of requests fulfilled by self-service. A request form on
+   top of virtualization is not a private cloud. The retailer decided not to build one for its small
+   remaining estate (Section 7.2).
+4. A provider's hybrid stack pays only in a few use cases; many workloads with location needs are
+   served by a nearby region or a regional provider, and a stack that stops new deployments during
+   an outage gives less autonomy than it seems. The retailer evaluated its primary provider's hybrid
+   stack for stores and rejected it: the smallest configuration cost more per store per year than
+   the whole store kit it planned (Section 7.4).
+5. Compare identity and privileged access, automation, observability and security policy across
+   places, because separate tools per place create orphan accounts, inconsistent controls and
+   incidents between teams. Reducing the number of platforms helps: the retailer ran three
+   hypervisors in year 0, one from an acquisition, and by year 3 ran one, plus Kubernetes in the
+   cloud and at the edge (Section 7.5).
+
+## I.8 Chapter 8. Edge, Stores and Workplace Infrastructure
+
+1. A workload belongs at the edge only if it meets at least one reason: autonomy (tills that must
+   sell during a WAN outage), latency (machine control and scanning), bandwidth (video and sensor
+   streams too large to send) or local rules on data. Everything else should leave, because edge
+   sites are expensive to run. The retailer's stores had to keep selling for 2 hours without the
+   network, and after the new kit no store system needed an exception to the cloud principle
+   (Sections 8.1 and 8.6).
+2. Count hardware models and kit versions per site type; a standard kit fixes hardware models and
+   spares, images, network configuration and workload versions, with few variants and a lifecycle
+   plan for each version. In year 0 the retailer's stores ran 260 servers of seven hardware models
+   bought over nine years; after rollout of the standard kit, store server models fell from seven to
+   one (Sections 8.2, 8.3 and 8.6).
+3. Measure the time from release to the last site, rolling out in rings and away from peak trading
+   instead of a big-bang update. In the retailer's pilot of central management in 12 stores, a till
+   software update took two days to roll out instead of three weeks (Section 8.3).
+4. List file servers, print servers, directory services, virtual desktops and desktop images that
+   sit in the facility due to close, because they are rarely in the application inventory and every
+   employee notices when they break. The retailer's virtual desktops served 600 call centre and
+   contractor users from the primary data centre and were replaced by a cloud desktop service in
+   wave 4 (Section 8.4).
+5. Track field visits per month beside incidents per site and per kit, time to restore, cost per
+   site and the share of sites on the current kit; a high count usually points to old, mixed
+   hardware. Before the new kit, the retailer's managed service provider made about 310 field visits
+   a month to stores; after rollout they fell to about 90, and edge cost per store fell by about a
+   quarter (Sections 8.5 and 8.6).
+
+## I.9 Chapter 9. Migration and Modernization Portfolio
+
+1. Give every application a disposition (retire, retain, rehost, relocate, replatform, refactor or
+   repurchase) with an owner, and look first for applications no longer needed, which are the
+   cheapest to migrate. In wave 1 the retailer moved seven applications: two replatformed, three
+   rehosted, one replaced by SaaS and one retired (Section 9.1).
+2. Rehosting meets deadlines such as a lease end but carries over inefficiencies and technical debt,
+   so every rehosted application needs a later modernization decision, or it may cost more in the
+   cloud than before. A programme that rehosts everything and never returns to modernize is the
+   "lift and shift forever" pitfall (Section 9.1).
+3. Check interfaces and batch chains that cross the boundary between the data centre and the cloud,
+   and test them end to end before cut-over; move shared services and network hubs in time for their
+   dependants. After wave 1 cut-over, the retailer's replenishment overran its batch window by 3
+   hours because one ERP interface stayed in the data centre (Sections 9.2 and 9.6).
+4. Plan the hardest applications early, even if they move late, and move one hard application in a
+   middle wave to expose problems while there is time; programmes that leave them to the end usually
+   miss their deadline. The retailer planned its ERP and warehouse systems from the start (Section
+   9.2).
+5. Report decommissioned servers beside migrated ones, because a programme can report many
+   migrations while the data centre stays full; set decommissioning criteria after a dual running
+   period of two to four weeks. After wave 1 the retailer's dashboard showed seven applications
+   migrated but only 31 of 64 servers switched off, because two owners delayed approval; the
+   decommissioning rate then became the headline measure (Sections 9.2, 9.5 and 9.6).
+
+## I.10 Chapter 10. Enterprise Network Strategy
+
+1. Describe the network as a catalogue of services (site connectivity by site type, internet
+   breakout, remote access, cloud connectivity, wireless, DNS and addressing, traffic protection),
+   each with an owner, service levels and a cost, because circuits and devices mean nothing outside
+   the network team. Service levels state availability by site type, latency and loss on key paths,
+   recovery times and support hours, linked to impact tolerances (Section 10.1).
+2. Measure traffic by site type and direction, and the shift from data centre to cloud and SaaS. The
+   retailer's first network principle was that store traffic goes to cloud and SaaS through local
+   breakout, inspected in the cloud, and no longer through the data centre; by the end of year 2 all
+   stores used the new WAN and local breakout (Sections 10.1, 10.3 and 10.6).
+3. Campus, branch, data centre, cloud and internet edge domains are often designed by different
+   teams, and cloud networks grow fast and differently per team, which leads to overlapping
+   addresses and uncontrolled paths. The retailer's network had five domains and four teams: a
+   managed service provider for stores and warehouses, the internal network team for offices, the
+   infrastructure team for the data centre and the cloud platform team for cloud networks (Section
+   10.2).
+4. Build the network roadmap from carrier contract end dates and notice periods, equipment end of
+   support and migration dates, because most changes are cheapest when aligned with contract ends; a
+   roadmap that plans a new WAN before the current contract ends pays an early exit fee. The
+   retailer's roadmap anchored on the store WAN contract ending in year 2, the data centre exit in
+   month 30 and the store kit rollout (Section 10.5).
+5. Put migration waves and network changes in one roadmap so that dependencies such as a wave that
+   needs the new WAN are visible and the programmes plan together. The retailer's roadmap tied the
+   store WAN, the data centre exit and the store kit together, and network and telecom costs fell
+   from about 9 million to about 7.6 million euros a year (Sections 10.5 and 10.6).
+
+## I.11 Chapter 11. Wide-Area Networking
+
+1. Measure traffic to SaaS and cloud services by path: without local breakout it travels to a
+   central site and back out, adding latency and loading central internet links. Before breakout,
+   the retailer's store traffic to its collaboration suite went through the data centre, adding
+   about 40 ms, and central internet links ran at 90 % in peak hours; after the new WAN, that
+   latency fell by about 40 ms (Sections 11.3 and 11.6).
+2. Choose transport by site type (for stores, one fibre or broadband link plus cellular backup,
+   which uses a different physical path and survives a cut cable) and test failover on a schedule,
+   because untested failover often fails. In year 0 the retailer's stores had no backup links, and a
+   five-hour carrier outage in one country stopped card payments in 31 stores (Sections 11.1 and
+   11.5).
+3. The enterprise should define application policies (which links, priority and path for each kind
+   of traffic) from its own traffic classes before rollout; vendor default classes can put till
+   traffic in generic web, competing with video. At the retailer, the managed service provider
+   operated the SD-WAN, and the retailer's network team owned the policies (Section 11.2).
+4. Know the provider's points of presence where traffic is inspected, because inspection means
+   decrypting traffic in that location, under that country's law; keep payment traffic out of
+   breakout where its compliance scope requires (Sections 11.3 and 11.4).
+5. Set the offline time from each site type's impact tolerance and design offline operation to
+   match: local processing for tills and payment with store-and-forward, local reference data,
+   defined offline limits and tested reconciliation. The retailer's stores had to sell for 2 hours
+   without the network (Sections 11.5 and 11.6).
+
+## I.12 Chapter 12. Connecting Sites and Clouds
+
+1. Count interconnects and locations for every important service, because a single interconnect is a
+   single point of failure for every service that crosses it; important services need at least two
+   locations. The retailer's first interconnect was a single 1 Gbit/s link that every migrated
+   service needing the ERP depended on; by month 28 it had four 10 Gbit/s links, with traffic
+   planned on 20 Gbit/s so a location could fail without congestion (Sections 12.1 and 12.6).
+2. List the network roles of each facility due to close (carrier and cloud interconnects, partner
+   links, VPN concentrators, internet edge) and move them to colocation hubs, where carriers and
+   clouds already are. All the retailer's hub roles left the data centre by month 28, two months
+   before the exit (Sections 12.2 and 12.6).
+3. Inventory partner links early, because moving them is part of every exit and often the slowest
+   part: partners must change too, and a payment processor may need four months. In year 0 the
+   retailer had 14 partner links, from payment processors, two logistics providers and its largest
+   suppliers, all ending in the data centre (Section 12.2).
+4. A network landing zone makes the right network the default: each account receives its network
+   from the region's transit hub, with inspected paths, instead of each team building its own
+   network with overlaps and open paths. At the end of wave 1 the retailer's landing zone gave each
+   of its 42 accounts a network from its region's transit hub, with traffic between production and
+   non-production and all internet egress inspected (Section 12.3).
+5. Anyone with network-level VPN access, because an attacker who steals a VPN credential reaches the
+   whole network; with zero trust application access, the attacker reaches only the applications
+   that account can use, and partners should get application access only. In year 0 the retailer's
+   2,100 remote users and about 300 partner accounts used VPN concentrators in the data centre
+   (Section 12.5).
+
+## I.13 Chapter 13. Addressing, Naming and Network Standards
+
+1. Check cloud networks against one address plan, because cloud defaults often pick the same private
+   ranges and overlap when networks join. In year 0 the retailer's cloud team had used the
+   provider's default range in 19 of its first 31 accounts, which overlapped each other and two
+   country store ranges; by the end of year 2 no internal ranges overlapped and cloud accounts
+   received ranges from the plan in minutes (Sections 13.1 and 13.6).
+2. Reserve address space for partners and acquisitions, with a translation process, so that others
+   can connect without readdressing. The retailer's 40 acquired stores used the same 192.168.x range
+   in every store; its new address plan included an acquisition block, which it kept with its
+   translation process for future acquisitions (Sections 13.1 and 13.6).
+3. Know where IPv6 runs and manage it like IPv4, with firewall rules, monitoring, address management
+   and training, or disable it where it is not managed rather than leave it on by default. The
+   retailer enabled dual stack on its public web shop and APIs in year 1, and its new Kubernetes
+   clusters used IPv6 internally in year 2 (Section 13.2).
+4. Design one resolution path across places, with private zones in each cloud, zones for on-premises
+   systems and forwarding between them, because many migration incidents are DNS incidents: a cloud
+   workload cannot resolve an on-premises name, or a store resolves an old address (Section 13.3).
+5. A network source of truth holds the intended network, separate from what discovery finds, and
+   drives automation; an IP address management tool used by automation stays accurate because
+   allocations cannot happen without it. A source of truth that is 80 % right is not trusted. The
+   retailer adopted an open-source source of truth in year 1, and by the end of year 2, 98 % of
+   store devices matched their recorded intent (Sections 13.1 and 13.5).
+
+## I.14 Chapter 14. Network Sourcing and Wireless
+
+1. Keep an inventory of carriers and circuits linked to sites, with contract ends, and choose a
+   sourcing model: a single carrier per country, an aggregator covering many local providers, or a
+   mix, with cellular providers chosen for coverage. Agreements where each site runs on its own term
+   hide exit fees. In year 0 the retailer had nine carriers, one per country, for stores (Section
+   14.1).
+2. Check invoices against an inventory of circuits and services linked to sites, because circuits
+   for closed sites are commonly billed for years and tracking pays for itself. The retailer's
+   inventory found 23 circuits still billed for closed sites and offices, costing about 160,000
+   euros a year, and cancelled them (Sections 14.1 and 14.6).
+3. Write exit clauses into managed network contracts (documentation, configuration exports,
+   knowledge transfer and an overlap period), settle ownership of equipment and licences at contract
+   end, and keep policies and design knowledge in house, because network transitions fail on missing
+   documentation and tied equipment. At the retailer, the managed service provider operated the SD-
+   WAN while the retailer's network team owned the policies (Section 14.2).
+4. Describe Wi-Fi needs by site type: in stores, handhelds, electronic shelf labels, tablets and
+   staff and guest access; in warehouses, scanners, vehicle terminals and robots, with coverage
+   between high racks and in cold rooms, where on-site surveys are needed; plus roaming without
+   drops for voice and scanners (Section 14.3).
+5. Use your own measures as well as the supplier's: suppliers measure their own part, while users
+   feel the whole path, so experience measures show whether the network serves the business, and
+   regular reviews make suppliers accountable. The retailer measured store link incidents with its
+   own SD-WAN telemetry; they fell by about 60 % in the first year (Sections 14.5 and 14.6).
+
+## I.15 Chapter 15. Cloud Operating Model and Organization
+
+1. Measure the wait from request to a ready account or network; a central team that builds
+   everything becomes a gatekeeper whose queue grows, and teams then work around it. In year 0 the
+   retailer's cloud team of 11 people built and ran all 31 accounts and new accounts took two to
+   three weeks; by year 3, creation took under an hour for non-production and one day for production
+   (Sections 15.1 and 15.6).
+2. Weekly change boards for every cloud change slow delivery and do not reduce risk; automated
+   tests, peer review and standard changes do more, and only changes with wide impact should still
+   go to a board. The retailer moved 80 % of cloud changes to automated standard changes; only
+   network core, identity and production database schema changes still went to a board (Section
+   15.3).
+3. Compare the configuration database with discovery, and feed records from code, cloud APIs and
+   fleet platforms instead of hand entry after each change. The retailer's configuration database
+   listed 1,540 instances in year 0 against about 1,900 found by discovery; after records were fed
+   automatically, the gap closed to under 2 % (Section 15.4).
+4. Plan reskilling from data centre and server roles into platform, migration and edge roles through
+   training and practice, rather than buying all cloud skills from partners. The retailer offered
+   its five data centre engineers and nine server administrators rotation into those teams; by year
+   3 eleven held new roles, and three left with agreed packages (Sections 15.2 and 15.6).
+5. Record it in a decision rights table, reviewed over time, so that somebody owns each decision.
+   The retailer's table had 24 rows: product teams decided instance choices and scaling within
+   guardrails, while new providers and commitments above 1 million euros were reserved for the CIO
+   (Section 15.5).
+
+## I.16 Chapter 16. Landing Zones, Identity and Guardrails
+
+1. An account from a vending pipeline is ready in minutes with all foundations: the right group, a
+   network from the address plan attached to the transit hub, roles and federation, logging,
+   security services, budgets, tags and inventory records. Manual setup takes weeks and varies by
+   engineer. The retailer moved from manual vending in two to three weeks to a pipeline that
+   delivered non-production accounts in under an hour and production accounts in a day (Sections
+   16.5 and 16.6).
+2. Group accounts by environment and sensitivity, not by department, and move accounts with policy
+   checks; accounts at the root escape group policies. The retailer's hierarchy had five groups
+   (production, non-production, sandbox, payment-related and shared), and in year 0, 9 of its 31
+   accounts sat at the root, outside any group (Section 16.2).
+3. Review standing privileged access and replace it with just-in-time administration, keeping a
+   tested break-glass account for when federation fails. In year 0 the retailer had 61 human
+   administrators with standing access; by year 2, administration was just-in-time (Section 16.3).
+4. Keep an inventory of remaining keys with owners and expiry, ban long-lived keys by policy and
+   give workloads roles, federation and short-lived tokens instead. In year 0 the retailer had 380
+   long-lived keys, 112 of them unused for 90 days; by year 2 no human held a long-lived key
+   (Section 16.3).
+5. Write guardrails as code with reviews and tests against sample resources, test new policies in a
+   non-production group and announce them before enforcing, then roll out in stages across groups. A
+   policy that denies a resource type in all accounts at once can break twenty pipelines on a Monday
+   morning. The retailer's guardrails grew to 34 preventive and 60 detective policies on all
+   accounts, all as code (Section 16.4).
+
+## I.17 Chapter 17. Sovereignty, Regulation and Data Residency
+
+1. Clarify the question before answering it: who asks (board, customer, regulator, works council),
+   what they fear (foreign access, disruption, lock-in, publicity), which data and services they
+   mean, and split it by dimension: data, operations, law and technology. Treating sovereignty as
+   one word leads to moving everything to a sovereign partition. The retailer's board asked whether
+   its data was safe from foreign governments and whether a foreign decision could stop its
+   business, so the assessment split the question into data access and continuity (Sections 17.1,
+   17.5 and 17.6).
+2. Keep a register of legal and contractual commitments (data location clauses, privacy notices,
+   franchise and partner agreements, sector rules) linked to data and workloads, so that a new
+   platform does not break a forgotten promise. The retailer's pharmacy concessions in two countries
+   held prescription data under national health data rules and needed a certified hosting service in
+   each country (Sections 17.3 and 17.6).
+3. Check who holds the keys and where key services are operated, because a provider that operates
+   the keys could still be compelled to use them. The retailer's first design used the provider's
+   key service; for its five most sensitive workloads it moved to an external key manager held by
+   the retailer, at the cost of some latency and a new operations runbook (Sections 17.4 and 17.6).
+4. Treat it as a continuity question with the legal sovereignty dimension: foreign laws can compel
+   providers to disclose data or stop services. Answer it with levels per workload, controls such as
+   exit plans, and residual risk accepted by the accountable owner. About 75 % of the retailer's
+   workloads were heading to one hyperscaler; its board accepted the residual exposure with controls
+   and a yearly review (Sections 17.1 and 17.6).
+5. Ask the limit questions before choosing: who can push updates and can you delay them, how long
+   the service runs if links to the parent are cut, who holds keys, which services are missing, and
+   what contracts say about foreign orders. The retailer's provider's EU sovereign partition lacked
+   two managed services the order platform used and would have cost about 15 % more, so the board
+   rejected moving everything there (Sections 17.4 and 17.6).
+
+## I.18 Chapter 18. Concentration, Exit and Provider Risk
+
+1. Map important business services, not spend, to the providers, regions and managed services they
+   depend on, including where SaaS suppliers host, in a matrix of shared dependencies. After the
+   data centre exit, 19 of the retailer's 23 important-service applications depended on its primary
+   provider, and its identity service and two SaaS suppliers ran in the same provider region
+   (Section 18.1).
+2. Grade providers in tiers by the importance of the services they support, keep a register of
+   arrangements, and assess tier 1 providers with more than a questionnaire. The retailer's register
+   listed 63 infrastructure contracts, 7 of them tier 1: the primary and second clouds, two
+   colocation operators, the WAN provider, the security service edge provider and the identity
+   service (Section 18.2).
+3. Export important data regularly in open formats, hold backups outside the provider or in a
+   separate account with separate credentials, estimate transfer times and test restores. The
+   retailer measured 22 hours to restore its order data and four days to rebuild the order platform
+   at a European provider (Sections 18.3 and 18.6).
+4. Rebuild tests reveal dependencies on provider services that portable designs miss, such as
+   messaging, secrets and identity. The retailer's first rebuild of the order platform failed on day
+   one because the application read secrets from the primary provider's secrets service; with a
+   portable secrets store added, the second attempt reached smoke tests in four days (Sections 18.4,
+   18.5 and 18.6).
+5. Evidence means a register, an owner and plan per important service, data held outside the
+   provider and measured times from real tests, not plans on paper. The retailer's auditors, with
+   NIS2 supervisory guidance asking the same question, accepted an exit position built on measured
+   restore and rebuild times, with one recommendation: to test payment reconciliation the next year
+   (Section 18.6).
+
+## I.19 Chapter 19. Infrastructure Resilience Strategy
+
+1. Check tier 0 shared foundations such as identity, networks, DNS and key management, which must be
+   at least as resilient as the most important service that uses them; a tier 1 service on a tier 3
+   foundation fails with the foundation. The retailer's six important business services had
+   tolerances of 2 to 72 hours; its 23 important-service applications were tier 1, and identity, the
+   transit hubs, DNS and key management were tier 0 (Section 19.1).
+2. Check that the deployment pipeline, container registry and other delivery tools run in the
+   recovery region too, because a service that fails over to a second region still depends on them.
+   The retailer's tier 1 services ran in three zones of the primary region, with recovery to a
+   second EU region within 4 hours (Section 19.2).
+3. Keep immutable copies that cannot be changed or deleted for a retention period even by
+   administrators, in a separate domain from production, because ransomware operators delete backups
+   they can reach. The retailer's recovery vault ran in a separate cloud organization and recovered
+   important services in about 22 hours against a 24-hour target (Section 19.3).
+4. Set offline operation from each site type's impact tolerance and keep procedures and contact
+   lists available offline. The retailer's stores were designed to sell offline for 2 hours and
+   warehouses could pick from cached orders for four hours; in a real outage stores ran offline for
+   3 hours 20 minutes, and the review set the store offline design to 4 hours (Sections 19.4 and
+   19.6).
+5. Test regional failover of tier 1 services as well as component tests, and measure the time. In a
+   partial outage of about seven hours on a November Saturday in year 3, the retailer decided to
+   fail over at 0:45, and online ordering recovered in 2 hours 50 minutes, within its 4-hour
+   tolerance (Sections 19.5 and 19.6).
+
+## I.20 Chapter 20. Infrastructure Standards and Lifecycle
+
+1. Count base images and versions in use from the standards catalogue and discovery; images built by
+   each team multiply the work of every patch. In year 0 the retailer had 17 server base images and
+   41 container base images in use, and the worked example reduced them to four standard base images
+   (Sections 20.2 and 20.6).
+2. Rebuild images weekly and on critical patches, redeploy cloud workloads within a set window such
+   as 14 days, and patch in place only long-lived systems that cannot be redeployed. A critical
+   vulnerability in a common library took the retailer 37 days to patch across the cloud estate in
+   year 0; by year 2 it took six days (Sections 20.2 and 20.6).
+3. Report systems past or near end of support by area and owner, and plan large upgrades early,
+   because operating system major versions take a year or more across an estate; buying extended
+   support year after year can end up costing more than the upgrade. Discovery in year 0 found 118
+   servers past extended support at the retailer, 74 of them in the data centre due to close
+   (Section 20.5).
+4. List agents and collectors per server and remove duplicates, because each agent costs resources,
+   licences and patching, and many estates run five agents where two would do. The retailer's
+   servers ran up to six agents in year 0; the standard set was cut to three, with telemetry in open
+   formats (Section 20.4).
+5. Align hardware refresh with placement decisions, because many enterprises buy servers for
+   applications that migrate a year later; refresh by budget cycle puts new servers into facilities
+   that will close. The retailer replaced its store server refresh with the standard store kit and
+   refreshed colocation hardware once, only for the systems staying after year 3 (Section 20.3).
+
+## I.21 Chapter 21. Sustainable Infrastructure
+
+1. Measure the whole technology footprint across scopes, including manufacturing and disposal of
+   devices in scope 3, not only data centre electricity; manufacturing of devices is often the
+   largest part. The retailer's technology footprint in year 0 was about half devices, a third data
+   centres and the rest cloud and networks (Section 21.1).
+2. Find unused and idle servers, storage and network equipment through discovery, confirm with
+   owners and switch them off, because idle servers still draw a large share of their peak power and
+   switching them off is the cheapest efficiency measure (Section 21.2).
+3. Where data, latency and law leave placement free, choose regions with lower-carbon electricity:
+   the same workload can emit several times more in one region than another, so this is a cheap gain
+   (Section 21.3).
+4. Review refresh cycles with failure and support data instead of by habit, and extend device life
+   through battery and part replacement where failure rates allow. The retailer extended handheld
+   refresh from four to five years, and at the data centre exit resold about 30 % of released
+   equipment, kept 10 % as spares and recycled the rest with certificates (Section 21.4).
+5. Include AI workloads in the footprint and measure them, because they can grow faster than
+   planned. In year 3 the retailer's AI workloads added about 6 % to the technology footprint,
+   partly because a team used the largest available model for simple classification; the fix added
+   model size guidance to the AI platform and measured emissions per request (Section 21.6).
+
+## I.22 Chapter 22. AI and Accelerated Infrastructure Strategy
+
+1. Forecast demand per AI workload and choose the channel by its shape: steady, high-volume work can
+   justify reserved or provisioned capacity, batch training fits spot capacity with checkpoints, and
+   paying per token forever for a high-volume task lets costs grow with use. The retailer's agent
+   copilot used a model service through its gateway, demand forecasting trained weekly on spot
+   capacity with checkpoints, and video analytics ran on accelerators built into the store kit
+   (Sections 22.1 and 22.2).
+2. Specialized GPU clouds add capacity when the primary cloud is short or expensive, and capacity in
+   a second region of the same provider is another source; each new provider needs the same controls
+   on data. The retailer evaluated a GPU cloud for forecasting training but kept one provider
+   because spot capacity in its primary cloud proved sufficient (Section 22.3).
+3. Size quotas for peak weeks and request increases weeks ahead, with provisioned throughput, load
+   spread across regions or accounts and monitoring of throttling, because many AI launches fail on
+   quotas, not models. In the second week of December the retailer's copilot hit its regional quota
+   at peak hours; raising it took five days, and the fix added a gateway route to the same model in
+   the second EU region (Sections 22.4 and 22.6).
+4. Put a gateway in the path to every model, with private endpoints and inspected egress, and block
+   direct calls elsewhere. The retailer's AI workloads reached models only through its gateway,
+   which routed to its primary cloud's catalogue and one developer's enterprise service, and landing
+   zone policies blocked direct calls to other model endpoints (Section 22.4).
+5. Confirm power and cooling before ordering dense hardware: an accelerator cluster ordered for a
+   colocation cage can wait nine months for power the operator cannot supply. At the edge, small
+   models run on accelerators built into site hardware within limited power and cooling (Sections
+   22.1 and 22.5).
+
+## I.23 Chapter 23. Measuring and Evolving the Estate
+
+1. Outcome indicators show results, such as cost per order, recovery within tolerance and time to
+   provide an environment; activity indicators, such as applications migrated, tickets closed and
+   accounts created, explain outcomes but never replace them. Keep the scorecard to about a dozen
+   outcome indicators. The retailer's scorecard had 12 indicators, two per dimension, each with an
+   owner, a target and a source (Section 23.1).
+2. Divide infrastructure cost by units of business, such as cost per order, per store or per
+   employee, and show total cost and volume beside it. In the retailer's three-year report, total
+   infrastructure cost appeared 12 % higher than in year 0 while online orders had grown by about 30
+   %; leading with total cost misled the board, so cost per order became the headline (Sections
+   23.1, 23.2 and 23.6).
+3. List assistants that draft and explain, agents that run diagnostics with read-only access, and
+   agents that make changes, which need strict limits, approvals, audit and mandates. The retailer's
+   operations team used an assistant for incident summaries and runbook drafts; from year 2 a read-
+   only agent ran diagnostics on production alerts, and in year 3 it could take six approved actions
+   in shared clusters (Section 23.3).
+4. Update the roadmap from scorecard results and reviews, aligned with contract renewals and
+   lifecycle dates, and bring decisions forward on triggers such as major renewals, acquisitions,
+   major incidents, new regulation or large price changes; a roadmap that never changes is not being
+   used (Section 23.4).
+5. Choose a few signals that would change a decision, such as provider prices and terms, regulation
+   and sovereignty, technology, energy and climate or market structure, and name the decision each
+   could change instead of tracking many trends and acting on none. The retailer's yearly strategy
+   review included a page of signals, each with an owner and a note on possible effects (Section
+   23.5).
+

@@ -131,7 +131,7 @@ The chapters are grouped in five parts, each answering one question.
   capacity and the measurement of the estate.
 - **Conclusions** draw the principles together. **Appendices A–D** provide the worked cases with the
   canonical facts, artifact templates, reference models and a review checklist. **Appendices E–H**
-  provide patterns and anti-patterns, a decision catalog, the standards cited and the glossary.
+  provide patterns and anti-patterns, a decision catalog, the standards cited and the glossary. **Appendix I** answers the review questions.
   **References** list the sources.
 
 Every chapter follows the same anatomy. It opens with when to use it and a key takeaway. Its
