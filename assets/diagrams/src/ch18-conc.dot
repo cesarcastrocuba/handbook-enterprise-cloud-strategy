@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- rankdir=TB; b [label="Important business\nservices"]; a [label="Applications"]; p [class="focal", label="Provider, region,\nmanaged service"]; s [label="SaaS suppliers\nand their hosts"]; b -> a; a -> p; a -> s; s -> p [style=dotted];
+digraph G {
+ rankdir=TB;
+ b [class="titled", label="Important business services\nand their applications"];
+ a [label="Applications"];
+ p [class="focal titled", label="Provider, region,\nmanaged service\nwhere concentration shows"];
+ s [class="titled", label="SaaS suppliers\nand where they host"];
+ sc [class="titled", label="Scenarios\nregional outage, service failure,\nsuspension, price, sanctions"];
+ r [class="titled", label="Yearly report\naccepted by the\nrisk committee"];
+ b -> a; a -> p; a -> s; s -> p [style=dashed]; p -> sc; sc -> r;
 }

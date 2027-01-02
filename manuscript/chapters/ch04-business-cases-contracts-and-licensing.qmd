@@ -32,7 +32,7 @@ before migrations, not after.
 ## 4.1 Building the Cloud Business Case {#sec-cloud-business-case}
 
 A business case for cloud or for a data centre exit must convince people who are not technologists.
-This section describes how to build one that holds.
+This section describes how to build one that holds. Figure 4.1 shows the full costs compared over one horizon and the benefits added to them.
 
 ![Figure 4.1 — A cloud business case compares full costs over one horizon and adds benefits that the board values](../../assets/diagrams/rendered/ch04-case.png){#fig-4-1 width="100%"}
 
@@ -170,9 +170,9 @@ Decide how to justify a data centre exit to the board.
 ## 4.2 Commitments, Discounts and Marketplaces {#sec-commitments-discounts-marketplaces}
 
 Cloud providers reward commitment with lower prices. This section explains the kinds of commitment
-and how to use them without losing flexibility.
+and how to use them without losing flexibility. Figure 4.2 orders the commitments from narrow to broad, each more flexible than the last.
 
-![Figure 4.2 — Kinds of commitment from narrow to broad, and the trade-off between discount and flexibility](../../assets/diagrams/rendered/ch04-commit.png){#fig-4-2 width="29%"}
+![Figure 4.2 — Kinds of commitment from narrow to broad, each more flexible than the last, with marketplace purchases counted against the agreement](../../assets/diagrams/rendered/ch04-commit.png){#fig-4-2 width="100%"}
 
 ### 4.2.1 Reservations and Savings Plans
 
@@ -275,7 +275,7 @@ Decide how much of the forecast cloud spend to commit.
 ## 4.3 Contract Terms That Matter {#sec-contract-terms-that-matter}
 
 Cloud and infrastructure contracts are long and mostly standard. A few clauses decide what happens
-when things go wrong. This section lists them.
+when things go wrong. This section lists them. Figure 4.3 groups the contract clauses by the risk each addresses.
 
 ![Figure 4.3 — Contract clauses grouped by the risk they address](../../assets/diagrams/rendered/ch04-terms.png){#fig-4-3 width="100%"}
 
@@ -383,9 +383,9 @@ Decide how to treat a provider's standard terms.
 ## 4.4 Software Licensing in the Cloud {#sec-software-licensing-cloud}
 
 Software licences written for physical servers do not always translate to cloud instances. This
-section covers the main issues.
+section covers the main issues. Figure 4.4 shows the licence choices open when a workload moves.
 
-![Figure 4.4 — Licence choices when a workload moves to the cloud](../../assets/diagrams/rendered/ch04-licences.png){#fig-4-4 width="77%"}
+![Figure 4.4 — Licence choices when a workload moves to the cloud](../../assets/diagrams/rendered/ch04-licences.png){#fig-4-4 width="100%"}
 
 ### 4.4.1 Licence Metrics in the Cloud
 
@@ -487,9 +487,9 @@ Decide how to license a commercial database moving to the cloud.
 ## 4.5 Contracts with AI Model Providers {#sec-contracts-ai-model-providers}
 
 Enterprises increasingly buy access to AI models through clouds and directly from model developers.
-This section covers the contract and access questions that belong to infrastructure sourcing.
+This section covers the contract and access questions that belong to infrastructure sourcing. Figure 4.5 shows the channels for buying model access and the check for each.
 
-![Figure 4.5 — Channels for buying model access and what to check in each](../../assets/diagrams/rendered/ch04-ai.png){#fig-4-5 width="80%"}
+![Figure 4.5 — Channels for buying model access and what to check in each](../../assets/diagrams/rendered/ch04-ai.png){#fig-4-5 width="100%"}
 
 ### 4.5.1 Channels for Model Access
 
@@ -501,7 +501,7 @@ developer's own service, a cloud provider's catalogue or models it runs itself.
 **What it includes.** A developer's service under the developer's terms. A cloud catalogue under the
 enterprise's cloud agreement, often with regional processing and the cloud's identity and network
 controls. Open-weight models run on the enterprise's infrastructure under the model's licence.
-Chapter 18 of the *Enterprise AI Governance Handbook* compares the channels in detail ({AIG:18}).
+The *Enterprise AI Governance Handbook*, {AIG:18}, compares the channels in detail.
 
 **Why it is needed.** The same model family can come under very different terms depending on the
 channel. Infrastructure sourcing decides which channels the enterprise supports and under which
@@ -563,8 +563,7 @@ models, through which channels and accounts.
 
 **What it includes.** Model access through approved accounts only, linked to the enterprise's
 identity. A model gateway that enforces policy, logs use and allocates cost. Network rules that
-block unapproved model endpoints. Budgets and alerts per team. Chapter 16 of the *Enterprise AI
-Governance Handbook* covers shared platforms and gateways ({AIG:16}).
+block unapproved model endpoints. Budgets and alerts per team. The *Enterprise AI Governance Handbook*, {AIG:16}, covers shared platforms and gateways.
 
 **Why it is needed.** Without control, teams sign up for model services with cards and send data
 under consumer terms. Central accounts and a gateway make the approved path the easy one.
@@ -607,13 +606,15 @@ options from the migration forecast, with sensitivity to a six-month delay.
 | Confident minimum (80 %) | ~38 million euros | About 2 points lower | Nil over three years (yearly gaps carried over) |
 | No commitment | None | None | Nil |
 
+: The retailer's commitment options
+
 **Decision.** The retailer committed about 38 million euros over three years, with yearly minimums
 of 10, 13 and 15 million. Unused amounts could move to the next year once, and marketplace purchases
 could count for up to a fifth of the total. The commitment would be released in part if the provider
 retired a service the retailer used or changed data location terms. Exit assistance and data export
-terms were attached as a schedule.
+terms were attached as a schedule. Figure 4.6 follows the commitment from forecast to the year-1 shortfall and the carry-over fix.
 
-![Figure 4.6 — Sizing the commitment: the confident minimum, the licence check before migration, and the year-1 shortfall. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch04-commit6.png){#fig-4-6 width="59%"}
+![Figure 4.6 — Sizing the commitment: the confident minimum, the licence check before migration, and the year-1 shortfall. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch04-commit6.png){#fig-4-6 width="100%"}
 
 **Licences.** The commitment model at first assumed that the two largest database clusters would
 move to standard instances. A licence review found that this would double their licence cost, about

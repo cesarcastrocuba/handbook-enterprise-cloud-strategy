@@ -1,0 +1,9 @@
+type: steps
+title: A migration factory
+alt: Applications move through standard steps, assess, plan and design, migrate and test, cut over and decommission, each run by a specialized team with templates, checklists, a backlog and metrics of throughput and quality.
+items:
+  - {label: Assess, text: assessment team}
+  - {label: Plan and design, text: templates and checklists}
+  - {label: Migrate and test, text: "migration engineering and testing teams", highlight: true}
+  - {label: Cut over, text: cut-over team}
+  - {label: Decommission, text: "old servers off"}

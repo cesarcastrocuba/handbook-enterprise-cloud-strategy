@@ -1,0 +1,8 @@
+type: steps
+title: From bills to unit costs
+alt: Bills and internal costs are allocated through tags and rules to services, divided by business units such as online orders, stores and employees, and compared over time and with benchmarks; cost per order was the headline in the board report.
+items:
+  - {label: Bills and internal costs, text: "cloud, colocation, licences"}
+  - {label: Allocation, text: "tags and rules per service"}
+  - {label: Unit costs, text: "per online order, store, employee", highlight: true}
+  - {label: Trends and benchmarks, text: "used in placement and business cases"}

@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; c [label="Component tests:\nfailover, restore"]; s [label="Service tests:\nregion failover"]; v [class="focal", label="Isolated recovery\nexercise"]; e [label="Enterprise exercise\nwith business"]; c -> s; s -> v; v -> e;
-}

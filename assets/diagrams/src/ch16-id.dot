@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; e [label="Enterprise identity\nprovider"]; f [label="Federation\nto clouds"]; r [label="Roles per account\nand group"]; j [class="focal", label="Just-in-time\nprivileged access"]; w [label="Workload\nidentities"]; e -> f; f -> r; r -> j; w -> r [style=dotted];
+digraph G {
+ rankdir=TB;
+ e [class="titled", label="Enterprise identity provider\nsingle sign-on, MFA enforced;\nno local cloud users but break-glass"];
+ r [class="titled", label="Standard roles\nreader, operator, developer,\nadministrator, security auditor"];
+ j [class="focal titled", label="Just-in-time privileged access\napproval, time limits,\nsession logging"];
+ w [class="titled", label="Workload identities\nshort-lived tokens; long-lived\nkeys banned by policy"];
+ a [class="titled", label="Access reviews\nprivileged quarterly,\nstandard yearly"];
+ e -> r [label=" groups\n mapped"]; r -> j; r -> a [style=dotted]; w -> a [style=dotted];
 }

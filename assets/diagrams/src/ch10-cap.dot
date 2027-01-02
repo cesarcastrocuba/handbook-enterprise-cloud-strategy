@@ -1,3 +1,7 @@
-digraph G { rankdir=LR;
- rankdir=TB; u [label="Users and\ndevices"]; s [label="Sites: stores,\nwarehouses, offices"]; c [label="Clouds and\nSaaS"]; p [label="Partners and\nsuppliers"]; n [class="focal", label="Network services:\nconnectivity, access,\nnaming, protection"]; u -> n; s -> n; c -> n; p -> n;
+digraph G {
+ rankdir=LR;
+ u [label="Users and\ndevices"]; s [label="Sites: stores,\nwarehouses, offices"]; c [label="Clouds and\nSaaS"]; p [label="Partners and\nsuppliers"];
+ n [class="focal titled", label="Catalogue of network services\nsite connectivity, internet breakout,\nremote access, cloud connectivity,\nwireless, DNS and addressing,\ntraffic protection"];
+ l [class="titled", label="Each service\nan owner, service levels\nand a cost"];
+ u -> n; s -> n; c -> n; p -> n; n -> l [style=dashed];
 }

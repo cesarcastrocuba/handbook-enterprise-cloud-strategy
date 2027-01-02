@@ -34,9 +34,9 @@ an owner and a yearly review it becomes another document nobody uses.
 ## 1.1 What an Infrastructure Strategy Decides {#sec-what-infrastructure-strategy-decides}
 
 An infrastructure strategy is a small set of decisions that shape thousands of later ones. This
-section names those decisions and separates them from the work of architects and engineers.
+section names those decisions and separates them from the work of architects and engineers. Figure 1.1 places the strategy between business strategy above and solution designs below.
 
-![Figure 1.1 — The decisions an infrastructure strategy holds, between business strategy and solution design](../../assets/diagrams/rendered/ch01-decides.png){#fig-1-1 width="44%"}
+![Figure 1.1 — The decisions an infrastructure strategy holds, between business strategy and solution design](../../assets/diagrams/rendered/ch01-decides.png){#fig-1-1 width="100%"}
 
 ### 1.1.1 Scope of the Strategy
 
@@ -82,6 +82,8 @@ short statement, the reasons behind it and the conditions under which it would b
 | Operating model | Who builds, runs and pays? | Platform teams run shared infrastructure as products; consumers pay by use |
 | Risk posture | Which risks do we accept? | Concentration on one provider accepted for most workloads; important services keep a tested exit plan |
 
+: Core decisions of an infrastructure strategy
+
 **Why it is needed.** Without a fixed shape, strategies drift into lists of projects or lists of
 technologies. The five decisions are the ones that later choices depend on. A project can decide its
 database; it should not decide the enterprise's cloud provider.
@@ -98,8 +100,7 @@ and changes rarely. Architecture designs solutions within that direction: which 
 and recovery topologies a system uses. Engineering builds and runs the result as code and
 configuration. This book covers the first level. The *Cloud and Network Architecture Handbook*
 covers solution design, and the *Infrastructure Engineering Handbook* covers building. The
-*Enterprise Architecture Handbook* places infrastructure among the other domains of the enterprise
-in Chapter 13 ({EA:13}) and Chapter 14 ({EA:14}).
+*Enterprise Architecture Handbook* places infrastructure among the other domains of the enterprise in {EA:13} and {EA:14}.
 
 **Why it is needed.** When levels mix, strategy documents fill with product details and solution
 designs reopen enterprise choices. Each level then does the other's work badly. Clear levels let a
@@ -165,9 +166,9 @@ Decide how broad the infrastructure strategy should be.
 
 An infrastructure strategy that does not start from the business strategy optimizes for the wrong
 things. This section shows how business goals, risk appetite and constraints become infrastructure
-objectives.
+objectives. Figure 1.2 links each objective to its driver and measure, and all of them to the five core decisions.
 
-![Figure 1.2 — Business drivers become infrastructure objectives through explicit links](../../assets/diagrams/rendered/ch01-drivers.png){#fig-1-2 width="72%"}
+![Figure 1.2 — Business drivers become infrastructure objectives through explicit links](../../assets/diagrams/rendered/ch01-drivers.png){#fig-1-2 width="100%"}
 
 ### 1.2.1 Business Drivers
 
@@ -180,8 +181,7 @@ infrastructure must support.
 Acquisitions and divestments. Cost pressure. Regulatory obligations such as operational resilience
 rules. Customer expectations for availability and speed. Each driver is translated into what it asks
 of infrastructure: capacity for peaks, presence in new countries, quick integration of acquired
-sites, lower run costs, provable recovery. The *Enterprise Architecture Handbook* describes how
-drivers and goals are captured in Chapter 7 ({EA:7}).
+sites, lower run costs, provable recovery. The *Enterprise Architecture Handbook* describes how drivers and goals are captured in {EA:7}.
 
 **Why it is needed.** Infrastructure teams often argue for cloud or for data centres on technical
 grounds. Boards decide on business grounds. Linking each objective to a driver turns an
@@ -207,6 +207,9 @@ usually four to seven. Each names its owner.
 | Cost pressure on margins | Lower infrastructure cost per order | Infrastructure cost per online order |
 | Faster delivery of digital services | Environments on demand | Lead time for a new environment |
 | Sustainability reporting | Lower emissions of the estate | Technology emissions per order |
+| Compete on delivery reliability | Reliable delivery and store systems | Store and fulfilment availability at peak |
+
+: Business drivers, infrastructure objectives and measures
 
 **Why it is needed.** Without objectives, an infrastructure strategy can only be judged by whether
 its projects finished. Projects can finish while costs rise and outages continue. Objectives with
@@ -224,8 +227,7 @@ that come up in every infrastructure decision.
 provider. Sovereignty: which data and operations stay under which jurisdiction. Resilience: which
 services survive the loss of a region or a provider. Obsolescence: how long unsupported technology
 may run. The board or its risk committee approves these statements. The strategy then uses them as
-given. The *Security Architecture Handbook* shows how risk appetite becomes control objectives in
-Chapter 3 ({SEC:3}).
+given. The *Security Architecture Handbook* shows how risk appetite becomes control objectives in {SEC:3}.
 
 **Why it is needed.** Many infrastructure arguments are really disagreements about risk. Is it
 acceptable that 80 % of revenue depends on one cloud provider? Without an agreed appetite, each
@@ -292,9 +294,9 @@ Decide where infrastructure objectives come from.
 ## 1.3 Principles for Cloud and Infrastructure {#sec-principles-cloud-infrastructure}
 
 Principles turn the strategy into rules that teams can apply without asking. This section shows how
-to write infrastructure principles that settle real choices.
+to write infrastructure principles that settle real choices. Figure 1.3 lists seven typical principles, each with its main implication.
 
-![Figure 1.3 — Principles sit between strategy decisions and standards, and each has rationale and implications](../../assets/diagrams/rendered/ch01-principles.png){#fig-1-3 width="41%"}
+![Figure 1.3 — Seven typical infrastructure principles and the main implication of each](../../assets/diagrams/rendered/ch01-principles.png){#fig-1-3 width="100%"}
 
 ### 1.3.1 What Makes a Good Principle
 
@@ -303,8 +305,8 @@ choice and could reasonably be disagreed with.
 
 **Purpose.** It saves teams from arguing the same question in every project.
 
-**What it includes.** Each principle has a statement, a rationale and implications. Chapter 6 of the
-*Enterprise Architecture Handbook* ({EA:6}) describes this format. The statement is one sentence.
+**What it includes.** Each principle has a statement, a rationale and implications. The
+*Enterprise Architecture Handbook*, {EA:6}, describes this format. The statement is one sentence.
 The rationale links it to objectives or risk appetite. The implications say what teams must do, stop
 doing or pay for. A principle that nobody could disagree with, such as "infrastructure shall be
 reliable", settles nothing and is removed.
@@ -332,6 +334,8 @@ plants may need an edge principle stronger than a bank does.
 | Identity first | Access to infrastructure goes through central identity, never shared accounts | No long-lived keys for people |
 | Exit is designed | Important services keep a documented and tested exit path | Data exports and portability tests are funded |
 | Pay for what is used | Costs are tagged, shown to owners and charged back | Untagged resources are blocked |
+
+: Common infrastructure principles
 
 **Why it is needed.** Starting from a known set speeds up the work and shows gaps. Adapting each
 principle to the enterprise makes it its own. Copying a list unchanged produces principles nobody
@@ -407,9 +411,9 @@ Decide how strict the cloud-by-default principle should be.
 ## 1.4 The Strategy Document and Its Horizon {#sec-strategy-document-horizon}
 
 The strategy must be written down in a form that people read. This section describes the document,
-its horizon and how it relates to roadmaps and standards.
+its horizon and how it relates to roadmaps and standards. Figure 1.4 shows the short core document and the living parts it points to.
 
-![Figure 1.4 — The strategy document is short and points to living parts that change more often](../../assets/diagrams/rendered/ch01-document.png){#fig-1-4 width="89%"}
+![Figure 1.4 — The strategy document is short and points to living parts that change more often](../../assets/diagrams/rendered/ch01-document.png){#fig-1-4 width="100%"}
 
 ### 1.4.1 Structure of the Document
 
@@ -455,8 +459,7 @@ toward it.
 **What it includes.** One diagram showing the places where workloads run, the main providers, the
 network and the shared services. A table of target shares, such as the share of workloads in public
 cloud, in the data centre and at the edge. Statements on what will no longer exist, such as an owned
-data centre. Transition states between today and the target, where the path is long. The *Enterprise
-Architecture Handbook* describes transition architectures in Chapter 16 ({EA:16}).
+data centre. Transition states between today and the target, where the path is long. The *Enterprise Architecture Handbook* describes transition architectures in {EA:16}.
 
 **Why it is needed.** Without a target, each migration chooses its own destination. A single diagram
 shared across the enterprise does more for coherence than many pages of text.
@@ -517,9 +520,9 @@ Decide the horizon of the infrastructure strategy.
 ## 1.5 Roles: Who Owns the Strategy {#sec-roles-strategy-ownership}
 
 A strategy needs owners who write it, approve it, apply it and measure it. This section describes
-the roles and how they work together.
+the roles and how they work together. Figure 1.5 shows who approves, owns, applies and follows the strategy.
 
-![Figure 1.5 — Roles around the infrastructure strategy, from approval to application](../../assets/diagrams/rendered/ch01-roles.png){#fig-1-5 width="36%"}
+![Figure 1.5 — Roles around the infrastructure strategy, from approval to application](../../assets/diagrams/rendered/ch01-roles.png){#fig-1-5 width="100%"}
 
 ### 1.5.1 The Accountable Owner
 
@@ -561,8 +564,7 @@ proposals, decides on exceptions within its mandate and keeps the roadmap curren
 **What it includes.** It meets weekly or every two weeks. It reviews designs that touch
 hard-to-reverse decisions, approves exceptions with expiry dates and escalates those beyond its
 mandate. Its members are senior architects and engineers from infrastructure, network, security and
-platform teams. Chapter 18 of the *Enterprise Architecture Handbook* describes design authorities in
-general ({EA:18}).
+platform teams. The *Enterprise Architecture Handbook*, {EA:18}, describes design authorities in general.
 
 **Why it is needed.** Without a forum, the strategy is applied unevenly, depending on who reviews a
 project. A standing body builds a body of decisions that become precedent.
@@ -624,8 +626,7 @@ Decide who owns the infrastructure strategy.
 ran an owned primary data centre and a colocation secondary site. About 35 % of workloads ran in one
 public cloud, and a second provider hosted one analytics platform. The 220 stores had their own
 small racks, linked by a wide-area network on private circuits. Infrastructure cost about 41 million
-euros a year, without staff. The enterprise architecture programme had decided to leave the owned
-data centre within three years ({EA:14}). NIS2 required business continuity and disaster recovery
+euros a year, without staff. The enterprise architecture programme had decided to leave the owned data centre within three years ({EA:14}). NIS2 required business continuity and disaster recovery
 measures. The board set an impact tolerance for each important business service. The CIO asked the chief architect
 and the head of cloud platform for an infrastructure strategy within ten weeks, before the budget
 cycle.
@@ -643,6 +644,8 @@ decisions first, then the principles, then the target state.
 | Workplace and store device infrastructure | ~6 million euros | Rolling refresh |
 | Total | ~41 million euros | |
 
+: The retailer's infrastructure spend at the start
+
 **Decisions.** Placement: customer-facing and analytical workloads in the primary public cloud;
 store systems on a standard edge kit; the remaining hosting in colocation until each system is
 retired or migrated. Sourcing: one primary cloud provider with exit plans for important services;
@@ -650,9 +653,9 @@ the second provider kept for the analytics platform until its contract ends in y
 internet transport under software-defined control, with dedicated links from colocation to the
 primary cloud. Operating model: platform teams run shared infrastructure as products with
 charge-back. Risk posture: concentration on the primary provider accepted; important services keep
-tested exit plans and recover from a separate recovery vault.
+tested exit plans and recover from a separate recovery vault. Figure 1.6 puts the retailer's strategy on one page and marks the store gap found in review.
 
-![Figure 1.6 — The retailer's infrastructure strategy on one page, and the store gap found in review. Dashed arrows: the gap and its fix](../../assets/diagrams/rendered/ch01-strategy.png){#fig-1-6 width="52%"}
+![Figure 1.6 — The retailer's infrastructure strategy on one page, and the store gap found in review. Dashed arrows: the gap and its fix](../../assets/diagrams/rendered/ch01-strategy.png){#fig-1-6 width="100%"}
 
 **Principles and target.** Seven draft principles, each with implications (Section 1.3); review
 added an eighth, the edge principle. The target state
@@ -668,7 +671,7 @@ disappeared.
 
 **Outcome.** The board approved the strategy in its January meeting. The document had four pages,
 one target diagram and three appendices: the inventory summary, the standards catalogue and the
-roadmap. Its six objectives became the infrastructure scorecard, reported quarterly and to the
+roadmap. Its six objectives fed the infrastructure scorecard of 12 indicators in six dimensions, reported quarterly and to the
 board each year from year 1 (Chapter 23).
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Cloud and Infrastructure Strategy Foundations"}
@@ -716,8 +719,8 @@ board each year from year 1 (Chapter 23).
   service and deployment models used throughout this book.
 - [ISO/IEC 22123-1:2023]{source=iso-iec-22123-1}, *Cloud Computing — Part 1: Vocabulary*: the
   international vocabulary for cloud terms.
-- Briggs, B. and Kassner, E. [*Enterprise Cloud
-  Strategy*]{source=briggs-2017-enterprise-cloud-strategy}, 2nd edition. Microsoft Press, 2017: an
+- Briggs, B. and Kassner, E. *[Enterprise Cloud
+  Strategy]{source=briggs-2017-enterprise-cloud-strategy}*, 2nd edition. Microsoft Press, 2017: an
   early account of an enterprise moving its estate to cloud.
 - The cloud adoption frameworks of the major providers ([Microsoft Cloud Adoption
   Framework]{source=microsoft-cloud-adoption-framework}, [AWS Cloud Adoption

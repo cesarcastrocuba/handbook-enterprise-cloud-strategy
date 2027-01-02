@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- rankdir=TB; p [label="Provider reports\nper customer"]; r [label="Region choice:\ngrid intensity"]; u [label="Efficient use:\nrightsizing, scaling"]; e [class="focal", label="Cloud\nemissions"]; p -> e; r -> e; u -> e;
+digraph G {
+ rankdir=LR;
+ p [class="titled", label="Provider emission reports\nper account, service, region;\nmethods differ"];
+ r [class="titled", label="Region choice\nlower-carbon grids for batch;\nanalytics moved, about 40 % lower"];
+ u [class="titled", label="Efficient use\nrightsizing, idle switch-off,\nstorage tiering"];
+ e [class="focal titled", label="Cloud emissions\nin scope 3 reporting"];
+ p -> e; r -> e; u -> e;
 }

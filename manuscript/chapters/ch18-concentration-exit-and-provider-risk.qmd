@@ -32,9 +32,9 @@ and a time, and those plans are tested. Portability is applied where exit risk j
 ## 18.1 Concentration Risk {#sec-concentration-risk}
 
 Concentration risk is the exposure from many important services depending on one provider, region or
-service. This section shows how to measure and treat it.
+service. This section shows how to measure and treat it. Figure 18.1 maps business services to the providers, regions and services they depend on.
 
-![Figure 18.1 — Mapping concentration: from business services to providers, regions and services](../../assets/diagrams/rendered/ch18-conc.png){#fig-18-1 width="31%"}
+![Figure 18.1 — Mapping concentration: from business services to providers, regions and services](../../assets/diagrams/rendered/ch18-conc.png){#fig-18-1 width="100%"}
 
 ### 18.1.1 Measuring Concentration
 
@@ -130,9 +130,9 @@ Decide how to treat concentration on the primary provider.
 ## 18.2 Third-Party Risk for Infrastructure Providers {#sec-third-party-risk-providers}
 
 Infrastructure providers are third parties whose risks the enterprise inherits. This section covers
-managing them.
+managing them. Figure 18.2 shows the third-party risk lifecycle for a provider.
 
-![Figure 18.2 — The third-party risk lifecycle for infrastructure providers](../../assets/diagrams/rendered/ch18-tpr.png){#fig-18-2 width="85%"}
+![Figure 18.2 — The third-party risk lifecycle for infrastructure providers](../../assets/diagrams/rendered/ch18-tpr.png){#fig-18-2 width="100%"}
 
 ### 18.2.1 Provider Tiers
 
@@ -158,8 +158,7 @@ concentration before and during the contract.
 **What it includes.** Certifications and attestation reports. Standard questionnaires, such as the
 [Cloud Controls Matrix]{source=cloud-security-alliance-cloud-controls-matrix}. Resilience and outage
 history. Financial reports. Sub-processors and their locations. Guidance from the [ISO/IEC
-27036]{source=iso-iec-27036-series} series on supplier relationships. The *Security Architecture
-Handbook*, Chapter 19 ({SEC:19}), covers supplier security.
+27036]{source=iso-iec-27036-series} series on supplier relationships. The *Security Architecture Handbook*, {SEC:19}, covers supplier security.
 
 **Why it is needed.** Providers change: new sub-processors, new owners, new outages. Assessment at
 signing alone misses these.
@@ -228,9 +227,9 @@ Decide how deeply to assess the primary cloud provider.
 ## 18.3 Exit Strategies and Exit Plans {#sec-exit-strategies-plans}
 
 An exit strategy states how the enterprise would leave a provider; an exit plan makes it executable.
-This section covers both.
+This section covers both. Figure 18.3 sets out an exit plan's trigger, target, data path, steps and time.
 
-![Figure 18.3 — An exit plan: trigger, target, data path, steps and time](../../assets/diagrams/rendered/ch18-exit.png){#fig-18-3 width="21%"}
+![Figure 18.3 — An exit plan: trigger, target, data path, steps and time](../../assets/diagrams/rendered/ch18-exit.png){#fig-18-3 width="100%"}
 
 ### 18.3.1 Exit Strategy
 
@@ -325,9 +324,9 @@ Decide the target environment for stressed exit of important services.
 ## 18.4 Portability in Practice {#sec-portability-practice}
 
 Portability makes exit and placement changes affordable. This section covers where and how to apply
-it.
+it. Figure 18.4 stacks the portability layers, from data to operations.
 
-![Figure 18.4 — Portability layers, from data to operations](../../assets/diagrams/rendered/ch18-port.png){#fig-18-4 width="27%"}
+![Figure 18.4 — Portability layers, from data to operations](../../assets/diagrams/rendered/ch18-port.png){#fig-18-4 width="100%"}
 
 ### 18.4.1 Where Portability Pays
 
@@ -417,9 +416,9 @@ Decide the portability requirement for a new important service.
 
 ## 18.5 Testing an Exit {#sec-testing-exit}
 
-An exit plan is only credible if tested. This section covers how.
+An exit plan is only credible if tested. This section covers how. Figure 18.5 orders the exit tests from paper exercise to full move.
 
-![Figure 18.5 — Kinds of exit test, from paper to full move](../../assets/diagrams/rendered/ch18-test.png){#fig-18-5 width="29%"}
+![Figure 18.5 — Kinds of exit test, from paper to full move](../../assets/diagrams/rendered/ch18-test.png){#fig-18-5 width="100%"}
 
 ### 18.5.1 Tabletop Tests
 
@@ -525,10 +524,12 @@ entity.
 | Target | European provider with managed Kubernetes and open-source databases; minimal landing zone in code |
 | Tests | Yearly data restore for all 19; one service rebuild per year, rotating |
 
-**Decisions.** The European provider was contracted for a minimal standing environment and storage.
-The order platform was rebuilt there in year 2 as the first rebuild test.
+: The retailer's provider exit strategy
 
-![Figure 18.6 — The exit plan: register, plans, data path and tests. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch18-exitplan.png){#fig-18-6 width="26%"}
+**Decisions.** The European provider was contracted for a minimal standing environment and storage.
+The order platform was rebuilt there in year 2 as the first rebuild test. Figure 18.6 follows the register, plans, data path and tests of the exit plan.
+
+![Figure 18.6 — The exit plan: register, plans, data path and tests. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch18-exitplan.png){#fig-18-6 width="100%"}
 
 **Failure scenario.** The rebuild test of the order platform failed on its first day: the
 application read secrets from the primary provider's secrets service, which the target lacked. The
@@ -577,9 +578,9 @@ the first time.
 
 ## 18.8 Further Reading
 
-- *Enterprise Architecture Handbook*, Chapter 14 (Cloud and Platform Strategy) ({EA:14}), Section
+- *Enterprise Architecture Handbook*, {EA:14} (Cloud and Platform Strategy), Section
   14.3 (Multi-Cloud, Sovereignty and Exit).
-- *Security Architecture Handbook*, Chapter 19 (Third-Party and Ecosystem Security) ({SEC:19}).
+- *Security Architecture Handbook*, {SEC:19} (Third-Party and Ecosystem Security).
 - [Regulation (EU) 2022/2554]{source=eu-regulation-2022-2554} (DORA), Chapter V on ICT third-party
   risk.
 - [ISO/IEC 27036]{source=iso-iec-27036-series} series, *Cybersecurity — Supplier Relationships*.

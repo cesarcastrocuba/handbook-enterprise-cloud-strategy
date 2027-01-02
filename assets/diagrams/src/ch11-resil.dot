@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; l [label="Diverse links:\nfixed + cellular"]; d [label="Redundant edge\ndevice where needed"]; p [label="Power for network\nequipment"]; o [class="focal", label="Offline operation\nof critical functions"]; l -> o; d -> o; p -> o;
-}

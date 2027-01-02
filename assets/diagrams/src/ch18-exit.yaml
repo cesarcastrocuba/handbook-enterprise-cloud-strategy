@@ -1,0 +1,9 @@
+type: steps
+title: An exit plan
+alt: Each exit plan names its triggers, the target environment and its readiness, the data path of export, transfer and restore, the rebuild from code and the ordered steps with owners, and the target time, for a stressed exit or a planned one.
+items:
+  - {label: Trigger, text: "failure, breach, price, legal order, strategy"}
+  - {label: Target environment, text: and its readiness}
+  - {label: Data path, text: "open-format exports, transfer, restore", highlight: true}
+  - {label: Rebuild and steps, text: "from code, in order, with owners"}
+  - {label: Time, text: "stressed exit in weeks, planned exit in months"}

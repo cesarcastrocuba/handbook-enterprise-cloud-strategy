@@ -16,7 +16,7 @@ the next edition. The full citations are in the References.
 | [ISO/IEC 27018:2025]{source=iso-iec-27018} | Information Security, Cybersecurity and Privacy Protection — Code of Practice for Protection of PII in Public Clouds Acting as PII Processors | 3 |
 | [EN 50600]{source=en-50600} | Information Technology — Data Centre Facilities and Infrastructures | 6 |
 | [ANSI/TIA-942-C]{source=ansi-tia-942} | Telecommunications Infrastructure Standard for Data Centers | 6 |
-| [ISO/IEC 30134-2:2016]{source=iso-iec-30134-2} | Information Technology — Data Centres — Key Performance Indicators — Part 2: Power Usage Effectiveness (PUE) | 6, 21 |
+| [ISO/IEC 30134-2:2026]{source=iso-iec-30134-2-2026} | Information Technology — Data Centres Key Performance Indicators — Part 2: Power Usage Effectiveness (PUE) | 6, 21 |
 
 : Cloud Computing and Data Centres cited in this book
 
@@ -37,6 +37,7 @@ the next edition. The full citations are in the References.
 | Standard or law | Title or subject | Chapters |
 | :--- | :--- | :--- |
 | [ITIL 4]{source=axelos-itil-4} | ITIL 4: Foundation | 2, 15 |
+| [ITIL (Version 5)]{source=peoplecert-itil-5} | ITIL Foundation (Version 5) | 15 |
 | [ISO/IEC 20000-1:2018]{source=iso-iec-20000-1} | Information Technology — Service Management — Part 1: Service Management System Requirements | 15 |
 | [ISO/IEC 19770-1:2017]{source=iso-iec-19770-1} | Information Technology — IT Asset Management — Part 1: IT Asset Management Systems — Requirements | 2 |
 | [OpenTelemetry Authors]{source=opentelemetry-specification} | OpenTelemetry Specification | 20 |

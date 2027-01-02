@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; c [class="focal", label="Primary cloud short\nor unsuitable"]; h [label="Other hyperscaler\nregions: quota\nor model missing"]; n [label="Specialized GPU\nclouds: training\ncapacity, price"]; s [label="Sovereign and\nEuropean AI capacity:\nsovereign data"]; p [label="Public AI factories:\nresearch and\nqualifying projects"]; c -> h; c -> n; c -> s; c -> p;
+digraph G {
+ rankdir=LR;
+ c [class="titled", label="Primary cloud\nshort or unsuitable"];
+ n [class="titled", label="Specialized GPU clouds\ncurrent accelerators,\nfewer managed services"];
+ s [class="titled", label="Sovereign AI capacity\nEuropean providers,\nsovereign partitions"];
+ p [class="titled", label="Public AI factories\nopen to companies\nunder conditions"];
+ r [class="focal titled", label="Assessed as providers\nsecurity, finances, exit;\ndata movement, portability"];
+ c -> n; c -> s; c -> p; n -> r; s -> r; p -> r;
 }

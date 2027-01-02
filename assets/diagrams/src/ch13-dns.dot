@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; p [label="Public DNS:\ncustomer-facing\ndomains"]; r [class="focal", label="Resolvers in hubs\nand clouds"]; c [label="Cloud private\nzones"]; o [label="On-premises\nand directory zones"]; r -> c; r -> o; p -> r [style=dotted];
+digraph G {
+ rankdir=TB;
+ p [class="titled", label="Public DNS\ncustomer-facing domains,\nsigned zones, resilient hosting"];
+ r [class="focal titled", label="Resolvers in hubs and clouds\nforwarding rules per zone,\nredundant in each place"];
+ c [class="titled", label="Cloud private zones\nworkload and private\nendpoint names"];
+ o [class="titled", label="On-premises and\ndirectory zones"];
+ f [class="titled", label="Protective DNS\nfiltering, queries logged\nto security monitoring"];
+ r -> c; r -> o; r -> f [style=dashed]; p -> r [style=dotted];
 }

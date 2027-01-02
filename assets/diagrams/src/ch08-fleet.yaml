@@ -1,0 +1,9 @@
+type: steps
+title: Central fleet management with staged rollout
+alt: The desired state of the standard kit is kept in code, the fleet management platform applies it in rings, a lab, pilot sites and the other sites in waves by country, with health checks, automatic pause on failure and rollback.
+items:
+  - {label: Desired state in code, text: "the standard kit: hardware, software, configuration"}
+  - {label: Fleet management platform, text: one place for all nodes, highlight: true}
+  - {label: Lab, text: first ring}
+  - {label: Pilot sites, text: health checks after each ring}
+  - {label: Other sites in waves, text: "by country, outside trading hours; pause and roll back on failure"}

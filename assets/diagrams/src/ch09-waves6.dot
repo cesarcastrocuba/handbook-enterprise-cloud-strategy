@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- rankdir=TB; w2 [label="Wave 2:\n31 apps, hall C"]; w3 [class="focal", label="Wave 3:\n46 apps, replenishment"]; w4 [label="Wave 4:\n46 apps, ERP"]; s [label="Store network\nnot ready"]; x [label="Fix: SD-WAN\nfirst in 60 stores,\nwave 3 split"]; w2 -> w3; w3 -> w4; w3 -> s [style=dashed]; s -> x [style=dashed];
+digraph G {
+ rankdir=TB;
+ w2 [class="titled", label="Wave 2, months 4-10\n31 applications;\nhall C closes"];
+ w3 [class="focal titled", label="Wave 3, months 9-18\n46 applications;\nreplenishment group"];
+ w4 [class="titled", label="Wave 4, months 16-26\n46 applications;\nERP to colocation"];
+ s [class="titled", label="Store network not ready\nmost stores on the new WAN\nonly when the old contract ends"];
+ x [class="titled", label="Fix: wave 3 split\nstores already on the new WAN\nfirst; the rest five months later"];
+ w2 -> w3; w3 -> w4; w3 -> s [style=dashed]; s -> x [style=dashed];
+ {rank=same; w4; s}
 }

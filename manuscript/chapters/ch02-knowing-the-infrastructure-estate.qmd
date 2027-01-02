@@ -32,9 +32,9 @@ change the estate.
 ## 2.1 Inventory of Sites, Hosts and Services {#sec-inventory-sites-hosts-services}
 
 An inventory starts with the physical and logical places where workloads run. This section describes
-what to record and how to collect it.
+what to record and how to collect it. Figure 2.1 stacks the inventory layers from sites up to services, each with an owner.
 
-![Figure 2.1 — The inventory as layers, from sites to services, each linked to an owner](../../assets/diagrams/rendered/ch02-layers.png){#fig-2-1 width="31%"}
+![Figure 2.1 — The inventory as layers, from sites to services, each linked to an owner](../../assets/diagrams/rendered/ch02-layers.png){#fig-2-1 width="100%"}
 
 ### 2.1.1 Sites and Locations
 
@@ -95,7 +95,7 @@ service stops if this fails.
 
 **What it includes.** Each application record lists the hosts and platforms it runs on. Each
 business service lists the applications it needs. The application portfolio is usually held by
-enterprise architecture (Chapter 11 of the *Enterprise Architecture Handbook*, {EA:11}). The
+enterprise architecture (the *Enterprise Architecture Handbook*, {EA:11}). The
 infrastructure inventory links to it by a shared identifier, not by copying it.
 
 **Why it is needed.** Without this link, infrastructure is just a list of machines. With it, the
@@ -133,13 +133,13 @@ database add contracts and owners. Interviews with teams fill purposes and depen
 reconciled: one host found by three sources must become one record. The first full inventory usually
 takes six to twelve weeks for a mid-size enterprise.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Cloud-native inventories | [AWS Config]{product=aws-config}, [Azure Resource Graph]{product=azure-resource-graph}, [Google Cloud Asset Inventory]{product=google-cloud-asset-inventory} | Free or low cost; one provider each; no on-premises view |
 | IT asset and discovery suites | [Flexera One]{product=flexera-one}, [Lansweeper]{product=lansweeper}, [ServiceNow Discovery]{product=servicenow-discovery} | Many sources and licence data; licence cost; needs integration work |
 | Open-source asset and infrastructure records | [GLPI]{product=glpi}, [NetBox]{product=netbox} | Free to run; NetBox is strong on networks and racks, GLPI on assets and tickets |
+
+: Market examples of infrastructure inventory and discovery tools (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -172,9 +172,9 @@ Decide how to build the first inventory.
 ## 2.2 Contracts, Licences and Commitments {#sec-contracts-licences-commitments}
 
 Infrastructure is paid for through contracts that outlive many technical decisions. This section
-explains how to record them so that the strategy can see what it is bound to.
+explains how to record them so that the strategy can see what it is bound to. Figure 2.2 links each contract to the assets it pays for and to its constraining dates.
 
-![Figure 2.2 — Contracts link to the assets they pay for and to the dates that constrain the strategy](../../assets/diagrams/rendered/ch02-contracts.png){#fig-2-2 width="48%"}
+![Figure 2.2 — Contracts link to the assets they pay for and to the dates that constrain the strategy](../../assets/diagrams/rendered/ch02-contracts.png){#fig-2-2 width="100%"}
 
 ### 2.2.1 The Contract Register
 
@@ -282,9 +282,9 @@ Decide where infrastructure contracts are recorded.
 ## 2.3 Dependencies and Data Flows {#sec-dependencies-data-flows}
 
 What depends on what decides the order of every migration and the impact of every failure. This
-section covers how to find and record infrastructure dependencies.
+section covers how to find and record infrastructure dependencies. Figure 2.3 shows the sources that reveal dependencies and the cross-check between them.
 
-![Figure 2.3 — Dependencies are found from several sources and checked against each other](../../assets/diagrams/rendered/ch02-deps.png){#fig-2-3 width="72%"}
+![Figure 2.3 — Dependencies are found from several sources and checked against each other](../../assets/diagrams/rendered/ch02-deps.png){#fig-2-3 width="100%"}
 
 ### 2.3.1 Kinds of Dependency
 
@@ -328,8 +328,7 @@ infrastructure that should move together.
 **What it includes.** Applications with frequent, latency-sensitive calls form a group. Shared
 databases tie their users together. Groups are sized to fit a migration wave (Chapter 9). Where a
 group is too large, the dependency is broken first, for example by placing an interface in front of
-a shared database. Chapter 12 of the *Enterprise Architecture Handbook* describes such interfaces
-({EA:12}).
+a shared database. The *Enterprise Architecture Handbook*, {EA:12}, describes such interfaces.
 
 **Why it is needed.** Moving dependent systems apart creates latency, data transfer charges and new
 failure modes. Groups based on measured dependencies keep these effects small.
@@ -388,9 +387,9 @@ Decide how dependencies are discovered.
 ## 2.4 Age, Support and Technical Debt {#sec-age-support-debt}
 
 Every component of the estate ages, and each has a date after which its maker stops supporting it.
-This section shows how to record that and turn it into strategic choices.
+This section shows how to record that and turn it into strategic choices. Figure 2.4 shows the support stages of a component and where the plan must act.
 
-![Figure 2.4 — Each component moves through support stages, and the strategy plans before the last one](../../assets/diagrams/rendered/ch02-lifecycle.png){#fig-2-4 width="80%"}
+![Figure 2.4 — Each component moves through support stages, and the strategy plans before the last one](../../assets/diagrams/rendered/ch02-lifecycle.png){#fig-2-4 width="100%"}
 
 ### 2.4.1 Support Status
 
@@ -472,8 +471,7 @@ must be upgraded. The ranking feeds the roadmap.
 data centre. A ranked list keeps money away from systems about to be retired and toward systems that
 will stay.
 
-**Example.** The retailer found 23 database versions across 9 products, matching the enterprise
-architecture findings ({EA:13}). It also found 118 servers on operating systems past the end of
+**Example.** The retailer found 23 database versions across 9 products, matching the enterprise architecture findings ({EA:13}). It also found 118 servers on operating systems past the end of
 extended support, 74 of them in the data centre to be closed.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -495,9 +493,9 @@ Decide what to do with unsupported systems in a data centre to be closed.
 ## 2.5 Keeping the Inventory True {#sec-keeping-inventory-true}
 
 An inventory that is correct on one day becomes wrong within weeks unless it is part of how the
-estate changes. This section describes how to keep it current.
+estate changes. This section describes how to keep it current. Figure 2.5 shows the change processes that keep the inventory up to date.
 
-![Figure 2.5 — The inventory stays true when the processes that change the estate also update it](../../assets/diagrams/rendered/ch02-loop.png){#fig-2-5 width="34%"}
+![Figure 2.5 — The inventory stays true when the processes that change the estate also update it](../../assets/diagrams/rendered/ch02-loop.png){#fig-2-5 width="100%"}
 
 ### 2.5.1 Updating Through Change
 
@@ -540,8 +538,7 @@ every on-premises asset must carry.
 
 **What it includes.** Mandatory tags such as owner, application, cost centre, environment and data
 classification. Allowed values from controlled lists. Enforcement by policy at creation time
-(Chapter 16). Reports of coverage by account and team. The retailer's enterprise architecture
-programme raised tagging coverage from 58 % to 96 % ({EA:14}).
+(Chapter 16). Reports of coverage by account and team. The retailer's enterprise architecture programme raised tagging coverage from 58 % to 96 % ({EA:14}).
 
 **Why it is needed.** Without tags, cloud costs cannot be shown to owners and orphan resources
 cannot be found. Tags enforced at creation are far cheaper than tags added later by hand.
@@ -633,12 +630,15 @@ owner reviewed the hosts linked to their applications.
 | Store management system | 260 | One or two per store |
 | Total | 1,900 | CMDB had listed 1,540 |
 
+: Sources of the retailer's infrastructure inventory
+
 **Findings.** About 360 instances were missing from the configuration management database, most of
 them cloud instances created by teams. 71 instances had no owner. 118 servers ran operating systems
 past the end of extended support. 214 dependencies appeared only in network flows. The contract
 register had 63 infrastructure contracts; three cloud accounts were paid by business units on cards.
+Figure 2.6 follows four sources into one inventory and the restart of a server that was still needed.
 
-![Figure 2.6 — Four sources reconciled into one inventory, and the restart of a needed server. Dashed arrows: the failure path](../../assets/diagrams/rendered/ch02-inventory.png){#fig-2-6 width="84%"}
+![Figure 2.6 — Four sources reconciled into one inventory, and the restart of a needed server. Dashed arrows: the failure path](../../assets/diagrams/rendered/ch02-inventory.png){#fig-2-6 width="100%"}
 
 **Failure scenario.** After notice, owners claimed 49 of the 71 instances. The other 22 were
 switched off, and three of them were needed. One was the

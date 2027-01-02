@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- rankdir=TB; w [label="SD-WAN:\nconnectivity"]; s [label="Security service edge:\nweb, SaaS, private\napp access"]; z [class="focal", label="SASE: one policy\nfor users and sites"]; u [label="Users anywhere"]; t [label="Sites"]; w -> z; s -> z; u -> z; t -> z;
+digraph G {
+ rankdir=TB;
+ w [class="titled", label="SD-WAN\nconnectivity for sites"];
+ s [class="titled", label="Security service edge\nweb gateway, CASB, zero trust\nnetwork access, often FWaaS, DLP"];
+ z [class="focal titled", label="SASE\none policy by identity and device,\npoints of presence in many regions"];
+ u [label="Users anywhere"]; t [label="Sites"];
+ w -> z; s -> z; z -> u; z -> t;
 }

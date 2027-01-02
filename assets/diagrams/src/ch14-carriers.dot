@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- rankdir=TB; s [label="Single national\ncarrier per country"]; a [class="focal", label="Aggregator: many\nlocal providers,\none contract"]; m [label="Mix: carrier for\nhubs, aggregator\nfor sites"]; s -> m; a -> m;
+digraph G {
+ rankdir=TB;
+ s [class="titled", label="One carrier per country\none contract and support;\nless price competition"];
+ a [class="focal titled", label="Aggregator\nmany local providers,\nbest local link per site"];
+ m [class="titled", label="Mix\ncarriers for hubs and large sites,\naggregator for small sites"];
+ t [class="titled", label="Terms for any model\nadd, move, cancel sites; time to\nrepair; co-terminus end dates"];
+ s -> m; a -> m; m -> t [style=dashed];
 }

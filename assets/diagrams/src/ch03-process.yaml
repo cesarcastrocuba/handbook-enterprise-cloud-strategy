@@ -1,0 +1,9 @@
+type: steps
+title: Phases of a provider selection
+alt: Requirements and scope, long list to short list on threshold criteria, tests and proofs of concept with two or three representative workloads, negotiation of prices, commitments and terms, and the decision at the end.
+items:
+  - {label: Requirements and scope, text: "workloads, sizes, growth, term"}
+  - {label: Long list to short list, text: threshold criteria}
+  - {label: Proofs of concept, text: "two or three representative workloads"}
+  - {label: Negotiation, text: "prices, commitments, terms"}
+  - {label: The decision, text: "weighted score, risks, exit", highlight: true}

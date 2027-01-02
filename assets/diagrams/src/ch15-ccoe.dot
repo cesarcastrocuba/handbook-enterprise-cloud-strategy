@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; s [label="Start: central team\nbuilds and runs all"]; p [class="focal", label="Platform team:\nlanding zones,\nshared services"]; e [label="Enablement:\npatterns, training"]; g [label="Governance:\nstandards, cost,\nrisk"]; s -> p; s -> e; s -> g;
-}

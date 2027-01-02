@@ -1,0 +1,8 @@
+type: steps
+title: Support stages of a component
+alt: A component moves from current to the end of mainstream support, into extended support and then to end of life with no fixes; the strategy plans its replacement before the last stage.
+items:
+  - {label: Current, text: fixes and patches}
+  - {label: Mainstream support ends, text: new features stop}
+  - {label: Extended support, text: "security fixes, often at extra cost: plan the replacement", highlight: true}
+  - {label: "End of life", text: "no fixes: debt"}

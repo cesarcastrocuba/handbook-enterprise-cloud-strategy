@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; t [label="Tender:\nthree lots"]; a [class="focal", label="Aggregator plus\nnational carriers"]; c [label="Multi-network\ncellular SIMs"]; l [label="Fibre lead times\n90+ days in two\ncountries"]; x [label="Fix: cellular as\nprimary until fibre"]; t -> a; t -> c; a -> l [style=dashed]; l -> x [style=dashed]; c -> x [style=dashed];
+digraph G {
+ rankdir=TB;
+ t [class="titled", label="Tender in three lots\nfixed access, cellular backup,\nmanaged SD-WAN"];
+ a [class="focal titled", label="Fixed access\naggregator in six countries,\nnational carrier in three"];
+ c [class="titled", label="Cellular backup\nSIM aggregator, two\nnetworks per SIM"];
+ w [class="titled", label="Managed SD-WAN\nincumbent provider,\nco-managed"];
+ l [label="Fibre lead times\n90+ days in two\ncountries"]; x [label="Fix: cellular as\nprimary until fibre"];
+ t -> a; t -> c; t -> w; a -> l [style=dashed]; l -> x [style=dashed]; c -> x [style=dashed];
 }

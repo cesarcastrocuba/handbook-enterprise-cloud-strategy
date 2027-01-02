@@ -32,6 +32,7 @@ the landing zone makes them the default.
 ## 16.1 What a Landing Zone Holds {#sec-what-landing-zone-holds}
 
 A landing zone combines several foundations. This section lists them and how they fit together.
+Figure 16.1 shows the landing zone parts that every workload inherits.
 
 ![Figure 16.1 — The parts of a landing zone and how workloads inherit them](../../assets/diagrams/rendered/ch16-lz.png){#fig-16-1 width="100%"}
 
@@ -46,7 +47,7 @@ network, logging, security and policies that workloads need.
 identity. Network landing zone with transit, inspection and DNS (Chapter 12). Central log archive
 and security tooling accounts. Guardrails as preventive and detective policies. Account vending.
 Cost allocation tags. Documentation and versions. The providers' adoption frameworks describe
-landing zones for their clouds ({EA:14}, Section 14.2).
+landing zones for their clouds ({EA:14.2}).
 
 **Why it is needed.** Without a landing zone, each account is a separate design. Controls differ,
 logs are scattered and networks overlap. A landing zone makes consistency automatic.
@@ -92,12 +93,12 @@ cloud providers and partners.
 create and govern accounts. Community modules. Customization for the enterprise's hierarchy, network
 and controls. The table lists main options.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Provider landing zone services and accelerators | [AWS Control Tower]{product=aws-control-tower}, [Azure Landing Zones]{product=azure-landing-zones}, [Google Cloud Foundation Fabric]{product=google-cloud-foundation-fabric}, [OCI Landing Zones]{product=oci-landing-zones} | Managed service or code only, depth of controls, extensibility |
 | Open-source policy engines for guardrails | [Cloud Custodian]{product=cloud-custodian}, [Open Policy Agent]{product=open-policy-agent} | Detective and preventive rules across providers; skills needed |
+
+: Market examples of landing zone services and guardrail engines (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -141,7 +142,7 @@ Decide how to build the first landing zone.
 ## 16.2 Account and Subscription Hierarchy {#sec-account-hierarchy}
 
 The hierarchy of accounts or subscriptions determines how policies, access and costs apply. This
-section covers its design.
+section covers its design. Figure 16.2 shows accounts arranged by environment and sensitivity.
 
 ![Figure 16.2 — An account hierarchy by environment and sensitivity](../../assets/diagrams/rendered/ch16-hier.png){#fig-16-2 width="100%"}
 
@@ -237,9 +238,9 @@ Decide the granularity of accounts.
 ## 16.3 Organization Identity and Privileged Access {#sec-identity-privileged-access}
 
 Identity is the main control plane of the cloud. This section covers identity for people and
-workloads in the landing zone.
+workloads in the landing zone. Figure 16.3 shows federation, roles and just-in-time privilege in the landing zone.
 
-![Figure 16.3 — Identity in the landing zone: federation, roles and just-in-time privilege](../../assets/diagrams/rendered/ch16-id.png){#fig-16-3 width="39%"}
+![Figure 16.3 — Identity in the landing zone: federation, roles and just-in-time privilege](../../assets/diagrams/rendered/ch16-id.png){#fig-16-3 width="100%"}
 
 ### 16.3.1 Federation
 
@@ -333,9 +334,9 @@ Decide how administrators gain privileged cloud access.
 ## 16.4 Guardrails and Policies at Scale {#sec-guardrails-policies}
 
 Guardrails apply controls to every account automatically. This section covers preventive and
-detective guardrails.
+detective guardrails. Figure 16.4 sorts the guardrails into preventive, detective and corrective.
 
-![Figure 16.4 — Preventive, detective and corrective guardrails](../../assets/diagrams/rendered/ch16-guard.png){#fig-16-4 width="47%"}
+![Figure 16.4 — Preventive, detective and corrective guardrails](../../assets/diagrams/rendered/ch16-guard.png){#fig-16-4 width="100%"}
 
 ### 16.4.1 Preventive Guardrails
 
@@ -428,7 +429,7 @@ Decide how new guardrails are introduced.
 ## 16.5 Account Vending and Lifecycle {#sec-account-vending-lifecycle}
 
 Account vending creates accounts with the landing zone built in. This section covers vending and the
-account lifecycle.
+account lifecycle. Figure 16.5 follows an account from request to ready, with all foundations in place.
 
 ![Figure 16.5 — Account vending: request to ready account with all foundations](../../assets/diagrams/rendered/ch16-vend.png){#fig-16-5 width="100%"}
 
@@ -541,11 +542,13 @@ policies.
 | Vending | Manual, 2-3 weeks | Pipeline: under 1 hour non-production, 1 day production |
 | Versions | None | Quarterly releases; 95 % of accounts on current version |
 
+: The retailer's landing zone at the end of wave 1 and in year 3
+
 **Decisions.** A sixth group was added in year 2 for AI workloads that used customer data, with
 policies on model endpoints and data egress. The landing zone was copied in principle, not in code,
-to the second provider only for the six months before the analytics move.
+to the second provider only for the six months before the analytics move. Figure 16.6 follows the landing zone becoming a product with a pipeline and versions.
 
-![Figure 16.6 — Growing the landing zone: product, pipeline and versions. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch16-lz120.png){#fig-16-6 width="53%"}
+![Figure 16.6 — Growing the landing zone: product, pipeline and versions. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch16-lz120.png){#fig-16-6 width="100%"}
 
 **Failure scenario.** A release in year 2 added a preventive policy denying unencrypted connections
 to storage. It was rolled out to all accounts at once. Batch jobs in 14 accounts still used an old
@@ -591,9 +594,9 @@ controls came from code and policy reports.
 
 ## 16.8 Further Reading
 
-- *Enterprise Architecture Handbook*, Chapter 14 (Cloud and Platform Strategy) ({EA:14}), Section
+- *Enterprise Architecture Handbook*, {EA:14} (Cloud and Platform Strategy), Section
   14.2 on adoption frameworks and landing zones.
-- *Security Architecture Handbook*, Chapter 12 (Cloud Security Architecture) ({SEC:12}), Sections
+- *Security Architecture Handbook*, {SEC:12} (Cloud Security Architecture), Sections
   12.2 on secure landing zones and 12.3 on cloud entitlements.
 - [Cloud Controls Matrix]{source=cloud-security-alliance-cloud-controls-matrix}: a control framework
   for mapping guardrails.

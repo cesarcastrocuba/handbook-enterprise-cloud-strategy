@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; i [label="Identity"]; c [label="Infrastructure\nas code"]; o [label="Observability"]; s [label="Security policy"]; e [class="focal", label="One estate:\ncloud, colocation,\nedge"]; i -> e; c -> e; o -> e; s -> e;
-}

@@ -1,0 +1,8 @@
+type: pyramid
+title: Resilience classes by redundancy of power and cooling paths
+alt: From a basic facility with a single path and no redundancy, through redundant components and concurrently maintainable facilities, to fault tolerant facilities that survive any single failure.
+items:
+  - {label: Fault tolerant, text: survives any single failure, highlight: true}
+  - {label: Concurrently maintainable, text: maintenance without outage}
+  - {label: Redundant components, text: "spare units on a single path"}
+  - {label: Basic, text: "single path, no redundancy"}

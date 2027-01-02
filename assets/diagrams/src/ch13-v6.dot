@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; p [label="Public services:\ndual stack"]; c [class="focal", label="Cloud and clusters:\nIPv6 where address\npressure is high"]; s [label="Sites and\noffices"]; i [label="Internal\nlegacy: IPv4"]; p -> c; c -> s; s -> i [style=dotted];
-}

@@ -1,0 +1,9 @@
+type: bands
+title: Dimensions and levels of sovereignty
+alt: Data sovereignty covers location, encryption and key control; operational sovereignty who runs and supports the service; legal sovereignty which laws apply; technological sovereignty open standards, alternatives and tested exits; needs are graded from level 0 to level 3.
+across: "Levels of need: 0 standard EU regions to 3 legal"
+items:
+  - {label: Data, text: "location, encryption, key control"}
+  - {label: Operational, text: "resident operations, control of updates"}
+  - {label: Legal, text: "jurisdiction of provider and parent"}
+  - {label: Technological, text: "open standards, alternatives, tested exits", highlight: true}

@@ -61,7 +61,7 @@ through the library's dictionary.
 | Hybrid stack | A public provider's services run on hardware in the enterprise's site and managed from the provider's cloud. | 5.2.3 |
 | Hyperconverged infrastructure | Infrastructure that combines compute and storage in each node, with software that pools storage across nodes. | 7.3.3 |
 | Hyperscaler | A cloud provider with a very broad catalogue of services, many regions worldwide and capacity at very large scale. | 3.1.1 |
-| Hypervisor | Software that runs virtual machines on physical servers and shares the hardware among them. | 7.1.4 |
+| Hypervisor | Software that creates and runs virtual machines by sharing physical CPU, memory and devices among them. | 7.1.4 |
 | Immutable copy | A backup that cannot be changed or deleted for a retention period, even by administrators. | 19.3.2 |
 | Impact tolerance | The maximum disruption that an important business service can bear, set by the business. | 19.1.1 |
 | Inference | Running a trained model to produce outputs for users or systems. | 22.1.3 |
@@ -84,7 +84,7 @@ through the library's dictionary.
 | Multi-cloud | The use of more than one cloud provider; in its active form, the same workload runs on several providers at once. | 3.3.4 |
 | Multicloud network platform | A product that provides a common network overlay and management across several clouds. | 12.4.3 |
 | Network as a service | Network equipment, software and operation delivered as a subscription, priced per site, user or port. | 14.2.2 |
-| Network domain | A part of the enterprise network with its own design and owner: branch and store, campus, data centre, cloud, wide area and internet. | 10.2.1 |
+| Network domain | A part of the enterprise network with its own design and owner: branch and store, campus and office, data centre and colocation hubs, cloud, and internet and security edge. | 10.2.1 |
 | Network landing zone | The standard network foundation of a cloud landing zone: transit hub, inspection, DNS, address plan and rules for workload networks. | 12.3.2 |
 | Network service | A function the network offers its users, such as site connectivity, cloud connectivity, internet access or remote access. | 10.1.1 |
 | Network source of truth | The authoritative record of the intended network: sites, devices, interfaces, addresses, circuits and their relationships. | 13.5.1 |

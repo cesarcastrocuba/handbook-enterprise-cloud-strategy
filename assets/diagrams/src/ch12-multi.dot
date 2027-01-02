@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- rankdir=TB; a [label="Cloud A\ntransit hub"]; b [label="Cloud B\ntransit hub"]; h [class="focal", label="Through colocation\nhub or exchange"]; d [label="Direct cross-cloud\ninterconnect"]; i [label="Internet tunnels"]; a -> h; h -> b; a -> d [style=dotted]; d -> b [style=dotted]; a -> i [style=dotted]; i -> b [style=dotted];
+digraph G {
+ rankdir=LR;
+ a [label="Cloud A\ntransit hub"]; b [label="Cloud B\ntransit hub"];
+ h [class="focal titled", label="Through the colocation hub\nreuses links; hub dependency"];
+ d [class="titled", label="Direct cross-cloud interconnect\nsimple and fast; limited coverage"];
+ i [class="titled", label="Internet tunnels\ncheapest; variable performance"];
+ a -> h; h -> b; a -> d [style=dotted]; d -> b [style=dotted]; a -> i [style=dotted]; i -> b [style=dotted];
 }

@@ -1,11 +1,12 @@
 {
-  "commit": "9468ad211aaad7e2451ce6bd080dac7d683b9a6b",
+  "commit": "12d9e9b345f440682ff46a3242acf34f072c87ab",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "alkira": {
       "category": "multicloud-network-platforms",
       "licence": "proprietary service",
       "name": "Alkira",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.alkira.com/"
     },
@@ -13,6 +14,7 @@
       "category": "cloud-provider-address-management",
       "licence": "proprietary service",
       "name": "Amazon VPC IP Address Manager",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://docs.aws.amazon.com/vpc/latest/ipam/"
     },
@@ -20,6 +22,7 @@
       "category": "desktop-as-a-service-from-cloud-providers",
       "licence": "proprietary service",
       "name": "Amazon WorkSpaces",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/workspaces/"
     },
@@ -27,27 +30,34 @@
       "category": "fleet-gitops-and-configuration",
       "licence": "GPL-3.0",
       "name": "Ansible",
+      "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://www.ansible.com/"
+      "url": "https://www.redhat.com/en/ansible-collaborative"
     },
     "aviatrix": {
       "category": "multicloud-network-platforms",
       "licence": "proprietary",
       "name": "Aviatrix",
+      "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://aviatrix.com/"
+      "url": "https://aviatrix.ai/"
     },
     "aws": {
       "category": "global-hyperscalers",
       "licence": "proprietary service",
       "name": "Amazon Web Services",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/"
     },
     "aws-application-migration-service": {
+      "aliases": [
+        "AWS Application Migration Service"
+      ],
       "category": "provider-migration-services",
       "licence": "proprietary service",
-      "name": "AWS Application Migration Service",
+      "name": "AWS Transform MGN",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/application-migration-service/"
     },
@@ -55,6 +65,7 @@
       "category": "cloud-native-inventories",
       "licence": "proprietary service",
       "name": "AWS Config",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/config/"
     },
@@ -62,6 +73,7 @@
       "category": "provider-landing-zone-services-and-accelerators",
       "licence": "proprietary service",
       "name": "AWS Control Tower",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/controltower/"
     },
@@ -69,6 +81,7 @@
       "category": "provider-carbon-reporting-tools",
       "licence": "proprietary service",
       "name": "AWS Customer Carbon Footprint Tool",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/aws-cost-management/aws-customer-carbon-footprint-tool/"
     },
@@ -76,6 +89,7 @@
       "category": "database-migration-services",
       "licence": "proprietary service",
       "name": "AWS Database Migration Service",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/dms/"
     },
@@ -83,6 +97,7 @@
       "category": "provider-dedicated-interconnects",
       "licence": "proprietary service",
       "name": "AWS Direct Connect",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/directconnect/"
     },
@@ -90,6 +105,7 @@
       "category": "sovereign-offerings-with-hyperscaler-technology",
       "licence": "proprietary service (GA Jan 2026)",
       "name": "AWS European Sovereign Cloud",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://aws.amazon.com/compliance/europe-digital-sovereignty/"
     },
@@ -97,6 +113,7 @@
       "category": "provider-cross-cloud-interconnects",
       "licence": "proprietary service",
       "name": "AWS Interconnect – multicloud",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/interconnect/multicloud/"
     },
@@ -104,6 +121,7 @@
       "category": "provider-stacks-on-premises",
       "licence": "proprietary service",
       "name": "AWS Outposts",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/outposts/"
     },
@@ -111,6 +129,7 @@
       "category": "accelerators-in-hyperscaler-clouds",
       "licence": "proprietary",
       "name": "AWS Trainium",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/ai/machine-learning/trainium/"
     },
@@ -118,13 +137,23 @@
       "category": "edge-platforms-from-vendors-and-providers",
       "licence": "proprietary service",
       "name": "Azure Arc",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://azure.microsoft.com/products/azure-arc"
+    },
+    "azure-carbon-optimization": {
+      "category": "provider-carbon-reporting-tools",
+      "licence": "proprietary service",
+      "name": "Azure carbon optimization",
+      "reviewed": "2027-01-02",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/carbon-optimization/overview"
     },
     "azure-database-migration-service": {
       "category": "database-migration-services",
       "licence": "proprietary service",
       "name": "Azure Database Migration Service",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://azure.microsoft.com/products/database-migration"
     },
@@ -132,6 +161,7 @@
       "category": "provider-dedicated-interconnects",
       "licence": "proprietary service",
       "name": "Azure ExpressRoute",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://azure.microsoft.com/products/expressroute"
     },
@@ -139,6 +169,7 @@
       "category": "provider-landing-zone-services-and-accelerators",
       "licence": "MIT (reference code) / guidance",
       "name": "Azure Landing Zones",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/cloud-adoption-framework/ready/landing-zone/"
     },
@@ -146,20 +177,26 @@
       "category": "provider-stacks-on-premises",
       "licence": "proprietary service",
       "name": "Azure Local",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://azure.microsoft.com/products/local"
     },
     "azure-migrate": {
+      "aliases": [
+        "Azure Migrate"
+      ],
       "category": "provider-migration-services",
       "licence": "proprietary service",
-      "name": "Azure Migrate",
+      "name": "Azure Catalyst",
+      "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://azure.microsoft.com/products/azure-migrate"
+      "url": "https://azure.microsoft.com/products/catalyst"
     },
     "azure-resource-graph": {
       "category": "cloud-native-inventories",
       "licence": "proprietary service",
       "name": "Azure Resource Graph",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/governance/resource-graph/"
     },
@@ -167,6 +204,7 @@
       "category": "desktop-as-a-service-from-cloud-providers",
       "licence": "proprietary service",
       "name": "Azure Virtual Desktop",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://azure.microsoft.com/products/virtual-desktop"
     },
@@ -174,6 +212,7 @@
       "category": "cloud-provider-address-management",
       "licence": "proprietary service",
       "name": "Azure Virtual Network Manager",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/virtual-network-manager/"
     },
@@ -181,6 +220,7 @@
       "category": "sovereign-offerings-with-hyperscaler-technology",
       "licence": "proprietary service",
       "name": "Bleu",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.bleucloud.fr/"
     },
@@ -188,6 +228,7 @@
       "category": "dns-dhcp-and-ip-address-management-suites",
       "licence": "proprietary",
       "name": "BlueCat",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://bluecatnetworks.com/"
     },
@@ -195,6 +236,7 @@
       "category": "private-cellular-platforms",
       "licence": "proprietary",
       "name": "Celona",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.celona.io/"
     },
@@ -202,6 +244,7 @@
       "category": "hardened-and-minimal-container-images",
       "licence": "proprietary subscription",
       "name": "Chainguard Containers",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.chainguard.dev/containers"
     },
@@ -209,6 +252,7 @@
       "category": "sd-wan-platforms",
       "licence": "proprietary",
       "name": "Cisco Catalyst SD-WAN",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.cisco.com/site/us/en/solutions/networking/sdwan/index.html"
     },
@@ -216,13 +260,15 @@
       "category": "cloud-managed-network-platforms-offered-as-a-service",
       "licence": "proprietary service",
       "name": "Cisco Meraki",
+      "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://meraki.cisco.com/"
+      "url": "https://www.cisco.com/site/us/en/about/corporate-strategy-office/acquisitions/meraki/index.html"
     },
     "citrix-daas": {
       "category": "virtual-desktop-platforms",
       "licence": "proprietary service",
       "name": "Citrix DaaS",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.citrix.com/products/citrix-daas/"
     },
@@ -230,6 +276,7 @@
       "category": "open-source-estimators",
       "licence": "Apache-2.0",
       "name": "Cloud Carbon Footprint",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.cloudcarbonfootprint.org/"
     },
@@ -237,6 +284,7 @@
       "category": "open-source-policy-engines-for-guardrails",
       "licence": "Apache-2.0",
       "name": "Cloud Custodian",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://cloudcustodian.io/"
     },
@@ -244,6 +292,7 @@
       "category": "security-service-edge-and-sase-platforms",
       "licence": "proprietary service",
       "name": "Cloudflare One",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.cloudflare.com/zero-trust/"
     },
@@ -251,6 +300,7 @@
       "category": "cloud-exchanges-and-naas-interconnection",
       "licence": "proprietary service",
       "name": "Console Connect",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.consoleconnect.com/"
     },
@@ -258,6 +308,7 @@
       "category": "specialized-gpu-clouds",
       "licence": "proprietary service",
       "name": "CoreWeave",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.coreweave.com/"
     },
@@ -265,6 +316,7 @@
       "category": "european-colocation-operators",
       "licence": "proprietary service",
       "name": "Data4",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.data4group.com/"
     },
@@ -272,6 +324,7 @@
       "category": "enterprise-linux-distributions",
       "licence": "open source (DFSG)",
       "name": "Debian",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.debian.org/"
     },
@@ -279,6 +332,7 @@
       "category": "sovereign-offerings-with-hyperscaler-technology",
       "licence": "proprietary service",
       "name": "Delos Cloud",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.deloscloud.de/"
     },
@@ -286,6 +340,7 @@
       "category": "global-colocation-and-interconnection",
       "licence": "proprietary service",
       "name": "Digital Realty",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.digitalrealty.com/"
     },
@@ -293,13 +348,15 @@
       "category": "open-source-minimal-images",
       "licence": "Apache-2.0",
       "name": "Distroless",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://github.com/GoogleContainerTools/distroless"
     },
     "docker-hardened-images": {
       "category": "hardened-and-minimal-container-images",
-      "licence": "proprietary (verify licence terms)",
+      "licence": "Apache-2.0 (Community tier); paid tiers proprietary",
       "name": "Docker Hardened Images",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.docker.com/products/hardened-images/"
     },
@@ -307,6 +364,7 @@
       "category": "dns-dhcp-and-ip-address-management-suites",
       "licence": "proprietary",
       "name": "EfficientIP",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://efficientip.com/"
     },
@@ -314,6 +372,7 @@
       "category": "global-colocation-and-interconnection",
       "licence": "proprietary service",
       "name": "Equinix",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.equinix.com/"
     },
@@ -321,6 +380,7 @@
       "category": "cloud-exchanges-and-naas-interconnection",
       "licence": "proprietary service",
       "name": "Equinix Fabric",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.equinix.com/products/digital-infrastructure-services/equinix-fabric"
     },
@@ -328,6 +388,7 @@
       "category": "private-cellular-platforms",
       "licence": "proprietary",
       "name": "Ericsson Private 5G",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.ericsson.com/en/enterprise/private-5g"
     },
@@ -335,6 +396,7 @@
       "category": "it-asset-and-discovery-suites",
       "licence": "proprietary",
       "name": "Flexera One",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.flexera.com/flexera-one"
     },
@@ -342,6 +404,7 @@
       "category": "fleet-gitops-and-configuration",
       "licence": "Apache-2.0",
       "name": "Flux",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://fluxcd.io/"
     },
@@ -349,6 +412,7 @@
       "category": "sd-wan-platforms",
       "licence": "proprietary",
       "name": "Fortinet Secure SD-WAN",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.fortinet.com/products/sd-wan"
     },
@@ -356,6 +420,7 @@
       "category": "open-source-cellular-cores",
       "licence": "Apache-2.0",
       "name": "free5GC",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://free5gc.org/"
     },
@@ -363,6 +428,7 @@
       "category": "open-source-asset-and-infrastructure-records",
       "licence": "GPL-3.0",
       "name": "GLPI",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://glpi-project.org/"
     },
@@ -370,6 +436,7 @@
       "category": "global-hyperscalers",
       "licence": "proprietary service",
       "name": "Google Cloud",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://cloud.google.com/"
     },
@@ -377,13 +444,15 @@
       "category": "cloud-native-inventories",
       "licence": "proprietary service",
       "name": "Google Cloud Asset Inventory",
+      "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://cloud.google.com/asset-inventory/docs/overview"
+      "url": "https://docs.cloud.google.com/asset-inventory/docs/asset-inventory-overview"
     },
     "google-cloud-carbon-footprint": {
       "category": "provider-carbon-reporting-tools",
       "licence": "proprietary service",
       "name": "Google Cloud Carbon Footprint",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://cloud.google.com/carbon-footprint"
     },
@@ -391,6 +460,7 @@
       "category": "database-migration-services",
       "licence": "proprietary service",
       "name": "Google Cloud Database Migration Service",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://cloud.google.com/database-migration"
     },
@@ -398,6 +468,7 @@
       "category": "provider-landing-zone-services-and-accelerators",
       "licence": "Apache-2.0",
       "name": "Google Cloud Foundation Fabric",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://github.com/GoogleCloudPlatform/cloud-foundation-fabric"
     },
@@ -405,20 +476,23 @@
       "category": "provider-dedicated-interconnects",
       "licence": "proprietary service",
       "name": "Google Cloud Interconnect",
+      "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://cloud.google.com/network-connectivity/docs/interconnect"
+      "url": "https://docs.cloud.google.com/network-connectivity/docs/interconnect"
     },
     "google-cloud-migration-center": {
       "category": "provider-migration-services",
       "licence": "proprietary service",
       "name": "Google Cloud Migration Center",
+      "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://cloud.google.com/migration-center/docs"
+      "url": "https://docs.cloud.google.com/migration-center/docs"
     },
     "google-cloud-tpu": {
       "category": "accelerators-in-hyperscaler-clouds",
       "licence": "proprietary service",
       "name": "Google Cloud TPU",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://cloud.google.com/tpu"
     },
@@ -426,27 +500,37 @@
       "category": "provider-cross-cloud-interconnects",
       "licence": "proprietary service",
       "name": "Google Cross-Cloud Interconnect",
+      "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://cloud.google.com/network-connectivity/docs/interconnect/concepts/cci-overview"
+      "url": "https://docs.cloud.google.com/network-connectivity/docs/interconnect/concepts/cci-overview"
     },
     "google-distributed-cloud": {
       "category": "provider-stacks-on-premises",
       "licence": "proprietary service",
       "name": "Google Distributed Cloud",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://cloud.google.com/distributed-cloud"
     },
     "hpe-aruba-central": {
+      "aliases": [
+        "HPE Aruba Networking Central"
+      ],
       "category": "cloud-managed-network-platforms-offered-as-a-service",
       "licence": "proprietary service",
-      "name": "HPE Aruba Networking Central",
+      "name": "HPE Aruba Central",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.hpe.com/us/en/aruba-central.html"
     },
     "hpe-aruba-edgeconnect": {
+      "aliases": [
+        "HPE Aruba Networking EdgeConnect"
+      ],
       "category": "sd-wan-platforms",
       "licence": "proprietary",
-      "name": "HPE Aruba Networking EdgeConnect",
+      "name": "HPE Networking EdgeConnect",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.hpe.com/us/en/aruba-edgeconnect-sd-wan.html"
     },
@@ -454,6 +538,7 @@
       "category": "dns-dhcp-and-ip-address-management-suites",
       "licence": "proprietary",
       "name": "Infoblox",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.infoblox.com/"
     },
@@ -464,6 +549,7 @@
       "category": "regional-and-european-providers",
       "licence": "proprietary service",
       "name": "IONOS Cloud",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://cloud.ionos.com/"
     },
@@ -471,6 +557,7 @@
       "category": "european-colocation-operators",
       "licence": "proprietary service",
       "name": "Iron Mountain Data Centers",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.ironmountain.com/data-centers"
     },
@@ -478,13 +565,18 @@
       "category": "endpoint-management",
       "licence": "proprietary service",
       "name": "Jamf Pro",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.jamf.com/products/jamf-pro/"
     },
     "juniper-mist": {
+      "aliases": [
+        "Juniper Mist"
+      ],
       "category": "cloud-managed-network-platforms-offered-as-a-service",
-      "licence": "proprietary service (verify brand after HPE acquisition)",
-      "name": "Juniper Mist",
+      "licence": "proprietary service",
+      "name": "HPE Mist",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.juniper.net/us/en/products/mist-ai.html"
     },
@@ -492,6 +584,7 @@
       "category": "lightweight-kubernetes-for-the-edge",
       "licence": "Apache-2.0",
       "name": "k0s",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://k0sproject.io/"
     },
@@ -499,6 +592,7 @@
       "category": "lightweight-kubernetes-for-the-edge",
       "licence": "Apache-2.0",
       "name": "K3s",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://k3s.io/"
     },
@@ -506,6 +600,7 @@
       "category": "open-source-estimators",
       "licence": "Apache-2.0",
       "name": "Kepler",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://sustainable-computing.io/"
     },
@@ -513,6 +608,7 @@
       "category": "virtual-machines-on-kubernetes",
       "licence": "Apache-2.0",
       "name": "KubeVirt",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://kubevirt.io/"
     },
@@ -520,13 +616,15 @@
       "category": "specialized-gpu-clouds",
       "licence": "proprietary service",
       "name": "Lambda",
+      "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://lambda.ai/"
+      "url": "https://lambda.com/"
     },
     "lansweeper": {
       "category": "it-asset-and-discovery-suites",
       "licence": "proprietary",
       "name": "Lansweeper",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.lansweeper.com/"
     },
@@ -534,6 +632,7 @@
       "category": "cloud-exchanges-and-naas-interconnection",
       "licence": "proprietary service",
       "name": "Megaport",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.megaport.com/"
     },
@@ -541,27 +640,23 @@
       "category": "lightweight-kubernetes-for-the-edge",
       "licence": "Apache-2.0",
       "name": "MicroK8s",
+      "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://microk8s.io/"
+      "url": "https://canonical.com/microk8s"
     },
     "microsoft-azure": {
       "category": "global-hyperscalers",
       "licence": "proprietary service",
       "name": "Microsoft Azure",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://azure.microsoft.com/"
-    },
-    "microsoft-emissions-impact-dashboard": {
-      "category": "provider-carbon-reporting-tools",
-      "licence": "proprietary service",
-      "name": "Microsoft Emissions Impact Dashboard",
-      "status": "active",
-      "url": "https://www.microsoft.com/sustainability/emissions-impact-dashboard"
     },
     "microsoft-hyper-v": {
       "category": "commercial-virtualization-platforms",
       "licence": "proprietary",
       "name": "Microsoft Hyper-V",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://learn.microsoft.com/windows-server/virtualization/hyper-v/"
     },
@@ -569,6 +664,7 @@
       "category": "endpoint-management",
       "licence": "proprietary service",
       "name": "Microsoft Intune",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.microsoft.com/security/business/endpoint-management/microsoft-intune"
     },
@@ -576,6 +672,7 @@
       "category": "specialized-gpu-clouds",
       "licence": "proprietary service",
       "name": "Nebius",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://nebius.com/"
     },
@@ -583,6 +680,7 @@
       "category": "open-source-asset-and-infrastructure-records",
       "licence": "Apache-2.0",
       "name": "NetBox",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://github.com/netbox-community/netbox"
     },
@@ -593,6 +691,7 @@
       "category": "security-service-edge-and-sase-platforms",
       "licence": "proprietary service",
       "name": "Netskope One",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.netskope.com/netskope-one"
     },
@@ -600,6 +699,7 @@
       "category": "private-cellular-platforms",
       "licence": "proprietary",
       "name": "Nokia Digital Automation Cloud",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.nokia.com/private-wireless/"
     },
@@ -607,6 +707,7 @@
       "category": "global-colocation-and-interconnection",
       "licence": "proprietary service",
       "name": "NTT Global Data Centers",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://services.global.ntt/en-us/services-and-products/global-data-centers"
     },
@@ -614,6 +715,7 @@
       "category": "commercial-virtualization-platforms",
       "licence": "proprietary",
       "name": "Nutanix AHV",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.nutanix.com/products/ahv"
     },
@@ -621,6 +723,7 @@
       "category": "accelerators-in-hyperscaler-clouds",
       "licence": "proprietary hardware",
       "name": "NVIDIA data centre GPUs",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.nvidia.com/en-us/data-center/"
     },
@@ -628,6 +731,7 @@
       "category": "provider-dedicated-interconnects",
       "licence": "proprietary service",
       "name": "Oracle Cloud Infrastructure FastConnect",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.oracle.com/cloud/networking/fastconnect/"
     },
@@ -635,6 +739,7 @@
       "category": "provider-landing-zone-services-and-accelerators",
       "licence": "UPL-1.0",
       "name": "OCI Landing Zones",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://github.com/oci-landing-zones"
     },
@@ -642,6 +747,7 @@
       "category": "virtual-desktop-platforms",
       "licence": "proprietary",
       "name": "Omnissa Horizon",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.omnissa.com/products/horizon-8/"
     },
@@ -649,6 +755,7 @@
       "category": "endpoint-management",
       "licence": "proprietary service",
       "name": "Omnissa Workspace ONE",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.omnissa.com/products/workspace-one-uem/"
     },
@@ -656,6 +763,7 @@
       "category": "open-source-policy-engines-for-guardrails",
       "licence": "Apache-2.0",
       "name": "Open Policy Agent",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.openpolicyagent.org/"
     },
@@ -663,6 +771,7 @@
       "category": "open-source-cellular-cores",
       "licence": "AGPL-3.0",
       "name": "Open5GS",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://open5gs.org/"
     },
@@ -670,6 +779,7 @@
       "category": "virtual-machines-on-kubernetes",
       "licence": "proprietary subscription",
       "name": "Red Hat OpenShift Virtualization",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.redhat.com/en/technologies/cloud-computing/openshift/virtualization"
     },
@@ -677,6 +787,7 @@
       "category": "open-source-virtualization",
       "licence": "Apache-2.0",
       "name": "OpenStack",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.openstack.org/"
     },
@@ -684,6 +795,7 @@
       "category": "provider-stacks-on-premises",
       "licence": "proprietary service",
       "name": "Oracle Cloud@Customer",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.oracle.com/cloud/cloud-at-customer/"
     },
@@ -691,6 +803,7 @@
       "category": "global-hyperscalers",
       "licence": "proprietary service",
       "name": "Oracle Cloud Infrastructure",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.oracle.com/cloud/"
     },
@@ -698,6 +811,7 @@
       "category": "provider-cross-cloud-interconnects",
       "licence": "proprietary service",
       "name": "Oracle Interconnect for Microsoft Azure",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://docs.oracle.com/en-us/iaas/Content/Network/Concepts/azure.htm"
     },
@@ -705,6 +819,7 @@
       "category": "regional-and-european-providers",
       "licence": "proprietary service",
       "name": "OVHcloud",
+      "reviewed": "2026-12-31",
       "status": "active",
       "url": "https://www.ovhcloud.com/"
     },
@@ -712,6 +827,7 @@
       "category": "cloud-exchanges-and-naas-interconnection",
       "licence": "proprietary service",
       "name": "PacketFabric",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://packetfabric.com/"
     },
@@ -719,6 +835,7 @@
       "category": "open-source-source-of-truth-and-ipam",
       "licence": "GPL-3.0",
       "name": "phpIPAM",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://phpipam.net/"
     },
@@ -726,6 +843,7 @@
       "category": "security-service-edge-and-sase-platforms",
       "licence": "proprietary service",
       "name": "Prisma SASE",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.paloaltonetworks.com/sase"
     },
@@ -733,6 +851,7 @@
       "category": "sd-wan-platforms",
       "licence": "proprietary",
       "name": "Prisma SD-WAN",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.paloaltonetworks.com/sase/sd-wan"
     },
@@ -743,6 +862,7 @@
       "category": "open-source-virtualization",
       "licence": "AGPL-3.0",
       "name": "Proxmox Virtual Environment",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.proxmox.com/en/products/proxmox-virtual-environment/overview"
     },
@@ -750,6 +870,7 @@
       "category": "fleet-gitops-and-configuration",
       "licence": "Apache-2.0",
       "name": "Fleet",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://fleet.rancher.io/"
     },
@@ -757,6 +878,7 @@
       "category": "edge-platforms-from-vendors-and-providers",
       "licence": "proprietary subscription",
       "name": "Red Hat Device Edge",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.redhat.com/en/technologies/device-edge"
     },
@@ -764,6 +886,7 @@
       "category": "hardened-and-minimal-container-images",
       "licence": "proprietary (Project Hummingbird)",
       "name": "Red Hat Hardened Images",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.redhat.com/en/blog/red-hat-hardened-images"
     },
@@ -771,6 +894,7 @@
       "category": "enterprise-linux-distributions",
       "licence": "proprietary subscription",
       "name": "Red Hat Enterprise Linux",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux"
     },
@@ -778,6 +902,7 @@
       "category": "sovereign-offerings-with-hyperscaler-technology",
       "licence": "proprietary service",
       "name": "S3NS",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.s3ns.io/"
     },
@@ -785,6 +910,7 @@
       "category": "regional-and-european-providers",
       "licence": "proprietary service",
       "name": "Scaleway",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.scaleway.com/"
     },
@@ -792,6 +918,7 @@
       "category": "it-asset-and-discovery-suites",
       "licence": "proprietary",
       "name": "ServiceNow Discovery",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.servicenow.com/products/discovery.html"
     },
@@ -799,6 +926,7 @@
       "category": "enterprise-linux-distributions",
       "licence": "proprietary subscription",
       "name": "SUSE Linux Enterprise Server",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.suse.com/products/server/"
     },
@@ -806,6 +934,7 @@
       "category": "open-source-network-operating-systems",
       "licence": "Apache-2.0",
       "name": "SONiC",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://sonicfoundation.dev/"
     },
@@ -813,13 +942,15 @@
       "category": "regional-and-european-providers",
       "licence": "proprietary service",
       "name": "STACKIT",
+      "reviewed": "2027-01-01",
       "status": "active",
-      "url": "https://www.stackit.de/en/"
+      "url": "https://stackit.com/"
     },
     "suse-edge": {
       "category": "edge-platforms-from-vendors-and-providers",
       "licence": "proprietary subscription (open-source components)",
       "name": "SUSE Edge",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.suse.com/solutions/edge/"
     },
@@ -827,13 +958,15 @@
       "category": "regional-and-european-providers",
       "licence": "proprietary service (verify name: formerly Open Telekom Cloud)",
       "name": "T Cloud Public",
+      "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://www.t-cloud.com/"
+      "url": "https://geschaeftskunden.telekom.de/business/loesungen/digitalisierung/t-cloud"
     },
     "telehouse": {
       "category": "european-colocation-operators",
       "licence": "proprietary service",
       "name": "Telehouse",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.telehouse.net/"
     },
@@ -841,6 +974,7 @@
       "category": "enterprise-linux-distributions",
       "licence": "open source (support by subscription)",
       "name": "Ubuntu",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://ubuntu.com/"
     },
@@ -848,6 +982,7 @@
       "category": "sd-wan-platforms",
       "licence": "proprietary (verify owner)",
       "name": "VeloCloud SD-WAN",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.arista.com/en/products/velocloud-sd-wan"
     },
@@ -855,6 +990,7 @@
       "category": "commercial-virtualization-platforms",
       "licence": "proprietary",
       "name": "VMware vSphere",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.vmware.com/products/cloud-infrastructure/vsphere"
     },
@@ -862,6 +998,7 @@
       "category": "desktop-as-a-service-from-cloud-providers",
       "licence": "proprietary service",
       "name": "Windows 365",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.microsoft.com/windows-365"
     },
@@ -869,6 +1006,7 @@
       "category": "open-source-virtualization",
       "licence": "GPL-2.0",
       "name": "XCP-ng",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://xcp-ng.org/"
     },
@@ -879,6 +1017,7 @@
       "category": "security-service-edge-and-sase-platforms",
       "licence": "proprietary service",
       "name": "Zscaler Zero Trust Exchange",
+      "reviewed": "2026-12-31",
       "status": "active",
       "url": "https://www.zscaler.com/products-and-solutions/zero-trust-exchange-zte"
     }
@@ -889,6 +1028,7 @@
       "citation": "Telecommunications Industry Association. ANSI/TIA-942-C, *Telecommunications Infrastructure Standard for Data Centers*. 2024.",
       "kind": "standard",
       "label": "ANSI/TIA-942-C",
+      "reviewed": "2027-01-01",
       "title": "Telecommunications Infrastructure Standard for Data Centers",
       "url": "https://tiaonline.org/products-and-services/tia942certification/",
       "year": 2024
@@ -900,6 +1040,7 @@
       ],
       "citation": "Amazon Web Services. *AWS Cloud Adoption Framework (AWS CAF)*. Consulted December 2026.",
       "kind": "framework",
+      "reviewed": "2026-12-19",
       "title": "AWS Cloud Adoption Framework (AWS CAF)",
       "url": "https://aws.amazon.com/cloud-adoption-framework/",
       "year": 2026
@@ -910,6 +1051,7 @@
       ],
       "citation": "AXELOS. *ITIL 4: Foundation*, ITIL 4 edition. TSO, 2019.",
       "kind": "framework",
+      "reviewed": "2027-01-01",
       "title": "ITIL 4: Foundation",
       "year": 2019
     },
@@ -929,6 +1071,7 @@
       ],
       "citation": "Cloud Security Alliance. *Cloud Controls Matrix (CCM)* and *Consensus Assessments Initiative Questionnaire (CAIQ)*.",
       "kind": "web",
+      "reviewed": "2026-12-31",
       "title": "Cloud Controls Matrix (CCM)"
     },
     "en-50600": {
@@ -943,9 +1086,10 @@
         "Corporate Sustainability Reporting Directive",
         "CSRD"
       ],
-      "citation": "Directive (EU) 2022/2464 of the European Parliament and of the Council of 14 December 2022 as regards corporate sustainability reporting (CSRD).",
+      "citation": "Directive (EU) 2022/2464 of the European Parliament and of the Council of 14 December 2022 as regards corporate sustainability reporting (CSRD), as amended by the Omnibus I Directive published on 26 February 2026.",
       "kind": "law",
       "label": "Directive (EU) 2022/2464",
+      "reviewed": "2027-01-01",
       "url": "https://eur-lex.europa.eu/eli/dir/2022/2464/oj",
       "year": 2022
     },
@@ -957,6 +1101,7 @@
       "citation": "Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the Union (NIS2).",
       "kind": "law",
       "label": "Directive (EU) 2022/2555",
+      "reviewed": "2026-12-31",
       "url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj",
       "year": 2022
     },
@@ -977,6 +1122,7 @@
       "citation": "Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.",
       "kind": "law",
       "label": "Regulation (EU) 2016/679",
+      "reviewed": "2026-12-31",
       "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
       "year": 2016
     },
@@ -988,6 +1134,7 @@
       "citation": "Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA).",
       "kind": "law",
       "label": "Regulation (EU) 2022/2554",
+      "reviewed": "2026-10-19",
       "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
       "year": 2022
     },
@@ -998,6 +1145,7 @@
       "citation": "Regulation (EU) 2023/2854. *Data Act*. 2023.",
       "kind": "law",
       "label": "Regulation (EU) 2023/2854",
+      "reviewed": "2026-12-31",
       "title": "Data Act",
       "url": "https://eur-lex.europa.eu/eli/reg/2023/2854/oj",
       "year": 2023
@@ -1006,6 +1154,7 @@
       "citation": "Commission Delegated Regulation (EU) 2024/1364 of 14 March 2024 on the first phase of the establishment of a common Union rating scheme for data centres.",
       "kind": "law",
       "label": "Delegated Regulation (EU) 2024/1364",
+      "reviewed": "2027-01-01",
       "url": "https://eur-lex.europa.eu/eli/reg_del/2024/1364/oj",
       "year": 2024
     },
@@ -1018,6 +1167,7 @@
       "citation": "Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI).",
       "kind": "law",
       "label": "AI Act",
+      "reviewed": "2027-01-01",
       "status": "current",
       "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
       "year": 2026
@@ -1028,6 +1178,7 @@
       ],
       "citation": "European Commission. *Proposal for a Cloud and AI Development Act*, COM(2026) 502. 3 June 2026.",
       "kind": "law",
+      "reviewed": "2027-01-01",
       "title": "Proposal for a Cloud and AI Development Act",
       "year": 2026
     },
@@ -1038,6 +1189,7 @@
       ],
       "citation": "European Commission. *Cloud Sovereignty Framework*. Directorate-General for Digital Services, 2025-2026 (used in the Cloud III dynamic purchasing system).",
       "kind": "framework",
+      "reviewed": "2027-01-01",
       "title": "Cloud Sovereignty Framework",
       "url": "https://commission.europa.eu/news-and-media/news/sovereign-cloud-framework-explained-2026-06-01_en",
       "year": 2025
@@ -1049,6 +1201,7 @@
       ],
       "citation": "World Resources Institute and World Business Council for Sustainable Development. *The Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard*, revised edition. 2004.",
       "kind": "standard",
+      "reviewed": "2027-01-01",
       "title": "The Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard",
       "url": "https://ghgprotocol.org/corporate-standard",
       "year": 2004
@@ -1060,6 +1213,7 @@
       "citation": "Sotos, M. *GHG Protocol Scope 2 Guidance*. World Resources Institute, 2015.",
       "kind": "standard",
       "label": "GHG Protocol Scope 2 Guidance",
+      "reviewed": "2027-01-01",
       "title": "GHG Protocol Scope 2 Guidance",
       "url": "https://ghgprotocol.org/scope-2-guidance",
       "year": 2015
@@ -1070,6 +1224,7 @@
       ],
       "citation": "Google Cloud. *Google Cloud Adoption Framework*. Consulted December 2026.",
       "kind": "framework",
+      "reviewed": "2026-10-25",
       "title": "Google Cloud Adoption Framework",
       "url": "https://cloud.google.com/adoption-framework",
       "year": 2026
@@ -1078,10 +1233,11 @@
       "aliases": [
         "ISO 22301"
       ],
-      "citation": "ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*.",
+      "citation": "ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*, with Amendment 1:2024 (climate action changes).",
       "edition": "2019",
       "kind": "standard",
       "label": "ISO 22301:2019",
+      "reviewed": "2027-01-01",
       "title": "Security and Resilience — Business Continuity Management Systems — Requirements",
       "url": "https://www.iso.org/standard/22301",
       "year": 2019
@@ -1090,25 +1246,31 @@
       "aliases": [
         "ISO/IEC 19086-1"
       ],
-      "citation": "ISO/IEC 19086-1:2016. *Information Technology — Cloud Computing — Service Level Agreement (SLA) Framework — Part 1: Overview and Concepts*.",
+      "citation": "ISO/IEC 19086-1:2016. *Information Technology — Cloud Computing — Service Level Agreement (SLA) Framework — Part 1: Overview and Concepts*, with Amendment 1:2025.",
       "kind": "standard",
       "label": "ISO/IEC 19086-1:2016",
+      "reviewed": "2027-01-01",
       "title": "Information Technology — Cloud Computing — Service Level Agreement (SLA) Framework — Part 1: Overview and Concepts",
       "url": "https://www.iso.org/standard/67545.html",
       "year": 2016
     },
     "iso-iec-19770-1": {
-      "citation": "ISO/IEC 19770-1:2017. *Information Technology — IT Asset Management — Part 1: IT Asset Management Systems — Requirements*.",
+      "citation": "ISO/IEC 19770-1:2017. *Information Technology — IT Asset Management — Part 1: IT Asset Management Systems — Requirements*, with Amendment 1:2024 (climate action changes).",
       "kind": "standard",
       "label": "ISO/IEC 19770-1:2017",
+      "reviewed": "2027-01-01",
       "title": "Information Technology — IT Asset Management — Part 1: IT Asset Management Systems — Requirements",
       "url": "https://www.iso.org/standard/68531.html",
       "year": 2017
     },
     "iso-iec-20000-1": {
+      "aliases": [
+        "ISO/IEC 20000-1"
+      ],
       "citation": "ISO/IEC 20000-1:2018. *Information Technology — Service Management — Part 1: Service Management System Requirements*.",
       "kind": "standard",
       "label": "ISO/IEC 20000-1:2018",
+      "reviewed": "2027-01-01",
       "title": "Information Technology — Service Management — Part 1: Service Management System Requirements",
       "url": "https://www.iso.org/standard/70636.html",
       "year": 2018
@@ -1120,6 +1282,7 @@
       "citation": "ISO/IEC 21031:2024. *Information Technology — Software Carbon Intensity (SCI) Specification*.",
       "kind": "standard",
       "label": "ISO/IEC 21031:2024",
+      "reviewed": "2027-01-01",
       "title": "Information Technology — Software Carbon Intensity (SCI) Specification",
       "url": "https://www.iso.org/standard/86612.html",
       "year": 2024
@@ -1128,8 +1291,9 @@
       "citation": "ISO/IEC 22123-1:2023. *Information Technology — Cloud Computing — Part 1: Vocabulary*.",
       "kind": "standard",
       "label": "ISO/IEC 22123-1:2023",
+      "reviewed": "2027-01-01",
       "title": "Information Technology — Cloud Computing — Part 1: Vocabulary",
-      "url": "https://www.iso.org/standard/80351.html",
+      "url": "https://www.iso.org/standard/82758.html",
       "year": 2023
     },
     "iso-iec-27001": {
@@ -1140,22 +1304,31 @@
       "edition": "2022",
       "kind": "standard",
       "label": "ISO/IEC 27001:2022",
+      "reviewed": "2027-01-01",
       "title": "Information Security, Cybersecurity and Privacy Protection — Information Security Management Systems — Requirements",
       "url": "https://www.iso.org/standard/27001",
       "year": 2022
     },
     "iso-iec-27017": {
+      "aliases": [
+        "ISO/IEC 27017"
+      ],
       "citation": "ISO/IEC 27017:2026. *Information Security, Cybersecurity and Privacy Protection — Information Security Controls Based on ISO/IEC 27002 for Cloud Services*.",
       "kind": "standard",
       "label": "ISO/IEC 27017:2026",
+      "reviewed": "2027-01-01",
       "title": "Information Security, Cybersecurity and Privacy Protection — Information Security Controls Based on ISO/IEC 27002 for Cloud Services",
       "url": "https://www.iso.org/standard/27017",
       "year": 2026
     },
     "iso-iec-27018": {
+      "aliases": [
+        "ISO/IEC 27018"
+      ],
       "citation": "ISO/IEC 27018:2025. *Information Security, Cybersecurity and Privacy Protection — Code of Practice for Protection of PII in Public Clouds Acting as PII Processors*.",
       "kind": "standard",
       "label": "ISO/IEC 27018:2025",
+      "reviewed": "2027-01-01",
       "title": "Information Security, Cybersecurity and Privacy Protection — Code of Practice for Protection of PII in Public Clouds Acting as PII Processors",
       "url": "https://www.iso.org/standard/27018",
       "year": 2025
@@ -1167,18 +1340,20 @@
       "citation": "ISO/IEC 27036 series. *Cybersecurity — Supplier Relationships*.",
       "kind": "standard",
       "label": "ISO/IEC 27036 series",
+      "reviewed": "2026-12-31",
       "title": "Cybersecurity — Supplier Relationships"
     },
-    "iso-iec-30134-2": {
+    "iso-iec-30134-2-2026": {
       "aliases": [
         "ISO/IEC 30134-2"
       ],
-      "citation": "ISO/IEC 30134-2:2016. *Information Technology — Data Centres — Key Performance Indicators — Part 2: Power Usage Effectiveness (PUE)*.",
+      "citation": "ISO/IEC 30134-2:2026. *Information Technology — Data Centres Key Performance Indicators — Part 2: Power Usage Effectiveness (PUE)*.",
       "kind": "standard",
-      "label": "ISO/IEC 30134-2:2016",
-      "title": "Information Technology — Data Centres — Key Performance Indicators — Part 2: Power Usage Effectiveness (PUE)",
-      "url": "https://www.iso.org/standard/63451.html",
-      "year": 2016
+      "label": "ISO/IEC 30134-2:2026",
+      "reviewed": "2027-01-01",
+      "title": "Information Technology — Data Centres Key Performance Indicators — Part 2: Power Usage Effectiveness (PUE)",
+      "url": "https://www.iso.org/standard/30134-2",
+      "year": 2026
     },
     "microsoft-cloud-adoption-framework": {
       "aliases": [
@@ -1186,6 +1361,7 @@
       ],
       "citation": "Microsoft. *Cloud Adoption Framework for Azure*. Microsoft Learn, consulted December 2026.",
       "kind": "framework",
+      "reviewed": "2027-01-01",
       "title": "Cloud Adoption Framework for Azure",
       "url": "https://learn.microsoft.com/azure/cloud-adoption-framework/",
       "year": 2026
@@ -1194,6 +1370,7 @@
       "citation": "Mell, P. and Grance, T. *The NIST Definition of Cloud Computing*. NIST SP 800-145, September 2011.",
       "kind": "standard",
       "label": "NIST SP 800-145",
+      "reviewed": "2027-01-01",
       "title": "The NIST Definition of Cloud Computing",
       "url": "https://csrc.nist.gov/pubs/sp/800/145/final",
       "year": 2011
@@ -1202,14 +1379,16 @@
       "citation": "Rose, S., Borchert, O., Mitchell, S. and Connelly, S. *Zero Trust Architecture*. NIST Special Publication 800-207. National Institute of Standards and Technology, 2020.",
       "kind": "standard",
       "label": "NIST SP 800-207",
+      "reviewed": "2027-01-01",
       "title": "Zero Trust Architecture",
       "url": "https://doi.org/10.6028/NIST.SP.800-207",
       "year": 2020
     },
     "nist-sp-800-215": {
-      "citation": "Chandramouli, R. and Butcher, Z. *Guide to a Secure Enterprise Network Landscape*. NIST Special Publication 800-215. National Institute of Standards and Technology, 2022.",
+      "citation": "Chandramouli, R. *Guide to a Secure Enterprise Network Landscape*. NIST Special Publication 800-215. National Institute of Standards and Technology, 2022.",
       "kind": "standard",
       "label": "NIST SP 800-215",
+      "reviewed": "2027-01-01",
       "title": "Guide to a Secure Enterprise Network Landscape",
       "url": "https://doi.org/10.6028/NIST.SP.800-215",
       "year": 2022
@@ -1221,13 +1400,24 @@
       "citation": "OpenTelemetry Authors. *OpenTelemetry Specification*. Cloud Native Computing Foundation.",
       "kind": "standard",
       "label": "OpenTelemetry Authors",
+      "reviewed": "2027-01-01",
       "title": "OpenTelemetry Specification",
       "url": "https://opentelemetry.io/docs/specs/otel/"
+    },
+    "peoplecert-itil-5": {
+      "citation": "PeopleCert. *ITIL Foundation (Version 5)*. PeopleCert, 2026.",
+      "kind": "framework",
+      "label": "ITIL (Version 5)",
+      "reviewed": "2027-01-01",
+      "title": "ITIL Foundation (Version 5)",
+      "url": "https://itil.com/Itil-News-and-Announcements/itil-version-5-foundation-whats-new-guide",
+      "year": 2026
     },
     "rfc-1918": {
       "citation": "Rekhter, Y. et al. *Address Allocation for Private Internets*. RFC 1918. IETF, 1996.",
       "kind": "standard",
       "label": "RFC 1918",
+      "reviewed": "2027-01-01",
       "title": "Address Allocation for Private Internets",
       "url": "https://www.rfc-editor.org/rfc/rfc1918",
       "year": 1918
@@ -1236,6 +1426,7 @@
       "citation": "Weil, J. et al. *IANA-Reserved IPv4 Prefix for Shared Address Space*. RFC 6598. IETF, 2012.",
       "kind": "standard",
       "label": "RFC 6598",
+      "reviewed": "2027-01-01",
       "title": "IANA-Reserved IPv4 Prefix for Shared Address Space",
       "url": "https://www.rfc-editor.org/rfc/rfc6598",
       "year": 2012
@@ -1244,6 +1435,7 @@
       "citation": "Deering, S. and Hinden, R. *Internet Protocol, Version 6 (IPv6) Specification*. RFC 8200. IETF, 2017.",
       "kind": "standard",
       "label": "RFC 8200",
+      "reviewed": "2027-01-01",
       "title": "Internet Protocol, Version 6 (IPv6) Specification",
       "url": "https://www.rfc-editor.org/rfc/rfc8200",
       "year": 2017
@@ -1254,6 +1446,7 @@
       ],
       "citation": "Storment, J.R. and Fuller, M. *Cloud FinOps*. O'Reilly Media, 2nd edition, 2023.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Cloud FinOps",
       "year": 2023
     }
@@ -1264,6 +1457,7 @@
         "cloud-infrastructure"
       ],
       "definition": "The grouping of a provider's accounts, subscriptions or projects into units by environment and sensitivity, under which policies apply.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:16.2.2",
       "term": "Account hierarchy"
     },
@@ -1272,6 +1466,7 @@
         "cloud-infrastructure"
       ],
       "definition": "The creation of new cloud accounts from a request through an automated pipeline, with guardrails inherited.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:16.5.1",
       "term": "Account vending"
     },
@@ -1280,6 +1475,7 @@
         "networking"
       ],
       "definition": "The allocation of address space to regions, clouds, sites and environments in a hierarchy.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:13.1.2",
       "term": "Address plan"
     },
@@ -1288,6 +1484,7 @@
         "cloud-infrastructure"
       ],
       "definition": "The ability of a workload to keep running at a site without a network connection to the centre.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:5.1.2",
       "term": "Autonomy"
     },
@@ -1296,6 +1493,7 @@
         "cloud-infrastructure"
       ],
       "definition": "A grade of how far a facility's power and cooling paths are redundant and can be maintained without outage.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:6.2.2",
       "term": "Availability class"
     },
@@ -1304,6 +1502,7 @@
         "cloud-infrastructure"
       ],
       "definition": "A separate data centre or group of data centres within a cloud region, with independent power, cooling and network.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:19.2.1",
       "term": "Zone"
     },
@@ -1316,6 +1515,7 @@
         "SSD": "The image from which application images are built, providing operating system libraries and runtimes."
       },
       "definition": "A standard, hardened image from which servers or containers are built.",
+      "reviewed": "2027-01-02",
       "source": "book:ECS:20.2.2",
       "term": "Base image"
     },
@@ -1325,6 +1525,7 @@
         "governance-compliance"
       ],
       "definition": "The use, on cloud infrastructure, of software licences the enterprise already owns.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:4.4.2",
       "term": "Bring your own licence"
     },
@@ -1334,6 +1535,7 @@
       ],
       "definition": "Bring your own licence",
       "full_name": "Bring your own licence",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:4.4.2",
       "term": "BYOL"
     },
@@ -1342,6 +1544,7 @@
         "cloud-infrastructure"
       ],
       "definition": "Giving hardware a second life by reuse inside the enterprise, resale or refurbishment.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:21.4.2",
       "term": "Circularity"
     },
@@ -1351,6 +1554,7 @@
         "governance-compliance"
       ],
       "definition": "A cross-functional group that sets cloud standards, builds shared foundations and helps teams adopt the cloud.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:15.1.1",
       "term": "Cloud centre of excellence"
     },
@@ -1359,6 +1563,7 @@
         "cloud-infrastructure"
       ],
       "definition": "An agreement to spend an amount or use a capacity with a cloud provider in exchange for lower prices.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:2.2.3",
       "term": "Cloud commitment"
     },
@@ -1367,6 +1572,7 @@
         "networking"
       ],
       "definition": "A service in colocation facilities that provides virtual connections to many clouds and partners through one physical port.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:12.2.2",
       "term": "Cloud exchange"
     },
@@ -1375,6 +1581,7 @@
         "cloud-infrastructure"
       ],
       "definition": "A catalogue of third-party software and services billed through the cloud provider.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:4.2.3",
       "term": "Cloud marketplace"
     },
@@ -1383,6 +1590,7 @@
         "cloud-infrastructure"
       ],
       "definition": "A geographic area where a cloud provider runs a set of zones, with its own services and control systems.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:19.2.2",
       "term": "Region"
     },
@@ -1395,6 +1603,7 @@
       },
       "definition": "Configuration management database",
       "full_name": "Configuration management database",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:15.4.1",
       "term": "CMDB"
     },
@@ -1403,6 +1612,7 @@
         "cloud-infrastructure"
       ],
       "definition": "Space, power, cooling and connectivity rented in an operator's facility, where the enterprise installs and runs its own equipment.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:3.2.2",
       "term": "Colocation"
     },
@@ -1411,6 +1621,7 @@
         "networking"
       ],
       "definition": "Network equipment in a colocation facility where the enterprise's wide-area network, cloud interconnects, internet and partner links meet.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:12.2.1",
       "term": "Colocation hub"
     },
@@ -1434,6 +1645,7 @@
         "cloud-infrastructure"
       ],
       "definition": "A difference between the configuration intended in code and the configuration actually running.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:15.4.3",
       "term": "Drift"
     },
@@ -1443,6 +1655,7 @@
         "governance-compliance"
       ],
       "definition": "A description of a component of a service and its relationships, often kept in a configuration management database.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:15.4.1",
       "term": "Configuration record"
     },
@@ -1451,6 +1664,7 @@
         "governance-compliance"
       ],
       "definition": "The list of every contract that pays for infrastructure, with supplier, scope, value and dates.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:2.2.1",
       "term": "Contract register"
     },
@@ -1462,6 +1676,7 @@
         "SA": "The services that manage tenants, such as onboarding, configuration, tier changes and offboarding, as distinct from those serving tenant workloads."
       },
       "definition": "The management functions of a platform that create, change and monitor resources, as distinct from the resources that run workloads.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:7.4.3",
       "term": "Control plane"
     },
@@ -1470,6 +1685,7 @@
         "cloud-infrastructure"
       ],
       "definition": "A pre-validated combination of servers, storage and network, sold and supported as one system.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:7.3.2",
       "term": "Converged infrastructure"
     },
@@ -1478,6 +1694,7 @@
         "cloud-infrastructure"
       ],
       "definition": "The moment and procedure by which an application switches from its old place to its new one.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:9.2.4",
       "term": "Cut-over"
     },
@@ -1487,6 +1704,7 @@
         "governance-compliance"
       ],
       "definition": "A provider's commitment to keep data, and some processing and support, within a geography such as the European Union.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:17.4.1",
       "term": "Data boundary"
     },
@@ -1495,6 +1713,7 @@
         "cloud-infrastructure"
       ],
       "definition": "Emptying a facility of all workloads and hardware, then handing back or selling the building.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:6.1.4",
       "term": "Data centre exit"
     },
@@ -1507,6 +1726,7 @@
         "DG": "Data sovereignty is the principle that data is subject to the laws and control of the jurisdictions that can reach it."
       },
       "definition": "Control over where data is stored and processed, and who may access it.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:17.1.1",
       "term": "Data sovereignty"
     },
@@ -1518,6 +1738,7 @@
         "SA": "The allocation of who may decide a class of architecture question, who must be consulted and who is accountable for the outcome."
       },
       "definition": "The written split of who proposes, decides and is consulted for each kind of decision.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:15.5.5",
       "term": "Decision rights"
     },
@@ -1527,6 +1748,7 @@
         "cloud-infrastructure"
       ],
       "definition": "A private physical or virtual link between the enterprise's network and a cloud provider's network, outside the public internet.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:12.1.1",
       "term": "Dedicated interconnect"
     },
@@ -1536,6 +1758,7 @@
         "architecture"
       ],
       "definition": "A set of applications and infrastructure that must move together because of the dependencies between them.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:2.3.3",
       "term": "Dependency group"
     },
@@ -1548,6 +1771,7 @@
         "EA": "A standing forum that takes architecture decisions on initiatives and cross-domain questions within delegated limits."
       },
       "definition": "The forum that applies the infrastructure strategy to proposals, decides on exceptions within its mandate and keeps the roadmap current.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:1.5.3",
       "term": "Design authority"
     },
@@ -1557,6 +1781,7 @@
         "security"
       ],
       "definition": "A policy that finds resources that violate a rule after they are created.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:16.4.2",
       "term": "Detective guardrail"
     },
@@ -1566,6 +1791,7 @@
         "governance-compliance"
       ],
       "definition": "The ability to decide independently on data, systems and suppliers, even under legal or political pressure.",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:18.4.3",
       "term": "Digital sovereignty"
     },
@@ -1575,6 +1801,7 @@
         "architecture"
       ],
       "definition": "The treatment chosen for an application in a migration: retire, retain, rehost, relocate, replatform, refactor or repurchase.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:9.1.1",
       "term": "Disposition"
     },
@@ -1590,6 +1817,7 @@
         "SA": "Digital Operational Resilience Act (EU Regulation 2022/2554): ICT risk and resilience obligations for financial entities."
       },
       "definition": "DevOps Research and Assessment; also the Digital Operational Resilience Act of the European Union",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:3.1.5",
       "term": "DORA"
     },
@@ -1598,6 +1826,7 @@
         "networking"
       ],
       "definition": "Running IPv4 and IPv6 side by side on the same networks and hosts.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:13.2.2",
       "term": "Dual stack"
     },
@@ -1606,6 +1835,7 @@
         "governance-compliance"
       ],
       "definition": "The gathering of evidence on each selection criterion from documents, tests and references before a provider is chosen.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:3.4.5",
       "term": "Due diligence"
     },
@@ -1614,6 +1844,7 @@
         "cloud-infrastructure"
       ],
       "definition": "Places outside data centres and cloud regions where workloads run close to users, devices or sites.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:8.1.1",
       "term": "Edge"
     },
@@ -1622,6 +1853,7 @@
         "cloud-infrastructure"
       ],
       "definition": "A kind of edge place, from devices to site servers to regional hubs.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:8.1.2",
       "term": "Edge tier"
     },
@@ -1631,6 +1863,7 @@
         "security"
       ],
       "definition": "Central configuration, updating and securing of user devices across their lifecycle.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:8.4.2",
       "term": "Endpoint management"
     },
@@ -1661,6 +1894,7 @@
         "cloud-infrastructure"
       ],
       "definition": "The conditions under which the enterprise would leave a provider, and the general approach for doing so.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:18.3.1",
       "term": "Exit strategy"
     },
@@ -1669,6 +1903,7 @@
         "cloud-infrastructure"
       ],
       "definition": "Paid support beyond the standard end date, offered by the vendor or a third party.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:20.5.3",
       "term": "Extended support"
     },
@@ -1681,6 +1916,7 @@
         "SEC": "Trust between identity providers and applications so that users authenticate once and present assertions or tokens elsewhere."
       },
       "definition": "Signing in to a service with the enterprise identity, without separate user accounts in that service.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:16.3.1",
       "term": "Federation"
     },
@@ -1694,6 +1930,7 @@
         "SA": "The practice that links cloud consumption to accountable teams and business value through cost allocation, optimization and forecasting."
       },
       "definition": "The practice of making technology cost visible, assigning it and steering it together with those who cause it.",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:4.5",
       "term": "FinOps"
     },
@@ -1707,6 +1944,7 @@
       },
       "definition": "General Data Protection Regulation",
       "full_name": "General Data Protection Regulation",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:11.3",
       "term": "GDPR"
     },
@@ -1742,6 +1980,7 @@
         "cloud-infrastructure"
       ],
       "definition": "A public provider's services run on hardware in the enterprise's site and managed from the provider's cloud.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:5.2.3",
       "term": "Hybrid stack"
     },
@@ -1750,6 +1989,7 @@
         "cloud-infrastructure"
       ],
       "definition": "Infrastructure that combines compute and storage in each node, with software that pools storage across nodes.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:7.3.3",
       "term": "Hyperconverged infrastructure"
     },
@@ -1758,6 +1998,7 @@
         "cloud-infrastructure"
       ],
       "definition": "A cloud provider with a very broad catalogue of services, many regions worldwide and capacity at very large scale.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:3.1.1",
       "term": "Hyperscaler"
     },
@@ -1768,8 +2009,9 @@
       "book_definitions": {
         "DIR": "The software layer that runs virtual machines; its compromise exposes every machine on the host."
       },
-      "definition": "Software that runs virtual machines on physical servers and shares the hardware among them.",
-      "source": "book:ECS:7.1.4",
+      "definition": "Software that creates and runs virtual machines by sharing physical CPU, memory and devices among them.",
+      "reviewed": "2027-01-02",
+      "source": "book:INE:4.1.1",
       "term": "Hypervisor"
     },
     "immutable-copy": {
@@ -1778,6 +2020,7 @@
         "data"
       ],
       "definition": "A backup that cannot be changed or deleted for a retention period, even by administrators.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:19.3.2",
       "term": "Immutable copy"
     },
@@ -1791,6 +2034,7 @@
         "SEC": "The maximum tolerable disruption to an important business service, expressed as time or volume."
       },
       "definition": "The maximum disruption that an important business service can bear, set by the business.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:19.1.1",
       "term": "Impact tolerance"
     },
@@ -1800,6 +2044,7 @@
         "cloud-infrastructure"
       ],
       "definition": "Running a trained model to produce outputs for users or systems.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:22.1.3",
       "term": "Inference"
     },
@@ -1808,6 +2053,7 @@
         "cloud-infrastructure"
       ],
       "definition": "The record of sites, hosts, platforms, services, contracts and dependencies of the estate, each with an owner.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:2.1.6",
       "term": "Infrastructure inventory"
     },
@@ -1817,6 +2063,7 @@
         "governance-compliance"
       ],
       "definition": "A small set of outcome indicators across cost, resilience, security, agility, sustainability and modernization, reviewed quarterly.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:23.4.1",
       "term": "Infrastructure scorecard"
     },
@@ -1826,6 +2073,7 @@
         "architecture"
       ],
       "definition": "The enterprise's decisions on the places, providers, networks and services on which its applications run, with principles and a roadmap.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:1.1.1",
       "term": "Infrastructure strategy"
     },
@@ -1834,6 +2082,7 @@
         "networking"
       ],
       "definition": "Business broadband or fibre internet links used as the wide-area network, with encryption and overlay management.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:11.1.2",
       "term": "Internet transport"
     },
@@ -1842,6 +2091,7 @@
         "networking"
       ],
       "definition": "The tool and process that records address allocations, assigns addresses and tracks their use.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:13.1.3",
       "term": "IP address management"
     },
@@ -1851,6 +2101,7 @@
       ],
       "definition": "IP address management",
       "full_name": "IP address management",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:13.1.3",
       "term": "IPAM"
     },
@@ -1860,6 +2111,7 @@
         "cloud-infrastructure"
       ],
       "definition": "A separate domain, with its own identity and network, where clean copies are kept and services can be rebuilt after an attack.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:19.3.3",
       "term": "Isolated recovery environment"
     },
@@ -1874,6 +2126,7 @@
         "SEC": "The pre-configured cloud foundation of accounts, networks, identity, logging and guardrails into which workloads are deployed."
       },
       "definition": "A pre-configured cloud environment with the structure, identity, network, logging, security and policies that workloads need.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:16.1.1",
       "term": "Landing zone"
     },
@@ -1883,6 +2136,7 @@
         "architecture"
       ],
       "definition": "A system too large, old or specific for standard migration methods, such as a mainframe or a heavily customized enterprise package.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:9.3.1",
       "term": "Large legacy platform"
     },
@@ -1891,6 +2145,7 @@
         "governance-compliance"
       ],
       "definition": "The unit by which software is licensed, such as physical cores, virtual cores, sockets, hosts or users.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:4.4.1",
       "term": "Licence metric"
     },
@@ -1899,6 +2154,7 @@
         "cloud-infrastructure"
       ],
       "definition": "The status of a technology in the standards catalogue: emerging, preferred, allowed, contained or retired.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:20.1.2",
       "term": "Lifecycle state"
     },
@@ -1907,6 +2163,7 @@
         "networking"
       ],
       "definition": "Sending internet-bound traffic directly from a site rather than through a central data centre.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:11.3.1",
       "term": "Local internet breakout"
     },
@@ -1915,6 +2172,7 @@
         "networking"
       ],
       "definition": "A contract under which a provider operates part or all of the enterprise's network to agreed service levels.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:14.2.1",
       "term": "Managed network service"
     },
@@ -1923,6 +2181,7 @@
         "cloud-infrastructure"
       ],
       "definition": "An organization that moves applications through standard steps, each run by specialized teams.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:9.4.1",
       "term": "Migration factory"
     },
@@ -1931,6 +2190,7 @@
         "cloud-infrastructure"
       ],
       "definition": "A group of applications that moves together in one period of a migration programme.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:9.2.2",
       "term": "Migration wave"
     },
@@ -1945,6 +2205,7 @@
         "SEC": "The smallest set of services, data and people the organization needs to keep operating after a severe attack."
       },
       "definition": "The smallest set of services and infrastructure the enterprise needs to keep trading after a destructive attack.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:19.3.4",
       "term": "Minimum viable company"
     },
@@ -1954,6 +2215,7 @@
       ],
       "definition": "Multiprotocol label switching",
       "full_name": "Multiprotocol label switching",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:11.1.1",
       "term": "MPLS"
     },
@@ -1962,6 +2224,7 @@
         "cloud-infrastructure"
       ],
       "definition": "The use of more than one cloud provider; in its active form, the same workload runs on several providers at once.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:3.3.4",
       "term": "Multi-cloud"
     },
@@ -1970,6 +2233,7 @@
         "networking"
       ],
       "definition": "A product that provides a common network overlay and management across several clouds.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:12.4.3",
       "term": "Multicloud network platform"
     },
@@ -1978,6 +2242,7 @@
         "networking"
       ],
       "definition": "Network equipment, software and operation delivered as a subscription, priced per site, user or port.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:14.2.2",
       "term": "Network as a service"
     },
@@ -1985,7 +2250,8 @@
       "areas": [
         "networking"
       ],
-      "definition": "A part of the enterprise network with its own design and owner: branch and store, campus, data centre, cloud, wide area and internet.",
+      "definition": "A part of the enterprise network with its own design and owner: branch and store, campus and office, data centre and colocation hubs, cloud, and internet and security edge.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:10.2.1",
       "term": "Network domain"
     },
@@ -1995,6 +2261,7 @@
         "cloud-infrastructure"
       ],
       "definition": "The standard network foundation of a cloud landing zone: transit hub, inspection, DNS, address plan and rules for workload networks.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:12.3.2",
       "term": "Network landing zone"
     },
@@ -2003,6 +2270,7 @@
         "networking"
       ],
       "definition": "A function the network offers its users, such as site connectivity, cloud connectivity, internet access or remote access.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:10.1.1",
       "term": "Network service"
     },
@@ -2011,6 +2279,7 @@
         "networking"
       ],
       "definition": "The authoritative record of the intended network: sites, devices, interfaces, addresses, circuits and their relationships.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:13.5.1",
       "term": "Network source of truth"
     },
@@ -2020,6 +2289,7 @@
         "cloud-infrastructure"
       ],
       "definition": "The ability of site applications to keep critical functions running without the wide-area network.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:11.5.3",
       "term": "Offline operation"
     },
@@ -2029,6 +2299,7 @@
         "cloud-infrastructure"
       ],
       "definition": "Control over who operates, supports and updates the services that hold the enterprise's data.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:17.1.2",
       "term": "Operational sovereignty"
     },
@@ -2037,6 +2308,7 @@
         "governance-compliance"
       ],
       "definition": "A measure of a result that matters to the business, as distinct from an activity indicator that measures work done.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:23.1.1",
       "term": "Outcome indicator"
     },
@@ -2045,6 +2317,7 @@
         "networking"
       ],
       "definition": "The property of a site's links not sharing the same failure points, such as a cable route, exchange or provider.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:11.1.4",
       "term": "Diversity"
     },
@@ -2057,6 +2330,7 @@
         "DG": "A placement policy is a set of rules that assigns data sets to tiers by their access pattern, recovery objectives, retention and classification."
       },
       "definition": "The rules that decide where each type of workload runs: defaults, tests, exceptions and records.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:5.5.1",
       "term": "Placement policy"
     },
@@ -2068,6 +2342,7 @@
         "EA": "A team that provides internal services that reduce the cognitive load of stream-aligned teams."
       },
       "definition": "A team that builds and runs shared foundations, such as landing zones, networks and identity integration, as products for other teams.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:15.1.3",
       "term": "Platform team"
     },
@@ -2083,6 +2358,7 @@
         "SSD": "Expressing rules as code that engines evaluate automatically, with tests and versioning."
       },
       "definition": "Guardrails written as versioned code, tested and deployed through pipelines.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:16.4.4",
       "term": "Policy as code"
     },
@@ -2091,6 +2367,7 @@
         "cloud-infrastructure"
       ],
       "definition": "The ratio of a data centre's total energy use to the energy used by its IT equipment.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:6.2.3",
       "term": "Power usage effectiveness"
     },
@@ -2100,6 +2377,7 @@
         "security"
       ],
       "definition": "A policy that blocks an action before a resource is created or changed.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:16.4.1",
       "term": "Preventive guardrail"
     },
@@ -2108,6 +2386,7 @@
         "cloud-infrastructure"
       ],
       "definition": "The cloud provider that runs most of an enterprise's workloads, chosen with documented exit plans for important services.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:3.3.2",
       "term": "Primary provider"
     },
@@ -2116,6 +2395,7 @@
         "networking"
       ],
       "definition": "A 4G or 5G network dedicated to one enterprise's site, with its own radio units, core functions and devices.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:14.4.1",
       "term": "Private cellular network"
     },
@@ -2124,6 +2404,7 @@
         "networking"
       ],
       "definition": "A wide-area link supplied by a carrier over its own network, with guaranteed performance.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:11.1.1",
       "term": "Private circuit"
     },
@@ -2132,6 +2413,7 @@
         "cloud-infrastructure"
       ],
       "definition": "Cloud-like self-service, automation and metering on infrastructure dedicated to one enterprise.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:3.2.4",
       "term": "Private cloud"
     },
@@ -2140,6 +2422,7 @@
         "networking"
       ],
       "definition": "Name resolution for workloads, devices and services inside the enterprise's networks.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:13.3.2",
       "term": "Private DNS"
     },
@@ -2149,6 +2432,7 @@
         "cloud-infrastructure"
       ],
       "definition": "A private address through which workloads reach a provider's platform service, such as a database, storage or AI model.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:12.3.4",
       "term": "Private endpoint"
     },
@@ -2158,6 +2442,7 @@
         "security"
       ],
       "definition": "Name resolution that blocks known malicious domains and logs queries for security monitoring.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:13.3.4",
       "term": "Protective DNS"
     },
@@ -2166,6 +2451,7 @@
         "governance-compliance"
       ],
       "definition": "A grade of an infrastructure provider by the importance of the business services it supports.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:18.2.1",
       "term": "Provider tier"
     },
@@ -2175,6 +2461,7 @@
         "ai"
       ],
       "definition": "A purchased, guaranteed rate of requests or tokens for a model service, beyond the default quota.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:22.4.3",
       "term": "Provisioned throughput"
     },
@@ -2184,6 +2471,7 @@
       ],
       "definition": "Power usage effectiveness",
       "full_name": "Power usage effectiveness",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:6.2.3",
       "term": "PUE"
     },
@@ -2192,6 +2480,7 @@
         "cloud-infrastructure"
       ],
       "definition": "The power drawn per rack, which determines cooling and power distribution design.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:6.4.3",
       "term": "Rack density"
     },
@@ -2200,6 +2489,7 @@
         "cloud-infrastructure"
       ],
       "definition": "A test that redeploys an important service in an alternative environment and checks that it works.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:18.5.3",
       "term": "Service rebuild test"
     },
@@ -2208,6 +2498,7 @@
         "cloud-infrastructure"
       ],
       "definition": "The regular comparison of the inventory with what discovery finds, with the differences resolved by owners.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:2.5.2",
       "term": "Reconciliation"
     },
@@ -2217,6 +2508,7 @@
         "architecture"
       ],
       "definition": "The standard design for a type of site or environment, reused for every instance of it.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:13.4.2",
       "term": "Reference design"
     },
@@ -2225,6 +2517,7 @@
         "cloud-infrastructure"
       ],
       "definition": "The expected life of a hardware type before it is replaced.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:20.3.2",
       "term": "Refresh cycle"
     },
@@ -2233,6 +2526,7 @@
         "governance-compliance"
       ],
       "definition": "The list of every provider contract with its tier, services, business services supported and key terms.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:18.2.5",
       "term": "Register of arrangements"
     },
@@ -2241,6 +2535,7 @@
         "cloud-infrastructure"
       ],
       "definition": "Moving an application to new infrastructure without changing it.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:9.1.3",
       "term": "Rehost"
     },
@@ -2249,6 +2544,7 @@
         "cloud-infrastructure"
       ],
       "definition": "Moving a workload from a public cloud to owned, colocated or dedicated infrastructure.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:5.4.1",
       "term": "Repatriation"
     },
@@ -2257,6 +2553,7 @@
         "cloud-infrastructure"
       ],
       "definition": "Moving an application while changing some parts to use cloud services, such as a managed database.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:9.1.4",
       "term": "Replatform"
     },
@@ -2265,6 +2562,7 @@
         "cloud-infrastructure"
       ],
       "definition": "A commitment to capacity or hourly spend on a cloud service for one or three years, in exchange for a discount.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:4.2.1",
       "term": "Reservation"
     },
@@ -2274,6 +2572,7 @@
         "ai"
       ],
       "definition": "Accelerator or compute capacity committed for a period, from weeks to years, to secure supply and a lower price.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:22.2.3",
       "term": "Reserved capacity"
     },
@@ -2282,6 +2581,7 @@
         "cloud-infrastructure"
       ],
       "definition": "A class of applications with shared recovery targets, required designs and tests.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:19.1.2",
       "term": "Resilience tier"
     },
@@ -2315,6 +2615,7 @@
         "SEC": "Secure access service edge: networking and security services delivered together from the cloud."
       },
       "definition": "Secure access service edge: wide-area connectivity and security services delivered together from the cloud; its security part is the security service edge.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:11.4.1",
       "term": "SASE"
     },
@@ -2323,6 +2624,7 @@
         "networking"
       ],
       "definition": "A software-defined overlay that builds encrypted tunnels over any transport and steers traffic by application policy from a central controller.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:11.2.1",
       "term": "SD-WAN"
     },
@@ -2332,6 +2634,7 @@
         "governance-compliance"
       ],
       "definition": "A separate cloud operated by a provider's European entity, with European staff and separate control systems.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:17.4.2",
       "term": "Sovereign partition"
     },
@@ -2341,6 +2644,7 @@
         "ai"
       ],
       "definition": "A provider focused on renting accelerators, often with newer hardware or lower prices than general clouds.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:22.3.1",
       "term": "Specialized GPU cloud"
     },
@@ -2349,6 +2653,7 @@
         "cloud-infrastructure"
       ],
       "definition": "A promise to spend a total amount with a provider over several years, in exchange for a discount on most services.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:4.2.2",
       "term": "Enterprise spend commitment"
     },
@@ -2357,6 +2662,7 @@
         "cloud-infrastructure"
       ],
       "definition": "Spare cloud capacity rented at a lower price that the provider can reclaim at short notice.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:22.2.2",
       "term": "Spot capacity"
     },
@@ -2369,6 +2675,7 @@
       },
       "definition": "Security service edge",
       "full_name": "Security service edge",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:11.4.1",
       "term": "SSE"
     },
@@ -2377,6 +2684,7 @@
         "cloud-infrastructure"
       ],
       "definition": "Applying a change to a few sites first and then to larger groups, with checks between stages.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:8.3.3",
       "term": "Staged rollout"
     },
@@ -2385,6 +2693,7 @@
         "cloud-infrastructure"
       ],
       "definition": "The defined set of hardware, software and configuration installed in every site of a kind.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:8.3.1",
       "term": "Standard kit"
     },
@@ -2397,6 +2706,7 @@
         "EA": "The published list of technology and practice standards with their lifecycle status."
       },
       "definition": "The list of approved infrastructure technologies, each with its lifecycle state, owner and dates.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:20.1.1",
       "term": "Infrastructure standards catalogue"
     },
@@ -2406,6 +2716,7 @@
         "cloud-infrastructure"
       ],
       "definition": "An exit forced by events, such as a provider failure or a sanction, carried out under time pressure.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:18.3.3",
       "term": "Stressed exit"
     },
@@ -2415,6 +2726,7 @@
         "governance-compliance"
       ],
       "definition": "Moving workloads and data from one provider of data processing services to another, or to the enterprise's own infrastructure.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:4.3.4",
       "term": "Switching"
     },
@@ -2424,6 +2736,7 @@
         "cloud-infrastructure"
       ],
       "definition": "The ability to replace a technology or provider within an acceptable time and cost.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:17.1.4",
       "term": "Technological sovereignty"
     },
@@ -2432,6 +2745,7 @@
         "cloud-infrastructure"
       ],
       "definition": "The total emissions of the devices, facilities, networks and cloud services the enterprise uses.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:21.1.2",
       "term": "Technology footprint"
     },
@@ -2441,6 +2755,7 @@
         "governance-compliance"
       ],
       "definition": "The tracking of invoices, inventories and usage of all telecom services.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:14.1.5",
       "term": "Telecom expense management"
     },
@@ -2450,6 +2765,7 @@
         "cloud-infrastructure"
       ],
       "definition": "A central routing service in a cloud region that connects workload networks, shared services and external links.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:12.3.1",
       "term": "Transit hub"
     },
@@ -2461,6 +2777,7 @@
         "EA": "A stable, valuable intermediate state between baseline and target architectures."
       },
       "definition": "A stable state on the way to a target that brings benefit by itself.",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:23.2.3",
       "term": "Transition architecture"
     },
@@ -2470,6 +2787,7 @@
         "governance-compliance"
       ],
       "definition": "Cost divided by a business measure, such as an order, a store or an employee.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:23.2.2",
       "term": "Unit cost"
     },
@@ -2479,6 +2797,7 @@
       ],
       "definition": "Virtual desktop infrastructure",
       "full_name": "Virtual desktop infrastructure",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:8.4.3",
       "term": "VDI"
     },
@@ -2487,6 +2806,7 @@
         "cloud-infrastructure"
       ],
       "definition": "A user's desktop run in a data centre or cloud and streamed to any device.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:8.4.3",
       "term": "Virtual desktop"
     },
@@ -2502,6 +2822,7 @@
         "SSD": "An identity bound to a running workload, used to call APIs and cloud services without stored keys."
       },
       "definition": "An identity given to an application or automation so that it can authenticate to services without stored secrets.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:16.3.4",
       "term": "Workload identity"
     },
@@ -2511,6 +2832,7 @@
         "architecture"
       ],
       "definition": "The decision on where a workload runs, from its data and legal constraints, latency and autonomy, cost, resilience and skills.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:5.1.6",
       "term": "Workload placement"
     },
@@ -2520,6 +2842,7 @@
         "networking"
       ],
       "definition": "Automatic configuration of a new or replacement device when it is plugged in, without skilled staff on site.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:8.3.4",
       "term": "Zero-touch provisioning"
     },
@@ -2529,6 +2852,7 @@
         "security"
       ],
       "definition": "Access granted to specific applications, not to networks, after the user's identity and device are verified.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:11.4.3",
       "term": "Zero trust network access"
     },
@@ -2541,6 +2865,7 @@
       },
       "definition": "Zero trust network access",
       "full_name": "Zero trust network access",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:11.4.3",
       "term": "ZTNA"
     }

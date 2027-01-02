@@ -1,0 +1,8 @@
+type: steps
+title: Kinds of exit test from paper to full move
+alt: Tabletop tests of a scenario, data restore tests in an alternative environment measured against targets, service rebuild tests from code with smoke tests, and the rare full production move; the retailer's first restore of order data took 31 hours against 24.
+items:
+  - {label: Tabletop, text: "a provider service ending in 90 days"}
+  - {label: Data restore, text: "yearly; first test 31 h against a 24 h target"}
+  - {label: Service rebuild, text: "from code, smoke tests, torn down", highlight: true}
+  - {label: Full production move, text: rare}

@@ -31,8 +31,9 @@ are timed with the network roadmap.
 ## 14.1 Carriers and Telecom Contracts {#sec-carriers-telecom-contracts}
 
 Carriers supply the links that connect sites and hubs. This section covers how to buy from them.
+Figure 14.1 compares the carrier sourcing models for many sites.
 
-![Figure 14.1 — Carrier sourcing models for many sites](../../assets/diagrams/rendered/ch14-carriers.png){#fig-14-1 width="52%"}
+![Figure 14.1 — Carrier sourcing models for many sites](../../assets/diagrams/rendered/ch14-carriers.png){#fig-14-1 width="100%"}
 
 ### 14.1.1 What Carriers Supply
 
@@ -127,9 +128,9 @@ Decide how to source store links across nine countries.
 ## 14.2 Managed Network Services and Network as a Service {#sec-managed-network-naas}
 
 Many enterprises buy network operation as a service. This section covers the models and what to
-keep.
+keep. Figure 14.2 shows who is responsible for what in each sourcing model.
 
-![Figure 14.2 — Responsibility split in network sourcing models](../../assets/diagrams/rendered/ch14-naas.png){#fig-14-2 width="30%"}
+![Figure 14.2 — Responsibility split in network sourcing models](../../assets/diagrams/rendered/ch14-naas.png){#fig-14-2 width="100%"}
 
 ### 14.2.1 Managed Network Services
 
@@ -203,12 +204,12 @@ with the cloud platform. Security edge: with the security function.
 **Why it is needed.** One model for all domains rarely fits. Choosing per domain keeps control where
 change is frequent and buys capacity where scale dominates.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
-| Cloud-managed network platforms offered as a service | [Cisco Meraki]{product=cisco-meraki}, [HPE Aruba Networking Central]{product=hpe-aruba-central}, [Juniper Mist]{product=juniper-mist} | Device range, AI-assisted operations, subscription terms |
+| Cloud-managed network platforms offered as a service | [Cisco Meraki]{product=cisco-meraki}, [HPE Aruba Central]{product=hpe-aruba-central}, [HPE Mist]{product=juniper-mist} | Device range, AI-assisted operations, subscription terms |
 | Open-source network operating systems | [SONiC]{product=sonic} | Disaggregated switching on standard hardware; mostly data centre and large campus use |
+
+: Market examples of cloud-managed and open-source network platforms (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -236,8 +237,9 @@ Decide the sourcing model for store networks.
 ## 14.3 Wi-Fi in Stores, Warehouses and Offices {#sec-wifi-sites}
 
 Wireless is the main access network in most sites. This section covers its design and lifecycle.
+Figure 14.3 shows the Wi-Fi design derived from devices and coverage needs.
 
-![Figure 14.3 — Designing Wi-Fi from devices and coverage needs](../../assets/diagrams/rendered/ch14-wifi.png){#fig-14-3 width="53%"}
+![Figure 14.3 — Designing Wi-Fi from devices and coverage needs](../../assets/diagrams/rendered/ch14-wifi.png){#fig-14-3 width="100%"}
 
 ### 14.3.1 Wi-Fi Needs by Site Type
 
@@ -332,9 +334,9 @@ Decide when to refresh store Wi-Fi.
 ## 14.4 Private Cellular Networks {#sec-private-cellular}
 
 Private 4G and 5G networks offer an alternative to Wi-Fi for some sites. This section covers when
-they fit.
+they fit. Figure 14.4 shows the components of a private cellular network.
 
-![Figure 14.4 — Private cellular network components](../../assets/diagrams/rendered/ch14-p5g.png){#fig-14-4 width="47%"}
+![Figure 14.4 — Private cellular network components](../../assets/diagrams/rendered/ch14-p5g.png){#fig-14-4 width="100%"}
 
 ### 14.4.1 What Private Cellular Offers
 
@@ -404,12 +406,12 @@ to Wi-Fi.
 **Why it is needed.** A private network outside enterprise controls becomes a shadow network.
 Integrating it keeps security and operations consistent.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Private cellular platforms | [Celona]{product=celona}, [Ericsson Private 5G]{product=ericsson-private-5g}, [Nokia Digital Automation Cloud]{product=nokia-dac} | Indoor focus versus industrial campuses, core hosting, partner channels |
 | Open-source cellular cores | [free5GC]{product=free5gc}, [Open5GS]{product=open5gs} | Self-built cores; needs specialist skills |
+
+: Market examples of private cellular platforms and cores (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -436,8 +438,9 @@ Decide the wireless technology for a large warehouse with robots.
 ## 14.5 Measuring Network Suppliers {#sec-measuring-network-suppliers}
 
 Network suppliers deliver most of the network's quality. This section covers how to measure them.
+Figure 14.5 orders the supplier measures from delivery to experience.
 
-![Figure 14.5 — Supplier measures from delivery to experience](../../assets/diagrams/rendered/ch14-msup.png){#fig-14-5 width="85%"}
+![Figure 14.5 — Supplier measures from delivery to experience](../../assets/diagrams/rendered/ch14-msup.png){#fig-14-5 width="100%"}
 
 ### 14.5.1 Delivery Measures
 
@@ -539,12 +542,14 @@ country, cellular backup across all countries, and the managed SD-WAN service.
 | Cellular backup | 3 operators, 1 aggregator of SIMs | SIM aggregator with two networks per SIM | Coverage across countries; network fallback |
 | Managed SD-WAN | 3 providers | Incumbent managed service provider, co-managed | Knowledge of stores; retained policy |
 
+: The retailer's network tender
+
 **Decisions.** Contracts set co-terminus dates for all sites and cancellation rights. These covered
 closed stores and repeated breaches of the repair time. Contracts also set a time to repair of
 eight hours for store links, and exit assistance. The retailer kept its source of
-truth, address plan and SD-WAN policy.
+truth, address plan and SD-WAN policy. Figure 14.6 follows the three lots and the lead-time problem in two countries.
 
-![Figure 14.6 — Choosing carriers: three lots, and the lead time problem found in two countries. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch14-carriers6.png){#fig-14-6 width="45%"}
+![Figure 14.6 — Choosing carriers: three lots, and the lead time problem found in two countries. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch14-carriers6.png){#fig-14-6 width="100%"}
 
 **Failure scenario.** In two countries, fibre lead times for 31 stores exceeded 90 days, which would
 have missed the old contract's end. The cellular SIMs, chosen as backup, ran as primary links in
@@ -590,8 +595,8 @@ cancelled. The three weakest local providers were replaced in year 3 using the c
 
 ## 14.8 Further Reading
 
-- *Security Architecture Handbook*, Chapter 18 (OT, Stores and IoT) ({SEC:18}): wireless and device
+- *Security Architecture Handbook*, {SEC:18} (OT, Stores and IoT): wireless and device
   security in stores and warehouses.
-- *Security Architecture Handbook*, Chapter 19 (Third-Party and Ecosystem Security) ({SEC:19}):
+- *Security Architecture Handbook*, {SEC:19} (Third-Party and Ecosystem Security):
   assessing suppliers.
 - [NIST SP 800-215]{source=nist-sp-800-215}, *Guide to a Secure Enterprise Network Landscape*.

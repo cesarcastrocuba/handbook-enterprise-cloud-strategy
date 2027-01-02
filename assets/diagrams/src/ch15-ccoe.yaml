@@ -1,0 +1,7 @@
+type: steps
+title: The cloud centre of excellence from doing to enabling
+alt: In the early stage the centre builds accounts, networks and first workloads; in the growth stage it provides self-service landing zones and patterns; in the mature stage platform teams run foundations, product teams run workloads and a small governance group sets standards.
+items:
+  - {label: Early stage, text: "the centre builds accounts, networks, first workloads"}
+  - {label: Growth stage, text: "self-service landing zones and patterns", highlight: true}
+  - {label: Mature stage, text: "platform teams run foundations, product teams run workloads, a small governance group"}

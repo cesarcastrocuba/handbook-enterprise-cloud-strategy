@@ -32,9 +32,9 @@ automation.
 ## 13.1 IP Address Planning and Management {#sec-ip-address-planning}
 
 Every device and workload needs an address. This section covers how to plan and manage address space
-across the enterprise.
+across the enterprise. Figure 13.1 shows the address blocks split by region, environment and site.
 
-![Figure 13.1 — A hierarchical address plan: blocks by region, then environment, then site or network](../../assets/diagrams/rendered/ch13-ipam.png){#fig-13-1 width="41%"}
+![Figure 13.1 — A hierarchical address plan: blocks by region, then environment, then site or network](../../assets/diagrams/rendered/ch13-ipam.png){#fig-13-1 width="100%"}
 
 ### 13.1.1 Private Address Space
 
@@ -78,13 +78,13 @@ or automation, never by hand in spreadsheets. Integration with cloud providers' 
 Discovery to find addresses in use but not recorded. Reports of use and remaining space. The table
 lists kinds of tools.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | DNS, DHCP and IP address management suites | [BlueCat]{product=bluecat}, [EfficientIP]{product=efficientip}, [Infoblox]{product=infoblox} | Integrated DNS and DHCP, cloud discovery, security features |
 | Cloud provider address management | [Amazon VPC IP Address Manager]{product=amazon-vpc-ipam}, [Azure Virtual Network Manager]{product=azure-virtual-network-manager} | Allocation within one provider's networks |
 | Open-source source of truth and IPAM | [NetBox]{product=netbox}, [phpIPAM]{product=phpipam} | Self-hosted; NetBox also models devices, circuits and sites |
+
+: Market examples of DNS, DHCP and IP address management tools (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -143,9 +143,9 @@ Decide how cloud networks receive address ranges.
 ## 13.2 IPv6 Adoption {#sec-ipv6-adoption}
 
 IPv6 removes the scarcity of IPv4, but adoption in enterprises is slow. This section covers when and
-how to adopt it.
+how to adopt it. Figure 13.2 shows IPv6 adopted from the outside in.
 
-![Figure 13.2 — IPv6 adoption from the outside in](../../assets/diagrams/rendered/ch13-v6.png){#fig-13-2 width="26%"}
+![Figure 13.2 — IPv6 adoption from the outside in](../../assets/diagrams/rendered/ch13-v6.png){#fig-13-2 width="100%"}
 
 ### 13.2.1 Why IPv6
 
@@ -241,9 +241,9 @@ Decide the IPv6 approach for the next three years.
 ## 13.3 Enterprise DNS {#sec-enterprise-dns}
 
 DNS translates names into addresses for every connection. This section covers an enterprise design
-that works across places.
+that works across places. Figure 13.3 shows public and private DNS and the forwarding between places.
 
-![Figure 13.3 — Enterprise DNS: public, private and forwarding between places](../../assets/diagrams/rendered/ch13-dns.png){#fig-13-3 width="48%"}
+![Figure 13.3 — Enterprise DNS: public, private and forwarding between places](../../assets/diagrams/rendered/ch13-dns.png){#fig-13-3 width="100%"}
 
 ### 13.3.1 Public DNS and Domains
 
@@ -254,8 +254,7 @@ partners can find its services.
 
 **What it includes.** Authoritative DNS hosted by resilient providers. Domain registrations with
 registrars under enterprise control. Security extensions to sign zones. Monitoring of records and
-expiry. Consolidation of domains and registrars. The *Security Architecture Handbook*, Section 11.4
-({SEC:11}), covers DNS and domain security.
+expiry. Consolidation of domains and registrars. The *Security Architecture Handbook*, {SEC:11.4}, covers DNS and domain security.
 
 **Why it is needed.** A lapsed domain or hijacked DNS record can take a web shop offline or redirect
 customers. Consolidated, monitored domains reduce the risk.
@@ -337,9 +336,9 @@ Decide where private DNS resolution is hosted.
 
 ## 13.4 Network Standards and Reference Designs {#sec-network-standards-reference}
 
-Standards and reference designs make the network repeatable. This section describes them.
+Standards and reference designs make the network repeatable. This section describes them. Figure 13.4 builds each site type's design from standard components.
 
-![Figure 13.4 — Reference designs per site type, built from standard components](../../assets/diagrams/rendered/ch13-ref.png){#fig-13-4 width="28%"}
+![Figure 13.4 — Reference designs per site type, built from standard components](../../assets/diagrams/rendered/ch13-ref.png){#fig-13-4 width="100%"}
 
 ### 13.4.1 Standard Components
 
@@ -376,7 +375,7 @@ include.
 
 **What it includes.** The enterprise's zones, such as payment, store devices, staff, guest,
 management and building systems. Rules between zones. Mapping of zones to segments in each design.
-The *Security Architecture Handbook*, Section 11.1 ({SEC:11}), sets the zones; this standard maps
+The *Security Architecture Handbook*, {SEC:11.1}, sets the zones; this standard maps
 them to network designs.
 
 **Why it is needed.** Segmentation is only as good as its most inconsistent site. Standards make the
@@ -429,9 +428,9 @@ Decide how strictly sites must follow the reference design.
 ## 13.5 Source of Truth for the Network {#sec-network-source-of-truth}
 
 Automation needs a record of how the network should be. This section describes the network source of
-truth.
+truth. Figure 13.5 shows the source of truth driving automation and checked against reality.
 
-![Figure 13.5 — The source of truth drives automation and is checked against reality](../../assets/diagrams/rendered/ch13-sot.png){#fig-13-5 width="35%"}
+![Figure 13.5 — The source of truth drives automation and is checked against reality](../../assets/diagrams/rendered/ch13-sot.png){#fig-13-5 width="100%"}
 
 ### 13.5.1 What a Source of Truth Holds
 
@@ -540,11 +539,13 @@ automatically through the landing zone.
 | Allocation | Spreadsheets and defaults | IP address management tool, automated through landing zone |
 | Kubernetes clusters | Large IPv4 networks per cluster | IPv6 inside clusters from year 2 |
 
+: The retailer's addressing before and after the new plan
+
 **Decisions.** The acquired stores were readdressed during their WAN move, so each store changed
 only once. Cloud accounts with simple workloads were rebuilt from code in new ranges; four with
-complex databases were readdressed in place.
+complex databases were readdressed in place. Figure 13.6 follows the new address plan and the readdressing done with the WAN and cloud moves.
 
-![Figure 13.6 — Untangling addresses: one plan, readdressing with the WAN move and the cloud rebuild. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch13-addr.png){#fig-13-6 width="60%"}
+![Figure 13.6 — Untangling addresses: one plan, readdressing with the WAN move and the cloud rebuild. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch13-addr.png){#fig-13-6 width="100%"}
 
 **Failure scenario.** In the first readdressed store, payment terminals stopped working: their
 configuration held the old address of the store payment gateway, not a name. The store fell back to
@@ -591,5 +592,5 @@ process were kept for future acquisitions.
 
 - [RFC 1918]{source=rfc-1918}, *Address Allocation for Private Internets*.
 - [RFC 8200]{source=rfc-8200}, *Internet Protocol, Version 6 (IPv6) Specification*.
-- *Security Architecture Handbook*, Chapter 11 (Network Security Architecture) ({SEC:11}), Sections
+- *Security Architecture Handbook*, {SEC:11} (Network Security Architecture), Sections
   11.1 on segmentation and 11.4 on DNS and domains.

@@ -1,3 +1,3 @@
-digraph G { rankdir=LR;
+digraph G {
  rankdir=TB; s [label="Store"]; d [label="Data centre:\nfirewall and proxy"]; c [class="focal", label="Cloud security\nservice: inspection"]; i [label="Internet, SaaS\nand cloud"]; s -> d [style=dashed, label="before"]; d -> i [style=dashed]; s -> c [label="after"]; c -> i;
 }

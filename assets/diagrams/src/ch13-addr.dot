@@ -1,3 +1,3 @@
-digraph G { rankdir=LR;
+digraph G {
  rankdir=TB; p [class="focal", label="Address plan\nin IPAM"]; s [label="40 stores readdressed\nwith WAN move"]; c [label="19 cloud accounts\nrebuilt or readdressed"]; t [label="Payment terminals\nhard-coded addresses"]; x [label="Fix: names via DNS,\nterminal update"]; p -> s; p -> c; s -> t [style=dashed]; t -> x [style=dashed];
 }

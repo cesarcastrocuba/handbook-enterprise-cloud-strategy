@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- rankdir=TB; d [label="Demand forecast"]; p [label="Power and\ncooling available"]; l [label="Data location\nand latency"]; s [class="focal", label="Site: cloud region,\nspecialized colocation,\nedge"]; d -> s; p -> s; l -> s;
+digraph G {
+ rankdir=LR;
+ d [class="titled", label="Demand forecast\nper workload and channel"];
+ p [class="titled", label="Power and cooling\ntens to over 100 kW per rack;\nliquid cooling"];
+ l [class="titled", label="Data location\nallowed processing,\nlatency"];
+ s [class="focal titled", label="Site\ncloud region, specialized\ncolocation or edge"];
+ d -> s; p -> s; l -> s;
 }

@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- rankdir=TB; t [label="Three-tier:\nservers, SAN,\nnetwork separate"]; c [label="Converged:\npre-validated\nstack"]; h [class="focal", label="Hyperconverged:\ncompute and storage\nin each node"]; d [label="Disaggregated:\nscale compute and\nstorage apart"]; t -> c; c -> h; h -> d [style=dotted];
+digraph G {
+ rankdir=TB;
+ t [class="titled", label="Three-tier\nservers, storage arrays and\nswitches integrated by the enterprise"];
+ c [class="titled", label="Converged\npre-validated servers, storage\nand network, supported as one"];
+ h [class="focal titled", label="Hyperconverged\ncompute and storage in each node,\nsoftware pools storage"];
+ d [class="titled", label="Disaggregated\nscale compute and\nstorage apart"];
+ t -> c; c -> h; h -> d [style=dotted];
 }

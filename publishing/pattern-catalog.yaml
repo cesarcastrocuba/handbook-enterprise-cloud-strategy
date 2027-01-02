@@ -1,0 +1,145 @@
+# Patterns of Appendix E (HF-DEC-008). `section` lists where each pattern is discussed;
+# handbookforge checks that one of them names it (`match` overrides the name to look for).
+Strategy and Sourcing Patterns:
+- name: Strategy on four pages
+  problem: Long strategies that nobody reads
+  solution: Objectives, principles, defaults and roadmap on four pages, appendices for detail
+  section: '1.6'
+- name: Reconciled inventory
+  problem: Inventories that drift from reality
+  solution: Several sources reconciled weekly, owners confirmed, flows observed
+  section: '2.1'
+  match: reconciled
+- name: Competitive renewal
+  problem: Terms that drift with an incumbent
+  solution: A real selection, incumbent included, with exit criteria weighted
+  section: '3.5'
+  match: Competitive selection with the incumbent
+- name: Flexible commitment
+  problem: Commitments lost when plans slip
+  solution: Commit 70–80 % of forecast, with carry-over and shifting clauses
+  section: '4.2'
+  match: Commit 70-80 % of the forecast
+- name: Exit terms at signature
+  problem: Exit negotiated when it is too late
+  solution: Assistance, notice of service retirement and data return in the contract
+  section: 4.3, 18.2
+  match: exit assistance
+Hosting and Placement Patterns:
+- name: Placement policy with tests
+  problem: Placement by fashion or by project
+  solution: Defaults per workload type and four tests, exceptions recorded
+  section: '5.5'
+  match: four tests
+- name: Autonomy per function
+  problem: Edge needs judged for a whole application
+  solution: Test each function for the time a site must work alone
+  section: '5.2'
+  match: autonomy test
+- name: Shared services first
+  problem: Exits blocked by forgotten shared services
+  solution: Inventory directory, backup, monitoring and time in the first month
+  section: '6.3'
+  match: shared services
+- name: Short renewal to buy time
+  problem: Licence shocks with long minimum terms
+  solution: Renew briefly for what must stay; move the rest
+  section: '7.1'
+  match: Renew short and shrink
+- name: Standard site kit
+  problem: Many models and visits at the edge
+  solution: One kit, central updates in rings, next-day replacement
+  section: '8.7'
+  match: Standard kits
+- name: Dependency groups
+  problem: Migrations that break hidden links
+  solution: Move applications in groups formed from observed flows
+  section: 9.2, 9.6
+Network Patterns:
+- name: Network as services
+  problem: Networks managed as boxes and circuits
+  solution: A catalogue of network services with levels and owners
+  section: '10.1'
+  match: Service catalogue with service levels
+- name: Internet transport with cellular backup
+  problem: Expensive private circuits without backup
+  solution: Fibre or broadband plus cellular, SD-WAN and tested failover
+  section: '11.1'
+  match: Fibre or broadband plus cellular backup
+- name: Colocation hubs
+  problem: Hubs inside a data centre that will close
+  solution: Network hubs in colocation near provider and exchange locations
+  section: 12.2, 12.6
+- name: One address plan
+  problem: Overlaps after acquisitions and default ranges
+  solution: Enterprise blocks per site, account and region, recorded in a source of truth
+  section: '13.6'
+- name: Names instead of addresses
+  problem: Devices tied to addresses that change
+  solution: Configuration by DNS name, pushed before readdressing
+  section: '13.3'
+  match: Private DNS
+- name: Lots by access type
+  problem: One carrier per country with mixed quality
+  solution: Tender fixed, cellular and managed services separately, co-terminus dates
+  section: '14.1'
+  match: co-terminus dates
+Governance, Sovereignty and Risk Patterns:
+- name: Platform teams with decision rights
+  problem: A central cloud team as bottleneck
+  solution: Platform teams, a governance group and a decision rights table
+  section: '15.7'
+  match: platform teams and product teams
+- name: Account vending
+  problem: Weeks to obtain an account
+  solution: Accounts created from code in an hour, with guardrails inherited
+  section: 16.1, 16.5
+- name: Staged policy release
+  problem: Policies that break workloads at once
+  solution: Sandbox, non-production, production; detect before prevent
+  section: '16.4'
+  match: detective
+- name: Sovereignty by level
+  problem: Labels that promise more than they deliver
+  solution: Levels per workload with controls and accepted risk
+  section: '17.5'
+  match: Choosing Levels and Controls
+- name: External keys for the most sensitive
+  problem: Keys operated by the provider
+  solution: Keys held by the enterprise, called by the provider's services
+  section: '17.1'
+  match: customer-held
+- name: Tested exit
+  problem: Exit plans on paper
+  solution: Daily exports, a standing minimal environment and a yearly rebuild test
+  section: '18.7'
+- name: Tiered resilience
+  problem: Same recovery effort for everything
+  solution: Tiers 0–3 with tolerances, designs and tests
+  section: '19.1'
+  match: Tier 0
+Standards, Value and Evolution Patterns:
+- name: Few base images, rebuilt weekly
+  problem: Many images patched by hand
+  solution: Four server images, rebuilt weekly, redeploy within 14 days
+  section: '20.6'
+  match: four server images
+- name: Emissions per order
+  problem: Totals that hide efficiency
+  solution: Emissions per business unit with levers and targets
+  section: 21.1, 21.6
+- name: Channel per AI workload
+  problem: One way of buying for all AI
+  solution: Services, spot, reserved or owned capacity by workload
+  section: '22.2'
+  match: Choosing the Channel
+- name: Quota plan before launch
+  problem: Launches stopped by provider limits
+  solution: Quotas sized for peak and raised weeks ahead
+  section: '22.4'
+  match: Quotas and Throughput
+- name: Unit cost headline
+  problem: Boards alarmed by growing totals
+  solution: Cost per order or store as the headline, with volume beside it
+  section: '23.2'
+  match: Cost per order was the headline

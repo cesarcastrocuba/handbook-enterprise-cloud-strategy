@@ -1,3 +1,11 @@
-digraph G { rankdir=LR;
- rankdir=TB; c [class="focal", label="Contract: supplier,\nterm, value,\nexit terms"]; a [label="Assets and\nservices covered"]; d [label="Key dates:\nrenewal, notice,\nend"]; r [label="Roadmap\nmilestones"]; c -> a; c -> d; d -> r;
+digraph G {
+ rankdir=TB;
+ subgraph cluster_r { label="Contract register";
+  c [class="focal titled", label="Contract\nsupplier, scope, value,\ndates, exit terms"];
+  l [class="titled", label="Licences\nmetric: per core,\nhost or user"];
+  k [class="titled", label="Cloud commitments\nspend, reserved capacity,\nsavings plans"]; }
+ a [label="Assets and\nservices covered"];
+ d [class="titled", label="Key dates\nrenewal, notice, end"];
+ r [label="Roadmap\nmilestones"];
+ c -> a [label=" pays for"]; l -> a; c -> d; k -> d; d -> r [label=" constrain"];
 }

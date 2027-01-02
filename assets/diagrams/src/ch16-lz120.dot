@@ -1,3 +1,3 @@
-digraph G { rankdir=LR;
+digraph G {
  rankdir=TB; a [label="42 accounts,\nmanual"]; p [class="focal", label="Landing zone as\nproduct, in code"]; v [label="Vending pipeline"]; u [label="Policy update breaks\nbatch in 14 accounts"]; x [label="Fix: staged rollout\nby group"]; n [label="120 accounts"]; a -> p; p -> v; v -> n; p -> u [style=dashed]; u -> x [style=dashed];
 }

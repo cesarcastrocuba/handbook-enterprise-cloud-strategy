@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; h [label="Hardware:\ncompute, storage,\nnetwork"]; v [label="Virtualization\nor containers"]; a [label="Automation and\nAPIs"]; s [class="focal", label="Self-service\ncatalogue and quotas"]; m [label="Metering and\ncharge-back"]; h -> v; v -> a; a -> s; s -> m;
+digraph G {
+ rankdir=TB;
+ h [class="titled", label="Dedicated hardware\ncompute, storage, network"];
+ v [class="titled", label="Virtualization\nor containers"];
+ a [class="titled", label="Automation and APIs"];
+ s [class="focal titled", label="Self-service catalogue\nand quotas, as in a public cloud"];
+ m [class="titled", label="Metering and charge-back"];
+ h -> v; v -> a; a -> s; s -> m;
 }

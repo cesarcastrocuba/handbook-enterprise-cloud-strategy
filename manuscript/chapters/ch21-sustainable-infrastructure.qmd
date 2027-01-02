@@ -31,9 +31,9 @@ business, tracked yearly and included in the enterprise's sustainability report.
 ## 21.1 Measuring Infrastructure Emissions {#sec-measuring-infrastructure-emissions}
 
 Emissions must be measured before they can be managed. This section describes what to measure and
-how.
+how. Figure 21.1 shows where emissions arise and which reporting scope each falls in.
 
-![Figure 21.1 — Where infrastructure emissions arise and in which reporting scope](../../assets/diagrams/rendered/ch21-scopes.png){#fig-21-1 width="88%"}
+![Figure 21.1 — Where infrastructure emissions arise and in which reporting scope](../../assets/diagrams/rendered/ch21-scopes.png){#fig-21-1 width="100%"}
 
 ### 21.1.1 Scopes and Methods
 
@@ -131,9 +131,9 @@ Decide the method for cloud emissions in the footprint.
 ## 21.2 Energy and Data Centre Efficiency {#sec-energy-data-centre-efficiency}
 
 Facilities and the equipment in them use energy. This section covers efficiency for those the
-enterprise controls.
+enterprise controls. Figure 21.2 shows the sources of energy savings in facilities and estates.
 
-![Figure 21.2 — Sources of energy savings in facilities and estates](../../assets/diagrams/rendered/ch21-eff.png){#fig-21-2 width="72%"}
+![Figure 21.2 — Sources of energy savings in facilities and estates](../../assets/diagrams/rendered/ch21-eff.png){#fig-21-2 width="100%"}
 
 ### 21.2.1 Removing Idle Capacity
 
@@ -155,7 +155,7 @@ measured as power usage effectiveness.
 
 **Purpose.** It shows overhead from cooling and power distribution.
 
-**What it includes.** Measurement under [ISO/IEC 30134-2]{source=iso-iec-30134-2}. Containment,
+**What it includes.** Measurement under [ISO/IEC 30134-2]{source=iso-iec-30134-2-2026}. Containment,
 warmer set points, free cooling. Efficient power equipment. Reporting under the [Energy Efficiency
 Directive]{source=eu-directive-2023-1791} for larger facilities (Chapter 6).
 
@@ -223,9 +223,9 @@ Decide the main lever to cut facility emissions.
 ## 21.3 Cloud Carbon and Provider Data {#sec-cloud-carbon-provider-data}
 
 Cloud emissions depend on providers' facilities and energy. This section covers how to use provider
-data.
+data. Figure 21.3 shows provider data, region choice and efficient use lowering cloud emissions.
 
-![Figure 21.3 — Cloud emissions: provider data, region choice and efficient use](../../assets/diagrams/rendered/ch21-cloudc.png){#fig-21-3 width="75%"}
+![Figure 21.3 — Cloud emissions: provider data, region choice and efficient use](../../assets/diagrams/rendered/ch21-cloudc.png){#fig-21-3 width="100%"}
 
 ### 21.3.1 Provider Emission Reports
 
@@ -238,12 +238,12 @@ a cloud provider.
 figures, depending on the provider. Methods published by each provider, and differing between them.
 Delays of one to three months. The table lists provider tools.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
-| Provider carbon reporting tools | [AWS Customer Carbon Footprint Tool]{product=aws-customer-carbon-footprint-tool}, [Google Cloud Carbon Footprint]{product=google-cloud-carbon-footprint}, [Microsoft Emissions Impact Dashboard]{product=microsoft-emissions-impact-dashboard} | Scopes covered, location or market method, granularity and delay |
+| Provider carbon reporting tools | [AWS Customer Carbon Footprint Tool]{product=aws-customer-carbon-footprint-tool}, [Google Cloud Carbon Footprint]{product=google-cloud-carbon-footprint}, [Azure carbon optimization]{product=azure-carbon-optimization} | Scopes covered, location or market method, granularity and delay |
 | Open-source estimators | [Cloud Carbon Footprint]{product=cloud-carbon-footprint}, [Kepler]{product=kepler} | Usage-based estimates across providers; Kepler measures Kubernetes workloads |
+
+: Market examples of carbon reporting tools and estimators (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -328,9 +328,9 @@ Decide whether to place flexible workloads by grid intensity.
 ## 21.4 Hardware Lifecycle and Circularity {#sec-hardware-lifecycle-circularity}
 
 Manufacturing is a large share of hardware emissions. This section covers keeping hardware longer
-and reusing it.
+and reusing it. Figure 21.4 orders the circular choices: longer life, reuse, refurbish, recycle.
 
-![Figure 21.4 — Circular hardware: longer life, reuse, refurbish, recycle](../../assets/diagrams/rendered/ch21-circ.png){#fig-21-4 width="88%"}
+![Figure 21.4 — Circular hardware: longer life, reuse, refurbish, recycle](../../assets/diagrams/rendered/ch21-circ.png){#fig-21-4 width="100%"}
 
 ### 21.4.1 Extending Device Life
 
@@ -421,9 +421,9 @@ Decide the laptop refresh cycle.
 ## 21.5 Reporting and Targets {#sec-reporting-targets}
 
 Infrastructure emissions feed the enterprise's sustainability report and targets. This section
-covers both.
+covers both. Figure 21.5 leads from measurement to targets and reporting.
 
-![Figure 21.5 — From measurement to targets and reporting](../../assets/diagrams/rendered/ch21-rep.png){#fig-21-5 width="88%"}
+![Figure 21.5 — From measurement to targets and reporting](../../assets/diagrams/rendered/ch21-rep.png){#fig-21-5 width="100%"}
 
 ### 21.5.1 Sustainability Reporting
 
@@ -435,8 +435,8 @@ including emissions, under applicable rules.
 **What it includes.** The [Corporate Sustainability Reporting
 Directive]{source=eu-directive-2022-2464} and European Sustainability Reporting Standards for
 in-scope companies. Climate disclosures with scope 1, 2 and 3 emissions. Limited assurance by
-auditors. The *Enterprise Architecture Handbook*, Chapter 23 (Sustainable and Responsible Enterprise
-Architecture) ({EA:23}), covers the reporting duties.
+auditors. The *Enterprise Architecture Handbook*, {EA:23} (Sustainable and Responsible Enterprise
+Architecture), covers the reporting duties.
 
 **Why it is needed.** Reported numbers are audited. Infrastructure data must be traceable to sources
 and methods.
@@ -531,10 +531,12 @@ third.
 | Cloud use | Rightsizing, idle environments off, batch in cleaner region | About -5 % |
 | Hardware from the exit | Resale and spares instead of disposal | Avoided emissions, reported separately |
 
-**Decisions.** Both location-based and market-based figures were reported. AI workloads were tracked
-separately, with their own efficiency measures.
+: Levers of the retailer's technology footprint target
 
-![Figure 21.6 — Halving emissions per order: levers and the AI growth that offset part of the gain. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch21-emis.png){#fig-21-6 width="96%"}
+**Decisions.** Both location-based and market-based figures were reported. AI workloads were tracked
+separately, with their own efficiency measures. Figure 21.6 shows the levers that cut emissions per order by about 45 % and the AI growth that offset part of the gain.
+
+![Figure 21.6 — Towards halving emissions per order: the levers, about 45 % lower by year 3, and the AI growth that offset part of the gain. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch21-emis.png){#fig-21-6 width="100%"}
 
 **Failure scenario.** In year 3, AI workloads grew faster than planned and added about 6 % to the
 technology footprint. Part of the growth came from a team using the largest available model for
@@ -579,9 +581,9 @@ fell by about 30 % after the data centre exit alone, in line with earlier estima
 
 ## 21.8 Further Reading
 
-- *Enterprise Architecture Handbook*, Chapter 23 (Sustainable and Responsible Enterprise
-  Architecture) ({EA:23}).
+- *Enterprise Architecture Handbook*, {EA:23} (Sustainable and Responsible Enterprise
+  Architecture).
 - [GHG Protocol Corporate Standard]{source=ghg-protocol-corporate-standard} and [Scope 2
   Guidance]{source=ghg-protocol-scope-2-guidance}.
 - [ISO/IEC 21031:2024]{source=iso-iec-21031}, *Software Carbon Intensity (SCI) Specification*.
-- [ISO/IEC 30134-2]{source=iso-iec-30134-2}, *Power Usage Effectiveness (PUE)*.
+- [ISO/IEC 30134-2]{source=iso-iec-30134-2-2026}, *Power Usage Effectiveness (PUE)*.

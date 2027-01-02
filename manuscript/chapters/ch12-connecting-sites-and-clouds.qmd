@@ -32,9 +32,9 @@ identity, not by joining the network.
 ## 12.1 Dedicated Interconnects {#sec-dedicated-interconnects}
 
 Dedicated interconnects link the enterprise's network privately to a cloud provider. This section
-covers what they are and how to use them.
+covers what they are and how to use them. Figure 12.1 shows the design that survives the loss of one provider location.
 
-![Figure 12.1 — A resilient interconnect design: two locations, two links each](../../assets/diagrams/rendered/ch12-inter.png){#fig-12-1 width="43%"}
+![Figure 12.1 — A resilient interconnect design: two locations, two links each](../../assets/diagrams/rendered/ch12-inter.png){#fig-12-1 width="100%"}
 
 ### 12.1.1 What Interconnects Provide
 
@@ -75,7 +75,7 @@ not encrypted by default.
 
 **Purpose.** It meets security policies that require encryption on all links.
 
-**What it includes.** Link-layer encryption on supported ports. Network-layer tunnels over the
+**What it includes.** Link-layer encryption (MACsec, IEEE 802.1AE) on supported dedicated ports. Network-layer tunnels over the
 interconnect. Application-layer encryption. Performance and cost of each option. Network-layer
 tunnels have a throughput ceiling per tunnel, often a few gigabits per second. Fast links need many
 tunnels with equal-cost routing, or link-layer encryption on dedicated ports. Policy from security
@@ -128,11 +128,11 @@ gateways in the cloud (Chapter 11).
 **Why it is needed.** Not all traffic justifies interconnects. Internet tunnels serve small volumes
 and backup paths at much lower cost.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Provider dedicated interconnects | [AWS Direct Connect]{product=aws-direct-connect}, [Azure ExpressRoute]{product=azure-expressroute}, [Google Cloud Interconnect]{product=google-cloud-interconnect}, [Oracle Cloud Infrastructure FastConnect]{product=oci-fastconnect} | Port sizes, locations, encryption options, transfer charges |
+
+: Market examples of dedicated cloud interconnects (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -159,9 +159,9 @@ Decide the interconnect design for important services.
 ## 12.2 Cloud Exchanges and Colocation Hubs {#sec-cloud-exchanges-hubs}
 
 Colocation facilities are where carriers, clouds and partners meet. This section covers hubs and
-cloud exchanges.
+cloud exchanges. Figure 12.2 shows carriers, clouds and partners meeting at one colocation hub.
 
-![Figure 12.2 — A colocation hub: one place where carriers, clouds and partners meet](../../assets/diagrams/rendered/ch12-hub.png){#fig-12-2 width="66%"}
+![Figure 12.2 — A colocation hub: one place where carriers, clouds and partners meet](../../assets/diagrams/rendered/ch12-hub.png){#fig-12-2 width="100%"}
 
 ### 12.2.1 Colocation Hubs
 
@@ -231,11 +231,11 @@ zones for partner traffic. Contracts with security requirements.
 **Why it is needed.** Partners often connect through legacy links into the data centre. Moving them
 to hubs is part of every exit, and often the slowest part, because partners must change too.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Cloud exchanges and NaaS interconnection | [Console Connect]{product=console-connect}, [Equinix Fabric]{product=equinix-fabric}, [Megaport]{product=megaport}, [PacketFabric]{product=packetfabric} | Metros covered, clouds and partners reachable, virtual routing, pricing model |
+
+: Market examples of cloud exchanges and network as a service (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -263,9 +263,9 @@ Decide how to connect to clouds and partners after the data centre closes.
 ## 12.3 Transit Hubs and Network Landing Zones {#sec-transit-network-landing-zones}
 
 Inside each cloud, a transit hub connects workload networks to each other and to the outside. This
-section describes it as part of the landing zone.
+section describes it as part of the landing zone. Figure 12.3 shows traffic passing from the transit hub through inspection to workload networks.
 
-![Figure 12.3 — A network landing zone: transit hub, inspection, shared services and workload networks](../../assets/diagrams/rendered/ch12-transit.png){#fig-12-3 width="62%"}
+![Figure 12.3 — A network landing zone: transit hub, inspection, shared services and workload networks](../../assets/diagrams/rendered/ch12-transit.png){#fig-12-3 width="100%"}
 
 ### 12.3.1 The Transit Hub
 
@@ -381,9 +381,9 @@ Decide where traffic between cloud workloads is inspected.
 ## 12.4 Multicloud Networking {#sec-multicloud-networking}
 
 When workloads run in more than one cloud, their networks must connect. This section covers the
-options.
+options. Figure 12.4 compares the options for connecting two clouds.
 
-![Figure 12.4 — Options for connecting two clouds](../../assets/diagrams/rendered/ch12-multi.png){#fig-12-4 width="78%"}
+![Figure 12.4 — Options for connecting two clouds](../../assets/diagrams/rendered/ch12-multi.png){#fig-12-4 width="100%"}
 
 ### 12.4.1 Through Hubs
 
@@ -452,12 +452,12 @@ connections.
 **Why it is needed.** Every cross-cloud path costs money and adds failure points. Placing workloads
 to minimize them is cheaper than building them.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Multicloud network platforms | [Alkira]{product=alkira}, [Aviatrix]{product=aviatrix} | Delivered as a service or as gateways in each cloud; policy and visibility depth |
 | Provider cross-cloud interconnects | [AWS Interconnect – multicloud]{product=aws-interconnect-multicloud}, [Google Cross-Cloud Interconnect]{product=google-cross-cloud-interconnect}, [Oracle Interconnect for Microsoft Azure]{product=oracle-interconnect-azure} | Provider pairs and metros covered |
+
+: Market examples of multicloud network platforms and cross-cloud interconnects (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -484,8 +484,9 @@ Decide how to connect a second cloud with modest traffic.
 ## 12.5 Remote Access for People and Partners {#sec-remote-access}
 
 People and partners need access to applications from anywhere. This section covers the options.
+Figure 12.5 shows VPN access retired in favour of access by identity per application.
 
-![Figure 12.5 — Remote access: from network VPN to application access by identity](../../assets/diagrams/rendered/ch12-access.png){#fig-12-5 width="46%"}
+![Figure 12.5 — Remote access: from network VPN to application access by identity](../../assets/diagrams/rendered/ch12-access.png){#fig-12-5 width="100%"}
 
 ### 12.5.1 Remote Access VPN
 
@@ -591,15 +592,17 @@ second colocation facility in another metro for resilience.
 | Cloud interconnects | One 1 Gbit/s link from the data centre | Two 10 Gbit/s links from each of two colocation hubs, two provider locations |
 | Second cloud | Internet tunnels | Exchange connection from the primary hub, removed after the analytics move in year 2 |
 | Store WAN hub | Data centre | SD-WAN hubs in both colocation sites and gateways in two cloud regions |
-| Partners | 14 private links into the data centre | 9 through the exchange, 5 moved to APIs over the internet |
+| Partners | 14 private links into the data centre | 8 through the exchange and the payment processor on a temporary tunnel until month 27; 5 moved to APIs over the internet |
 | Remote access | VPN in the data centre | Zero trust access for users; VPN for 40 administrators until month 28 |
+
+: Network hub roles before and after the data centre exit
 
 **Decisions.** Interconnects used link-layer encryption on the dedicated ports, following the policy
 that all WAN links are encrypted ({SEC:11}). Network-layer tunnels would have needed many tunnels
 per link at 10 Gbit/s. Partners were contacted in month 2 with a deadline of month
-20.
+20. Figure 12.6 follows the network hub from the data centre to two colocation hubs.
 
-![Figure 12.6 — Moving the network hub: from the data centre to two colocation hubs. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch12-hub6.png){#fig-12-6 width="54%"}
+![Figure 12.6 — Moving the network hub: from the data centre to two colocation hubs. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch12-hub6.png){#fig-12-6 width="100%"}
 
 **Failure scenario.** The payment processor confirmed its exchange connection only in month 22 and
 needed five more months to provision it. Without a path, store payments would have stopped when the
@@ -650,13 +653,12 @@ closed.
 
 ## 12.8 Further Reading
 
-- *Solutions Architecture Handbook*, Chapter 12 (Infrastructure and Cloud Architecture) ({SA:12}):
+- *Solutions Architecture Handbook*, {SA:12} (Infrastructure and Cloud Architecture):
   connectivity choices for solutions.
-- *Security Architecture Handbook*, Chapter 11 (Network Security Architecture) ({SEC:11}) and
-  Chapter 12 (Cloud Security Architecture) ({SEC:12}).
+- *Security Architecture Handbook*, {SEC:11} (Network Security Architecture) and {SEC:12} (Cloud Security Architecture).
 - *Cloud and Network Architecture Handbook*, Chapter 11 (Connectivity Patterns) and Chapter 13 (DNS,
   CDN and Edge): connectivity and edge designs for solutions.
-- *Enterprise Architecture Handbook*, Chapter 14 (Cloud and Platform Strategy) ({EA:14}), Section
+- *Enterprise Architecture Handbook*, {EA:14} (Cloud and Platform Strategy), Section
   14.2 on landing zones.
 - [NIST SP 800-207]{source=nist-sp-800-207}, *Zero Trust Architecture*: application access by
   policy.

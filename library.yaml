@@ -5,6 +5,7 @@ references:
     strategy-and-sourcing:
     - aws-cloud-adoption-framework
     - axelos-itil-4
+    - peoplecert-itil-5
     - briggs-2017-enterprise-cloud-strategy
     - cloud-security-alliance-cloud-controls-matrix
     - eu-directive-2022-2555
@@ -27,7 +28,7 @@ references:
     - eu-regulation-2024-1364
     - eu-directive-2023-1791
     - iso-22301
-    - iso-iec-30134-2
+    - iso-iec-30134-2-2026
     - ansi-tia-942
     enterprise-networks:
     - nist-sp-800-215

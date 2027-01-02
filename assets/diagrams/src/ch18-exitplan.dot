@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; r [label="Register: 7\ntier 1 providers"]; p [class="focal", label="19 exit plans"]; d [label="Daily exports to\nEuropean provider"]; t [label="Rebuild test:\norder platform"]; f [label="Secrets service\nprovider-specific"]; x [label="Fix: portable secrets\nstore in design"]; r -> p; p -> d; d -> t; t -> f [style=dashed]; f -> x [style=dashed];
+digraph G {
+ rankdir=TB;
+ r [class="titled", label="Register\n7 tier 1 providers"];
+ p [class="focal titled", label="19 exit plans\nstressed exit 4 weeks for order,\nstock and payment; planned 9 months"];
+ d [class="titled", label="Data\ndaily open-format exports to a\nEuropean provider, separate credentials"];
+ t [class="titled", label="Tests\nyearly restore for all 19;\none rotating rebuild a year"];
+ f [label="Secrets service\nprovider-specific"]; x [label="Fix: portable secrets\nstore in design"];
+ r -> p; p -> d; d -> t; t -> f [style=dashed]; f -> x [style=dashed];
 }

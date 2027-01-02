@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; e [label="EU rules"]; c [label="Country rules and\nqualifications"]; s [label="Sector rules:\nhealth, finance,\npublic"]; k [class="focal", label="Customer and\ncontract terms"]; e -> c; c -> s; s -> k;
-}

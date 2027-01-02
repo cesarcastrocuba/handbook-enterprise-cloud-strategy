@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; c [label="Cost: steady,\nlarge, predictable"]; l [label="Law or\nsovereignty change"]; p [label="Performance or\nhardware needs"]; t [class="focal", label="Check: full cost,\nskills, exit terms"]; d [label="Decide: move,\nstay or redesign"]; c -> t; l -> t; p -> t; t -> d;
+digraph G {
+ rankdir=TB;
+ c [class="titled", label="Cost\nsteady load, large storage,\nheavy data transfer"];
+ l [class="titled", label="Law or sovereignty\nnew rules on\ndata location"];
+ p [class="titled", label="Performance\nor hardware needs"];
+ t [class="focal titled", label="Repatriation decision\nfull cost, risk and effort\nof each option"];
+ o [label="Optimize in place:\nrightsizing, commitments"]; r [label="Redesign: managed\nservices, cheaper tiers"]; b [label="Move back:\none-off and\nongoing costs"];
+ c -> t; l -> t; p -> t; t -> o; t -> r; t -> b [label=" when the others fail"];
 }

@@ -1,0 +1,9 @@
+type: bands
+title: The inventory as layers from sites to services
+alt: Four layers of the inventory, sites, hosts, platforms and business services, each record linked to an owner and a cost centre.
+across: "Every record: owner and cost centre"
+items:
+  - {label: Sites, text: "data centres, colocation halls, cloud regions, stores"}
+  - {label: Hosts and instances, text: "physical servers, virtual machines, cloud instances"}
+  - {label: Platforms and shared services, text: "clusters, directories, backup systems"}
+  - {label: Applications and business services, text: what each host and platform supports, highlight: true}

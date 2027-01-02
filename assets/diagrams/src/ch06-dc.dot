@@ -1,3 +1,12 @@
-digraph G { rankdir=LR;
- rankdir=TB; d [label="Decision and\n30-month end date"]; c [label="Hall C shut,\nmonth 14"]; b [label="Hall B shut,\nmonth 24"]; a [class="focal", label="Hall A: shared\nservices, ERP"]; f [label="Store backup system\nfound late"]; x [label="Fix: backup to cloud\nvault, month 28"]; h [label="Handover,\nmonth 30"]; d -> c; c -> b; b -> a; a -> h; a -> f [style=dashed]; f -> x [style=dashed]; x -> h [style=dashed];
+digraph G {
+ rankdir=TB;
+ d [class="titled", label="Decide and notify\nmonths 0-12; lease notice\nin month 12"];
+ c [class="titled", label="Hall C\ntest and development to cloud;\nshut in month 14"];
+ b [class="titled", label="Hall B\nwaves two and three;\nshut in month 24"];
+ a [class="focal titled", label="Hall A\nshared services, network hub;\nERP to colocation"];
+ f [class="titled", label="Month 26\nstore backup system\nfound in hall A, no owner"];
+ x [class="titled", label="Fix\nbackups to an immutable\ncloud vault; two months"];
+ h [class="titled", label="Handover\nmonth 30"];
+ d -> c; c -> b; b -> a; a -> h; a -> f [style=dashed]; f -> x [style=dashed]; x -> h [style=dashed];
+ {rank=same; a; f}
 }

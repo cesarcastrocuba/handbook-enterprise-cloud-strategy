@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; t [label="Trigger"]; g [label="Target\nenvironment"]; d [class="focal", label="Data path:\nexport, transfer,\nrestore"]; s [label="Steps and\nowners"]; m [label="Time and cost"]; t -> g; g -> d; d -> s; s -> m;
-}

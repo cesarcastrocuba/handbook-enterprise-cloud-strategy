@@ -31,9 +31,9 @@ needs. The design starts from site types and their tolerance to outages, not fro
 ## 11.1 From MPLS to Internet Transport {#sec-mpls-to-internet}
 
 The transport of the WAN has shifted from private carrier networks to the internet. This section
-explains why and what remains.
+explains why and what remains. Figure 11.1 orders the transport options from private circuits to cellular.
 
-![Figure 11.1 — Transport options for site links, from private circuits to cellular](../../assets/diagrams/rendered/ch11-transport.png){#fig-11-1 width="32%"}
+![Figure 11.1 — Transport options for site links, from private circuits to cellular](../../assets/diagrams/rendered/ch11-transport.png){#fig-11-1 width="100%"}
 
 ### 11.1.1 Private Circuits
 
@@ -128,9 +128,9 @@ Decide the standard transport for stores.
 ## 11.2 SD-WAN {#sec-sd-wan}
 
 Software-defined WAN manages many links and sites from a central controller. This section describes
-how it works and what to decide.
+how it works and what to decide. Figure 11.2 shows the controller setting policy and the edge devices steering traffic.
 
-![Figure 11.2 — SD-WAN: a central controller sets policy; edge devices steer traffic across links](../../assets/diagrams/rendered/ch11-sdwan.png){#fig-11-2 width="45%"}
+![Figure 11.2 — SD-WAN: a central controller sets policy; edge devices steer traffic across links](../../assets/diagrams/rendered/ch11-sdwan.png){#fig-11-2 width="100%"}
 
 ### 11.2.1 What SD-WAN Does
 
@@ -201,11 +201,11 @@ devices and its controller.
 security service edge services. Cloud on-ramp support for the enterprise's providers. Management and
 automation interfaces. Device lifecycle and licensing. The table lists main products.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
-| SD-WAN platforms | [Cisco Catalyst SD-WAN]{product=cisco-catalyst-sd-wan}, [Fortinet Secure SD-WAN]{product=fortinet-secure-sd-wan}, [HPE Aruba Networking EdgeConnect]{product=hpe-aruba-edgeconnect}, [Prisma SD-WAN]{product=prisma-sd-wan}, [VeloCloud SD-WAN]{product=velocloud-sd-wan} | Integrated security, cloud on-ramps, management and licensing |
+| SD-WAN platforms | [Cisco Catalyst SD-WAN]{product=cisco-catalyst-sd-wan}, [Fortinet Secure SD-WAN]{product=fortinet-secure-sd-wan}, [HPE Networking EdgeConnect]{product=hpe-aruba-edgeconnect}, [Prisma SD-WAN]{product=prisma-sd-wan}, [VeloCloud SD-WAN]{product=velocloud-sd-wan} | Integrated security, cloud on-ramps, management and licensing |
+
+: Market examples of SD-WAN platforms (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -236,9 +236,9 @@ Decide how to operate SD-WAN.
 ## 11.3 Local Internet Breakout {#sec-local-internet-breakout}
 
 Local breakout sends internet and SaaS traffic from each site directly to the internet. This section
-covers how to do it safely.
+covers how to do it safely. Figure 11.3 compares the store's traffic paths before and after local breakout.
 
-![Figure 11.3 — Traffic paths from a store: before and after local breakout](../../assets/diagrams/rendered/ch11-breakout.png){#fig-11-3 width="52%"}
+![Figure 11.3 — Traffic paths from a store: before and after local breakout](../../assets/diagrams/rendered/ch11-breakout.png){#fig-11-3 width="100%"}
 
 ### 11.3.1 Why Local Breakout
 
@@ -292,8 +292,7 @@ segmentation, such as those of the payment card industry.
 
 **What it includes.** Separate segments for payment terminals. Encryption from terminal to
 processor. Paths to payment processors defined and documented. Scope reduction by point-to-point
-encryption. Compliance evidence for audits. The *Security Architecture Handbook*, Chapter 11,
-Section 11.6 ({SEC:11}), covers the payment case.
+encryption. Compliance evidence for audits. The *Security Architecture Handbook*, {SEC:11.6}, covers the payment case.
 
 **Why it is needed.** Breakout changes payment paths. Designing them with security and compliance
 avoids widening audit scope to the whole store network.
@@ -334,9 +333,9 @@ Decide where breakout traffic is inspected.
 ## 11.4 SASE and Security Service Edge as Architecture Choices {#sec-sase-sse-choices}
 
 SASE and security service edge combine network and security services delivered from the cloud. This
-section treats them as architecture choices, not products.
+section treats them as architecture choices, not products. Figure 11.4 shows SD-WAN joined with security functions delivered from the cloud.
 
-![Figure 11.4 — SASE combines SD-WAN with security service edge functions delivered from the cloud](../../assets/diagrams/rendered/ch11-sase.png){#fig-11-4 width="92%"}
+![Figure 11.4 — SASE combines SD-WAN with security service edge functions delivered from the cloud](../../assets/diagrams/rendered/ch11-sase.png){#fig-11-4 width="100%"}
 
 ### 11.4.1 What SASE and SSE Are
 
@@ -409,11 +408,11 @@ proxies. Measure at each step.
 **Why it is needed.** Big-bang moves to SASE disrupt users and sites at once. A path by function and
 user group spreads the change.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Security service edge and SASE platforms | [Cloudflare One]{product=cloudflare-one}, [Netskope One]{product=netskope-one}, [Prisma SASE]{product=prisma-sase}, [Zscaler Zero Trust Exchange]{product=zscaler-zero-trust-exchange} | Breadth of functions, own SD-WAN or partner, points of presence, data location options |
+
+: Market examples of security service edge and SASE platforms (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -440,9 +439,9 @@ Decide whether to source SD-WAN and security service edge together.
 ## 11.5 Branch Resilience and Offline Operation {#sec-branch-resilience}
 
 Sites must keep working when their links fail. This section covers resilience for branches and
-stores.
+stores. Figure 11.5 stacks the layers of branch resilience, from links to offline applications.
 
-![Figure 11.5 — Layers of branch resilience, from links to offline applications](../../assets/diagrams/rendered/ch11-resil.png){#fig-11-5 width="80%"}
+![Figure 11.5 — Layers of branch resilience, from links to offline applications](../../assets/diagrams/rendered/ch11-resil.png){#fig-11-5 width="100%"}
 
 ### 11.5.1 Link and Device Redundancy
 
@@ -549,10 +548,12 @@ Payment paths were designed with the deputy CISO and the payment card compliance
 | Hubs | Colocation hubs, two metros by month 24 (Chapter 12), and SD-WAN gateways in two cloud regions |
 | Resilience | Network equipment on UPS; offline card limits set per country; monthly failover tests |
 
-**Rollout.** The 40 acquired stores moved first in year 1, then 60 stores early for wave 3 (Chapter
-10), then refurbished stores. The remaining stores moved in the last four months of year 2.
+: The retailer's standard store WAN
 
-![Figure 11.6 — Replacing the store network: phased rollout and the failure found in the first stores. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch11-wan.png){#fig-11-6 width="53%"}
+**Rollout.** The 40 acquired stores moved first in year 1, then 60 stores early for wave 3 (Chapter
+10), then refurbished stores. The remaining stores moved in the last four months of year 2. Figure 11.6 follows the phased rollout and the failure found in the first stores.
+
+![Figure 11.6 — Replacing the store network: phased rollout and the failure found in the first stores. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch11-wan.png){#fig-11-6 width="100%"}
 
 **Failure scenario.** In the first stores, the failover test showed that cellular routers in back
 rooms had too little signal in 9 of 40 stores. Backup would have failed in those stores. The fix
@@ -600,7 +601,7 @@ outage coincided with a fibre cut.
 
 ## 11.8 Further Reading
 
-- *Security Architecture Handbook*, Chapter 11 (Network Security Architecture) ({SEC:11}): Section
+- *Security Architecture Handbook*, {SEC:11} (Network Security Architecture): Section
   11.5 on egress control and inspection, Section 11.6 on the cardholder data environment.
 - [NIST SP 800-207]{source=nist-sp-800-207}, *Zero Trust Architecture*.
 - [NIST SP 800-215]{source=nist-sp-800-215}, *Guide to a Secure Enterprise Network Landscape*:

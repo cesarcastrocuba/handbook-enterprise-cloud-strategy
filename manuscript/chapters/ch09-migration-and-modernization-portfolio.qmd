@@ -32,9 +32,9 @@ copied.
 ## 9.1 Dispositions: the Seven Rs {#sec-dispositions-seven-rs}
 
 A disposition states what happens to an application in the migration. This section describes the
-common set and how to choose among them.
+common set and how to choose among them. Figure 9.1 orders the dispositions by how much the application changes.
 
-![Figure 9.1 — The dispositions ordered by how much the application changes](../../assets/diagrams/rendered/ch09-rs.png){#fig-9-1 width="51%"}
+![Figure 9.1 — The dispositions ordered by how much the application changes](../../assets/diagrams/rendered/ch09-rs.png){#fig-9-1 width="100%"}
 
 ### 9.1.1 The Seven Dispositions
 
@@ -127,8 +127,7 @@ value, condition and constraints.
 **What it includes.** Inputs: placement (Chapter 5), business value and change plans, technical
 condition and debt, licences, vendor support and deadlines. A default disposition per application
 type, such as rehost for stable internal systems. Review of the 20 % largest or most critical
-applications by architects. Records in the inventory (Chapter 2). The *Enterprise Architecture
-Handbook*, Chapter 11 (Application Portfolio Management) ({EA:11}), covers the portfolio view.
+applications by architects. Records in the inventory (Chapter 2). The *Enterprise Architecture Handbook*, {EA:11} (Application Portfolio Management), covers the portfolio view.
 
 **Why it is needed.** Disposition choices decide the cost and benefit of the migration. A rule of
 thumb for most and a careful review for the few large ones balances speed and quality.
@@ -155,9 +154,9 @@ Decide the default disposition for stable internal applications under deadline.
 ## 9.2 Waves and Sequencing {#sec-waves-sequencing}
 
 A migration moves applications in groups called waves. This section covers how to form and order
-them.
+them. Figure 9.2 shows dependency groups formed into waves and ordered by risk and deadline.
 
-![Figure 9.2 — Forming waves from dependency groups and ordering them by risk and deadline](../../assets/diagrams/rendered/ch09-waves.png){#fig-9-2 width="65%"}
+![Figure 9.2 — Forming waves from dependency groups and ordering them by risk and deadline](../../assets/diagrams/rendered/ch09-waves.png){#fig-9-2 width="100%"}
 
 ### 9.2.1 Dependency Groups
 
@@ -256,8 +255,9 @@ Decide how to order the waves of a data centre exit.
 ## 9.3 Mainframe and Large Legacy Platforms {#sec-mainframe-legacy}
 
 Some platforms are too large or too specific for standard migration. This section covers them.
+Figure 9.3 shows the options for a mainframe or large legacy platform.
 
-![Figure 9.3 — Options for a mainframe or large legacy platform](../../assets/diagrams/rendered/ch09-legacy.png){#fig-9-3 width="81%"}
+![Figure 9.3 — Options for a mainframe or large legacy platform](../../assets/diagrams/rendered/ch09-legacy.png){#fig-9-3 width="100%"}
 
 ### 9.3.1 What Makes a Platform Large Legacy
 
@@ -309,8 +309,8 @@ stages replaces functions one by one with new services.
 
 **What it includes.** Automated code conversion, increasingly assisted by AI tools. Strangler
 patterns that route functions to new services one at a time. Data synchronization between old and
-new. Long programmes, often several years. The *AI Software Engineering Handbook*, Chapter 18
-(Modernizing Legacy Systems with Agents) ({AIE:18}), covers AI-assisted modernization of code.
+new. Long programmes, often several years. The *AI Software Engineering Handbook*, {AIE:18}
+(Modernizing Legacy Systems with Agents), covers AI-assisted modernization of code.
 
 **Why it is needed.** Staged rebuilding spreads risk and delivers value early. Automated conversion
 can be fast but produces code that teams must still learn to maintain.
@@ -352,9 +352,9 @@ Decide what to do with a large legacy platform during a data centre exit.
 ## 9.4 Migration Factories and Partners {#sec-migration-factories-partners}
 
 A large migration is run like a factory: standard steps, specialized teams and tools. This section
-describes how.
+describes how. Figure 9.4 shows the standard steps of the factory and the team for each.
 
-![Figure 9.4 — A migration factory: standard steps with teams specialized by step](../../assets/diagrams/rendered/ch09-factory.png){#fig-9-4 width="98%"}
+![Figure 9.4 — A migration factory: standard steps with teams specialized by step](../../assets/diagrams/rendered/ch09-factory.png){#fig-9-4 width="100%"}
 
 ### 9.4.1 The Factory Model
 
@@ -380,12 +380,12 @@ Without them, each migration is a new project with new mistakes.
 replication for rehosting. Database migration services. Validation tools that compare data.
 Infrastructure as code for target environments. The table lists kinds.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
-| Provider migration services | [AWS Application Migration Service]{product=aws-application-migration-service}, [Azure Migrate]{product=azure-migrate}, [Google Cloud Migration Center]{product=google-cloud-migration-center} | Discovery, assessment and replication into one provider's cloud |
+| Provider migration services | [AWS Transform MGN]{product=aws-application-migration-service}, [Azure Catalyst]{product=azure-migrate}, [Google Cloud Migration Center]{product=google-cloud-migration-center} | Discovery, assessment and replication into one provider's cloud |
 | Database migration services | [AWS Database Migration Service]{product=aws-database-migration-service}, [Azure Database Migration Service]{product=azure-database-migration-service}, [Google Cloud Database Migration Service]{product=google-cloud-database-migration-service} | Engines supported, online replication, schema conversion |
+
+: Market examples of migration services (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -457,9 +457,9 @@ Decide how to staff the migration factory.
 ## 9.5 Measuring Migration Progress {#sec-measuring-migration-progress}
 
 Migration programmes are measured by many numbers. This section names the ones that show real
-progress.
+progress. Figure 9.5 orders the measures from activity to outcome.
 
-![Figure 9.5 — Measures from activity to outcome](../../assets/diagrams/rendered/ch09-measure.png){#fig-9-5 width="23%"}
+![Figure 9.5 — Measures from activity to outcome](../../assets/diagrams/rendered/ch09-measure.png){#fig-9-5 width="100%"}
 
 ### 9.5.1 Throughput
 
@@ -565,12 +565,15 @@ three more waves, each containing one difficult group, and a parallel track for 
 | 4 | 16-26 | 46 | Remaining internal systems, store back ends, shared services, ERP to colocation |
 | SaaS track | 3-24 | 13 | Replacements not yet cut over in waves 2-4 |
 
+: The retailer's migration waves
+
 **Decisions.** Seven internal systems moved from wave 2 to wave 4, beside the remaining internal
 systems, so wave 2 held 31 applications. Wave 3 included the replenishment group, the hardest in dependencies, to discover
 problems in the middle of the programme. The ERP move to colocation was designed in month 3, though
 it moved in wave 4. Every rehosted application got a modernization review date within 18 months.
+Figure 9.6 follows waves two to four and the store network dependency.
 
-![Figure 9.6 — Waves two to four: one hard group per wave, with the store network dependency. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch09-waves6.png){#fig-9-6 width="45%"}
+![Figure 9.6 — Waves two to four: one hard group per wave, with the store network dependency. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch09-waves6.png){#fig-9-6 width="100%"}
 
 **Failure scenario.** Wave 3 moved store-facing services whose traffic would come from stores over
 the new WAN. Most stores would reach the new WAN only when the old contract ended (Chapter 10), long
@@ -616,12 +619,11 @@ measure, and the last server in hall A was switched off in month 29.
 
 ## 9.8 Further Reading
 
-- *Enterprise Architecture Handbook*, Chapter 14 (Cloud and Platform Strategy) ({EA:14}), Section
+- *Enterprise Architecture Handbook*, {EA:14} (Cloud and Platform Strategy), Section
   14.6 on the first migration wave.
-- *Enterprise Architecture Handbook*, Chapter 11 (Application Portfolio Management) ({EA:11}):
+- *Enterprise Architecture Handbook*, {EA:11} (Application Portfolio Management):
   portfolio decisions behind dispositions.
-- *AI Software Engineering Handbook*, Chapter 18 (Modernizing Legacy Systems with Agents)
-  ({AIE:18}).
+- *AI Software Engineering Handbook*, {AIE:18} (Modernizing Legacy Systems with Agents).
 - [AWS Cloud Adoption Framework]{source=aws-cloud-adoption-framework}, [Microsoft Cloud Adoption
   Framework]{source=microsoft-cloud-adoption-framework} and [Google Cloud Adoption
   Framework]{source=google-cloud-adoption-framework}: migration methods.

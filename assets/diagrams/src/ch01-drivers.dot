@@ -1,3 +1,14 @@
-digraph G { rankdir=LR;
- rankdir=TB; g [label="Business goals:\nonline growth,\ndelivery and stock,\ncost per order"]; ra [label="Risk appetite and\nregulation"]; c [label="Constraints:\nbudget, skills,\ncontracts"]; o [class="focal", label="Infrastructure\nobjectives with\nmeasures"]; d [label="Five core\ndecisions"]; g -> o; ra -> o; c -> o; o -> d;
+digraph G {
+ rankdir=LR;
+ subgraph cluster_o { label="Objectives, each from a driver and with a measure";
+  o1 [class="titled", label="Elastic capacity for peaks\ndriver: double online sales\nmeasure: peak week without incidents"];
+  o2 [class="titled", label="Recovery within tolerances\ndriver: NIS2 and board tolerances\nmeasure: services passing recovery tests"];
+  o3 [class="titled", label="Lower cost per order\ndriver: cost pressure on margins\nmeasure: cost per online order"];
+  o4 [class="titled", label="Environments on demand\ndriver: faster digital delivery\nmeasure: lead time for an environment"];
+  o5 [class="titled", label="Lower emissions\ndriver: sustainability reporting\nmeasure: emissions per order"];
+  o6 [class="titled", label="Reliable delivery and store systems\ndriver: compete on delivery reliability\nmeasure: availability at peak"]; }
+ ra [label="Risk appetite:\nfour kinds of risk"]; c [label="Constraints: budget,\nskills, contracts"];
+ dec [class="focal titled", label="Five core decisions\neach linked to the\nobjectives it serves"];
+ o1 -> dec; o2 -> dec; o3 -> dec; o4 -> dec; o5 -> dec; o6 -> dec;
+ ra -> dec [label=" shapes"]; c -> dec [label=" limits"];
 }

@@ -33,9 +33,9 @@ paths.
 ## 15.1 Cloud Centre of Excellence {#sec-cloud-centre-of-excellence}
 
 Many enterprises start their cloud journey with a central team. This section describes its role and
-how it evolves.
+how it evolves. Figure 15.1 shows the centre of excellence moving from doing everything to enabling and governing.
 
-![Figure 15.1 — The cloud centre of excellence: from doing everything to enabling and governing](../../assets/diagrams/rendered/ch15-ccoe.png){#fig-15-1 width="74%"}
+![Figure 15.1 — The cloud centre of excellence: from doing everything to enabling and governing](../../assets/diagrams/rendered/ch15-ccoe.png){#fig-15-1 width="100%"}
 
 ### 15.1.1 Purpose of the Centre of Excellence
 
@@ -134,9 +134,9 @@ Decide who runs cloud resources of applications.
 ## 15.2 Roles, Skills and Career Paths {#sec-roles-skills-careers}
 
 The cloud changes infrastructure roles. This section describes the roles needed and how people move
-into them.
+into them. Figure 15.2 maps data centre roles to cloud roles.
 
-![Figure 15.2 — From data centre roles to cloud roles](../../assets/diagrams/rendered/ch15-roles.png){#fig-15-2 width="53%"}
+![Figure 15.2 — From data centre roles to cloud roles](../../assets/diagrams/rendered/ch15-roles.png){#fig-15-2 width="100%"}
 
 ### 15.2.1 Infrastructure Roles in the Cloud
 
@@ -226,9 +226,9 @@ Decide how to staff new cloud platform roles.
 ## 15.3 Service Management: ITIL 4 and ISO/IEC 20000 {#sec-service-management}
 
 Service management keeps infrastructure services reliable and accountable. This section covers how
-it adapts to the cloud.
+it adapts to the cloud. Figure 15.3 shows the service management practices and how each is automated.
 
-![Figure 15.3 — Service management practices adapted to cloud: automated where possible](../../assets/diagrams/rendered/ch15-itsm.png){#fig-15-3 width="68%"}
+![Figure 15.3 — Service management practices adapted to cloud: automated where possible](../../assets/diagrams/rendered/ch15-itsm.png){#fig-15-3 width="100%"}
 
 ### 15.3.1 Frameworks and Standards
 
@@ -238,7 +238,8 @@ delivering and improving IT services.
 **Purpose.** They give a shared vocabulary and audit basis.
 
 **What it includes.** [ITIL 4]{source=axelos-itil-4}, a framework of guiding principles, a service
-value system and 34 practices. [ISO/IEC 20000-1:2018]{source=iso-iec-20000-1}, a certifiable
+value system and 34 practices; its successor, [ITIL (Version 5)]{source=peoplecert-itil-5}, began
+rolling out in 2026, and ITIL 4 certifications keep their value. [ISO/IEC 20000-1:2018]{source=iso-iec-20000-1}, a certifiable
 standard for service management systems. Both apply to cloud services, with methods suited to
 automation.
 
@@ -322,9 +323,9 @@ Decide how cloud infrastructure changes are approved.
 ## 15.4 Configuration and Change Records {#sec-configuration-change-records}
 
 Records of configuration and changes support operations and audits. This section covers how to keep
-them in the cloud.
+them in the cloud. Figure 15.4 shows records generated from code and discovery instead of typed by hand.
 
-![Figure 15.4 — Records generated from code and discovery, not typed by hand](../../assets/diagrams/rendered/ch15-cmdb.png){#fig-15-4 width="70%"}
+![Figure 15.4 — Records generated from code and discovery, not typed by hand](../../assets/diagrams/rendered/ch15-cmdb.png){#fig-15-4 width="100%"}
 
 ### 15.4.1 Configuration Records
 
@@ -415,9 +416,9 @@ Decide the source of configuration records for cloud resources.
 
 ## 15.5 Decision Rights for Infrastructure {#sec-decision-rights}
 
-Decision rights state who decides what. This section sets them out for infrastructure.
+Decision rights state who decides what. This section sets them out for infrastructure. Figure 15.5 assigns decision rights at each level, from strategy to workload.
 
-![Figure 15.5 — Decision rights by level, from strategy to workload](../../assets/diagrams/rendered/ch15-rights.png){#fig-15-5 width="28%"}
+![Figure 15.5 — Decision rights by level, from strategy to workload](../../assets/diagrams/rendered/ch15-rights.png){#fig-15-5 width="100%"}
 
 ### 15.5.1 Strategic Decisions
 
@@ -481,8 +482,7 @@ the split still works.
 **Purpose.** It prevents conflicts and gaps.
 
 **What it includes.** A decision rights table in the operating model. Escalation paths. Yearly
-review. Updates when teams or platforms change. Communication to all teams. The *Enterprise
-Architecture Handbook*, Chapter 20 (Operating Model and Organization Design) ({EA:20}), covers
+review. Updates when teams or platforms change. Communication to all teams. The *Enterprise Architecture Handbook*, {EA:20} (Operating Model and Organization Design), covers
 decision rights across the enterprise.
 
 **Why it is needed.** Unclear decision rights cause both delays and conflicts. A table that everyone
@@ -527,11 +527,13 @@ reskilling plans.
 | Records | Configuration database 19 % short | Generated from code and discovery, gap under 2 % |
 | People | 14 data centre and server staff | 11 in platform, migration and edge roles |
 
+: The retailer's operating model in year 0 and year 3
+
 **Decisions.** Product teams took on-call for their services, supported by a reliability team. The
 governance group kept standards, guardrails, cost and exceptions. Partners provided migration
-capacity but no permanent operations.
+capacity but no permanent operations. Figure 15.6 follows the cloud team growing into an operating model.
 
-![Figure 15.6 — From a cloud team to an operating model. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch15-opmodel.png){#fig-15-6 width="25%"}
+![Figure 15.6 — From a cloud team to an operating model. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch15-opmodel.png){#fig-15-6 width="100%"}
 
 **Failure scenario.** In the first months, three product teams were on call without experience of
 cloud incidents. A night database failover went unacknowledged for 70 minutes. The team's rota had a
@@ -576,9 +578,8 @@ roles; three left with agreed packages.
 
 ## 15.8 Further Reading
 
-- *Enterprise Architecture Handbook*, Chapter 20 (Operating Model and Organization Design)
-  ({EA:20}).
-- *Enterprise Architecture Handbook*, Chapter 14 (Cloud and Platform Strategy) ({EA:14}), Section
+- *Enterprise Architecture Handbook*, {EA:20} (Operating Model and Organization Design).
+- *Enterprise Architecture Handbook*, {EA:14} (Cloud and Platform Strategy), Section
   14.4 on the platform portfolio.
 - [ITIL 4]{source=axelos-itil-4}: service management practices.
 - [ISO/IEC 20000-1:2018]{source=iso-iec-20000-1}, *Service Management System Requirements*.

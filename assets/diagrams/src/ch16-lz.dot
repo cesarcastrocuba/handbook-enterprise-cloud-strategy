@@ -1,3 +1,3 @@
 digraph G { rankdir=LR;
- rankdir=TB; h [label="Account hierarchy"]; i [label="Identity and\naccess"]; n [label="Network\nfoundation"]; l [label="Logging and\nsecurity services"]; g [label="Guardrails:\npolicy as code"]; w [class="focal", label="Workload account\ninherits all"]; h -> w; i -> w; n -> w; l -> w; g -> w;
+ h [label="Account hierarchy"]; i [label="Identity and\naccess"]; n [label="Network\nfoundation"]; l [label="Logging and\nsecurity services"]; g [label="Guardrails:\npolicy as code"]; w [class="focal", label="Workload account\ninherits all"]; h -> w; i -> w; n -> w; l -> w; g -> w;
 }

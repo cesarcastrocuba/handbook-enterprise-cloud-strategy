@@ -1,0 +1,9 @@
+type: bands
+title: Failure domains and the protection each needs
+alt: Zone failures need multi-zone designs, region failures a second region with tested failover, global service and control plane failures static stability, and provider-wide failures offline modes and stressed exit plans; the retailer ran tier 1 in three zones with recovery to a second EU region within 4 hours.
+across: "Recovery quotas sized for tier 1 at peak"
+items:
+  - {label: Zone, text: "two or three zones; retailer: three"}
+  - {label: Region, text: "second region; retailer: within 4 hours"}
+  - {label: Global service or control plane, text: "static stability, no control plane calls in failover", highlight: true}
+  - {label: Provider, text: "offline modes, stressed exit, data outside"}

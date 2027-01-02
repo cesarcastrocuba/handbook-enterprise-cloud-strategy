@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- rankdir=TB; r [label="Requirements\napproved"]; s [label="Short list:\nthree providers"]; t [label="Proofs of concept:\nthree workloads"]; d [class="focal", label="Stay with incumbent:\n-22 % rates,\nexit clauses"]; f [label="Commitment sized to\nplan; wave 3 late"]; x [label="Fix: right to shift\nyears and services"]; r -> s; s -> t; t -> d; d -> f [style=dashed]; f -> x [style=dashed];
+digraph G {
+ rankdir=TB;
+ r [class="titled", label="Requirements\ntwo EU countries, three zones each;\nspend about 11 to 19 M€"];
+ s [class="titled", label="Short list\nincumbent, second hyperscaler,\nEuropean provider"];
+ w [class="titled", label="Weighted criteria\nfit 30 %, commercial 30 %,\nrisk 25 %, exit 15 %"];
+ d [class="focal titled", label="Stay with the incumbent\nrates about 22 % lower,\nnew exit clauses"];
+ f [class="titled", label="Failure path\nwave three five months late;\nyear 1 about 0.9 M€ short"];
+ x [class="titled", label="Fix in the contract\nunused commitment moves\ninto the next year"];
+ r -> s -> w -> d; d -> f [style=dashed]; f -> x [style=dashed];
 }

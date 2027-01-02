@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- rankdir=TB; o [label="Own accelerators\nin colocation"]; r [label="Reserved cloud\ncapacity"]; d [label="On-demand and\nspot capacity"]; s [class="focal", label="Model services:\npay per request"]; o -> r [label="less control"]; r -> d; d -> s;
+digraph G {
+ rankdir=TB;
+ o [class="titled", label="Owned accelerators\ncapital; lowest cost per hour\nonly at very high, steady use"];
+ r [class="titled", label="Reserved capacity\ncommitment for weeks to years;\nsecured supply, lower price"];
+ d [class="titled", label="On-demand and spot\npay by the hour; spot is cheap\nbut interruptible"];
+ s [class="focal titled", label="Model services\npay per request or token;\nno infrastructure to run"];
+ e [class="titled", label="Edge accelerators\nin standard site kits;\nlocal inference only"];
+ o -> r [label=" less control,\n less commitment"]; r -> d [label=" less commitment"]; d -> s [label=" least control;\n cost grows with use"];
+ {rank=same; s e}
 }

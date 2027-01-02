@@ -1,0 +1,9 @@
+type: cycle
+title: Keeping the inventory true
+alt: Changes through code, account vending and tickets update the inventory, discovery scans the estate, reconciliation flags differences and each difference is fixed in the record or the resource.
+items:
+  - {label: Change, text: "code, pipeline, account vending, ticket"}
+  - {label: Inventory updated, text: "by the same process", highlight: true}
+  - {label: Discovery, text: "what really runs"}
+  - {label: Reconciliation, text: "differences flagged"}
+  - {label: Fix, text: "record or resource; tags enforced at creation"}

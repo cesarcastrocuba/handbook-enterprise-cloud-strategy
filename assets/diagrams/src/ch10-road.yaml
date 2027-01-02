@@ -1,0 +1,11 @@
+type: bands
+title: A network roadmap and its drivers
+alt: Carrier contract end dates, equipment end of support, migration waves and data centre exit dates, new sites and security programmes drive a network roadmap of initiatives by domain with transition states, costs and risks, reviewed quarterly.
+across: "Network roadmap, reviewed quarterly"
+across_highlight: true
+items:
+  - {label: Carrier contract end dates, text: and notice periods}
+  - {label: Equipment end of support}
+  - {label: Migration waves, text: and data centre exit dates}
+  - {label: New sites and closures}
+  - {label: Security programmes, text: and business events}

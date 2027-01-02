@@ -1,0 +1,9 @@
+type: bands
+title: Portability layers from data to operations
+alt: Data portability with open formats and exports, compute portability with containers and standard images, infrastructure code with modules per provider, and operational portability with federated identity and open observability, applied where exit risk is high.
+across: "Where portability pays: important services, alternatives exist"
+items:
+  - {label: Data, text: "open formats, documented schemas, regular exports", highlight: true}
+  - {label: Compute, text: "containers and Kubernetes, standard images"}
+  - {label: Infrastructure as code, text: "modules per provider behind common interfaces"}
+  - {label: Operations, text: "federated identity, open observability, runbooks"}

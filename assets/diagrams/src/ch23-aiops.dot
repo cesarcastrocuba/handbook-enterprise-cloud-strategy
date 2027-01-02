@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; d [label="Telemetry, tickets,\nconfiguration"]; a [class="focal", label="AI assistance:\ntriage, summary,\nsuggestions"]; h [label="Engineer reviews\nand decides"]; c [label="Change through\nnormal process"]; d -> a; a -> h; h -> c;
-}

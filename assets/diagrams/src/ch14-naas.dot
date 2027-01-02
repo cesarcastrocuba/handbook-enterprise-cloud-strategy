@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; s [label="Self-run: enterprise\nowns and operates"]; c [label="Co-managed: provider\noperates, enterprise\nsets policy"]; m [class="focal", label="Managed service:\nprovider operates\nto service levels"]; n [label="Network as a service:\nprovider owns, operates,\nbills per site or user"]; s -> c; c -> m; m -> n;
+digraph G {
+ rankdir=TB; newrank=true;
+ k [class="titled", label="The enterprise always keeps\narchitecture, standards, policies,\nsource of truth, supplier measures"];
+ s [class="titled", label="Self-run\nenterprise owns and operates"];
+ c [class="titled", label="Co-managed\nprovider operates,\nenterprise sets policy"];
+ m [class="focal titled", label="Managed service\nprovider operates\nto service levels"];
+ n [class="titled", label="Network as a service\nprovider owns and refreshes;\nsubscription per site or user"];
+ s -> c; c -> m; m -> n; {rank=same; k s}
 }

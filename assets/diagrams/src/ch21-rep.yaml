@@ -1,0 +1,8 @@
+type: cycle
+title: From measurement to targets and reporting
+alt: Emissions are measured, targets are set in total and per unit such as per online order, actions enter the roadmap with estimated effects, results are reported under the CSRD with limited assurance, and the cycle returns to measurement.
+items:
+  - {label: Measure, text: "scope 1, 2 and 3"}
+  - {label: Targets, text: "total and per online order", highlight: true}
+  - {label: Roadmap actions, text: "each with an estimated effect"}
+  - {label: Report, text: "CSRD, limited assurance"}

@@ -1,3 +1,7 @@
-digraph G { rankdir=LR;
- rankdir=TB; a [label="5-10 kW per rack:\nair cooling"]; b [label="10-30 kW: contained\naisles, rear-door\nheat exchangers"]; c [class="focal", label="30-100+ kW: liquid\ncooling to the chip"]; d [label="AI accelerator\nclusters"]; a -> b; b -> c; d -> c [style=dotted];
+digraph G {
+ rankdir=LR;
+ a [class="titled", label="5-10 kW per rack\ntraditional racks;\nair cooling, containment"];
+ b [class="titled", label="10-20 kW per rack\nmodern general compute;\ncontainment, rear-door\nheat exchangers"];
+ c [class="focal titled", label="Tens to over 100 kW\nAI accelerator racks;\nliquid cooling"];
+ a -> b; b -> c;
 }

@@ -32,7 +32,7 @@ swap.
 ## 7.1 Virtualization after the Market Changes {#sec-virtualization-market-changes}
 
 Server virtualization runs most on-premises workloads. This section describes what changed and the
-options enterprises now have.
+options enterprises now have. Figure 7.1 orders the responses to a price change, from staying to leaving.
 
 ![Figure 7.1 — Responses to a virtualization price change, from staying to leaving](../../assets/diagrams/rendered/ch07-virt.png){#fig-7-1 width="100%"}
 
@@ -92,13 +92,13 @@ hypervisors with community or paid support. Tools to convert virtual machine ima
 backup, monitoring, automation and networking. Retraining of operations staff. Testing of every
 workload type.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Commercial virtualization platforms | [Microsoft Hyper-V]{product=microsoft-hyper-v}, [Nutanix AHV]{product=nutanix-ahv}, [VMware vSphere]{product=vmware-vsphere} | Management suites, ecosystem of backup and monitoring tools, licensing models |
 | Open-source virtualization | [OpenStack]{product=openstack}, [Proxmox Virtual Environment]{product=proxmox-ve}, [XCP-ng]{product=xcp-ng} | Free to use with paid support options; tooling and scale differ |
 | Virtual machines on Kubernetes | [KubeVirt]{product=kubevirt}, [Red Hat OpenShift Virtualization]{product=openshift-virtualization} | Run VMs next to containers with one control plane; maturity for large VM estates varies |
+
+: Market examples of virtualization platforms (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -147,9 +147,9 @@ Decide the response to a large virtualization renewal increase.
 ## 7.2 Private Cloud Platforms {#sec-private-cloud-platforms}
 
 A private cloud adds self-service, automation and metering to dedicated infrastructure. This section
-covers what makes it worth the effort.
+covers what makes it worth the effort. Figure 7.2 stacks the layers a private cloud adds above virtualization.
 
-![Figure 7.2 — Layers of a private cloud above virtualization](../../assets/diagrams/rendered/ch07-private.png){#fig-7-2 width="27%"}
+![Figure 7.2 — Layers of a private cloud above virtualization](../../assets/diagrams/rendered/ch07-private.png){#fig-7-2 width="100%"}
 
 ### 7.2.1 What Makes a Private Cloud
 
@@ -249,9 +249,9 @@ Decide how to offer infrastructure for workloads that stay on premises.
 ## 7.3 Hyperconverged and Converged Infrastructure {#sec-hyperconverged-converged}
 
 Hardware for on-premises platforms has changed too. This section describes converged and
-hyperconverged options.
+hyperconverged options. Figure 7.3 compares three-tier, converged and hyperconverged designs.
 
-![Figure 7.3 — Three-tier, converged and hyperconverged designs](../../assets/diagrams/rendered/ch07-hci.png){#fig-7-3 width="27%"}
+![Figure 7.3 — Three-tier, converged and hyperconverged designs](../../assets/diagrams/rendered/ch07-hci.png){#fig-7-3 width="100%"}
 
 ### 7.3.1 Three-Tier Infrastructure
 
@@ -344,9 +344,9 @@ Decide the hardware design for a small, long-lived on-premises estate.
 ## 7.4 Hybrid Stacks from Public Providers {#sec-hybrid-stacks-public-providers}
 
 Public providers sell their stacks for installation in customers' sites. This section covers what
-they offer and when they fit.
+they offer and when they fit. Figure 7.4 shows provider hardware or software on site, managed from the provider's cloud.
 
-![Figure 7.4 — A hybrid stack: provider hardware or software on site, managed from the provider's cloud](../../assets/diagrams/rendered/ch07-hybrid.png){#fig-7-4 width="48%"}
+![Figure 7.4 — A hybrid stack: provider hardware or software on site, managed from the provider's cloud](../../assets/diagrams/rendered/ch07-hybrid.png){#fig-7-4 width="100%"}
 
 ### 7.4.1 What Hybrid Stacks Offer
 
@@ -359,11 +359,11 @@ site, running a subset of the provider's services.
 A subset of compute, storage, container and database services. Management through the provider's
 cloud console and APIs. Billing as a subscription. The table lists main offerings.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Provider stacks on premises | [AWS Outposts]{product=aws-outposts}, [Azure Local]{product=azure-local}, [Google Distributed Cloud]{product=google-distributed-cloud}, [Oracle Cloud@Customer]{product=oracle-cloud-at-customer} | Hardware supplied or certified, services offered, connected or disconnected operation |
+
+: Market examples of provider stacks on premises (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -450,8 +450,9 @@ Decide whether to use a provider's hybrid stack in a data centre.
 ## 7.5 Operating One Estate across Places {#sec-one-estate-across-places}
 
 Workloads run in several places. This section covers how to keep operations consistent across them.
+Figure 7.5 shows the common layers that join several places into one estate.
 
-![Figure 7.5 — Common layers that make several places one estate](../../assets/diagrams/rendered/ch07-one.png){#fig-7-5 width="83%"}
+![Figure 7.5 — Common layers that make several places one estate](../../assets/diagrams/rendered/ch07-one.png){#fig-7-5 width="100%"}
 
 ### 7.5.1 Common Identity and Access
 
@@ -502,8 +503,7 @@ encryption and network access in every place.
 **Purpose.** It prevents weak places from becoming entry points.
 
 **What it includes.** Baselines for operating systems and platforms. Patch timelines. Encryption
-standards. Network segmentation rules. Compliance checks run in every place. The *Security
-Architecture Handbook*, Chapter 12 (Cloud Security Architecture) ({SEC:12}), covers the controls.
+standards. Network segmentation rules. Compliance checks run in every place. The *Security Architecture Handbook*, {SEC:12} (Cloud Security Architecture), covers the controls.
 
 **Why it is needed.** Attackers look for the least protected place. Consistent policy removes the
 weak spots that separate teams create.
@@ -555,13 +555,15 @@ colocation. After migrations, fewer than 60 workloads would remain on premises.
 | Renew one year, then move remainder | ~1.9 million + ~0.3 million | Moderate, in year 2 | Tight timing |
 | Move colocation estate now, data centre by exit | ~0.6 million | High, in year 1 | Tool replacement under pressure |
 
+: Options for the retailer's virtualization renewal
+
 **Decision.** The retailer cut hosts to the minimum and negotiated a one-year renewal for the data
 centre hosts only, at about 1.2 million euros. The colocation estate moved to a hyperconverged
 cluster with another hypervisor in year 1. Data centre workloads left through the migration waves,
 which ran through year 2. The renewal was extended in short steps for the hosts still needed until
-the last data centre server left in month 29.
+the last data centre server left in month 29. Figure 7.6 follows the short renewal and the early move of the remaining estate.
 
-![Figure 7.6 — Leaving the virtualization contract: short renewal, early move of the remaining estate. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch07-leave.png){#fig-7-6 width="54%"}
+![Figure 7.6 — Leaving the virtualization contract: short renewal, early move of the remaining estate. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch07-leave.png){#fig-7-6 width="100%"}
 
 **Failure scenario.** The first move of the colocation estate was planned for month 4. A test found
 that the backup tool did not support the new hypervisor's snapshots. Moving would have left 140
@@ -611,7 +613,7 @@ not image conversion, set the pace of hypervisor moves.
 
 - [NIST SP 800-145]{source=nist-sp-800-145}, *The NIST Definition of Cloud Computing*: essential
   characteristics of a cloud.
-- *Enterprise Architecture Handbook*, Chapter 14 (Cloud and Platform Strategy) ({EA:14}), Section
+- *Enterprise Architecture Handbook*, {EA:14} (Cloud and Platform Strategy), Section
   14.3 (Multi-Cloud, Sovereignty and Exit).
-- *Security Architecture Handbook*, Chapter 12 (Cloud Security Architecture) ({SEC:12}): controls
+- *Security Architecture Handbook*, {SEC:12} (Cloud Security Architecture): controls
   across places.

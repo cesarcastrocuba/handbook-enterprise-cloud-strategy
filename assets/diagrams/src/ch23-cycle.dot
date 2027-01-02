@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; m [label="Monthly:\noperations and cost"]; q [class="focal", label="Quarterly:\nscorecard review"]; y [label="Yearly:\nstrategy and roadmap"]; r [label="Renewals and\nmajor events"]; m -> q; q -> y; r -> y [style=dotted];
+digraph G {
+ rankdir=LR;
+ q [class="focal titled", label="Quarterly scorecard\nactions with owners\nand dates"];
+ r [class="titled", label="Roadmap update\nrenewals and\nlifecycle dates"];
+ l [class="titled", label="Report to leaders\none-page scorecard"];
+ y [class="titled", label="Yearly strategy review\neach January: principles,\nstandards, placement rules"];
+ q -> r; r -> l; l -> q [label=" next quarter"];
+ y -> q [style=dashed, label=" once a year"];
 }

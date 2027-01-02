@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; s [label="SaaS supplier's\nplatform"]; p [class="focal", label="Public cloud\nregions"]; h [label="Provider's hybrid\nstack on premises"]; c [label="Private cloud in\ncolocation"]; e [label="Edge: stores,\nwarehouses, plants"]; s -> p [style=invis]; p -> h; h -> c [style=invis]; c -> e [style=invis];
+digraph G {
+ rankdir=TB;
+ s [class="titled", label="SaaS supplier's platform\nthe supplier runs everything"];
+ p [class="focal titled", label="Public cloud regions\nzones with separate\npower and network"];
+ h [class="titled", label="Hybrid stacks\nprovider services on hardware\nin the enterprise's site"];
+ c [class="titled", label="Private cloud and colocation\ndedicated infrastructure,\nnetwork hubs"];
+ e [class="titled", label="Edge\nstores, warehouses, plants"];
+ s -> p; p -> h; h -> c; c -> e [label=" more local"];
 }

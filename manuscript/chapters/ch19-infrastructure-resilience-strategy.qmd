@@ -32,9 +32,9 @@ with measured times.
 ## 19.1 Resilience Tiers for the Enterprise {#sec-resilience-tiers}
 
 Resilience tiers group services by the protection they need. This section defines them and links
-them to business services.
+them to business services. Figure 19.1 leads from impact tolerances to resilience tiers and standard designs.
 
-![Figure 19.1 — From business impact tolerances to resilience tiers and standard designs](../../assets/diagrams/rendered/ch19-tiers.png){#fig-19-1 width="55%"}
+![Figure 19.1 — From business impact tolerances to resilience tiers and standard designs](../../assets/diagrams/rendered/ch19-tiers.png){#fig-19-1 width="100%"}
 
 ### 19.1.1 Impact Tolerances and Recovery Objectives
 
@@ -133,9 +133,9 @@ Decide who sets recovery objectives for applications.
 ## 19.2 Regions, Zones and Provider Outages {#sec-regions-zones-outages}
 
 Cloud resilience relies on zones and regions. This section covers how to use them and what they do
-not protect against.
+not protect against. Figure 19.2 shows the zone, region and provider failure domains and the protection each needs.
 
-![Figure 19.2 — Failure domains: zone, region, provider and the protection each needs](../../assets/diagrams/rendered/ch19-zones.png){#fig-19-2 width="28%"}
+![Figure 19.2 — Failure domains: zone, region, provider and the protection each needs](../../assets/diagrams/rendered/ch19-zones.png){#fig-19-2 width="100%"}
 
 ### 19.2.1 Zones
 
@@ -242,9 +242,9 @@ Decide the regional design for tier 1 services.
 ## 19.3 Ransomware and Isolated Recovery {#sec-ransomware-isolated-recovery}
 
 Destructive attacks require a different kind of resilience. This section covers isolated recovery at
-enterprise level.
+enterprise level. Figure 19.3 shows immutable copies in a separate domain restored into a clean room.
 
-![Figure 19.3 — Isolated recovery: immutable copies in a separate domain, restored into a clean room](../../assets/diagrams/rendered/ch19-vault.png){#fig-19-3 width="28%"}
+![Figure 19.3 — Isolated recovery: immutable copies in a separate domain, restored into a clean room](../../assets/diagrams/rendered/ch19-vault.png){#fig-19-3 width="100%"}
 
 ### 19.3.1 Why Destructive Attacks Differ
 
@@ -283,7 +283,7 @@ network, where clean copies are kept and services can be rebuilt.
 
 **What it includes.** A separate cloud organization or account set. Independent identity and
 break-glass access. One-way data transfer from production. A clean room for scanning and restoring.
-Rebuild from code. The *Security Architecture Handbook*, Section 21.2 ({SEC:21}), describes vaults
+Rebuild from code. The *Security Architecture Handbook*, {SEC:21.2}, describes vaults
 and clean rooms.
 
 **Why it is needed.** Restoring into compromised infrastructure re-infects it. An isolated
@@ -354,9 +354,9 @@ Decide where the isolated recovery environment runs.
 
 ## 19.4 Continuity of Sites and Networks {#sec-continuity-sites-networks}
 
-Sites and networks need their own continuity plans. This section covers them.
+Sites and networks need their own continuity plans. This section covers them. Figure 19.4 stacks the continuity layers of a site, from links to manual procedures.
 
-![Figure 19.4 — Continuity layers for sites: links, power, offline and manual procedures](../../assets/diagrams/rendered/ch19-sites.png){#fig-19-4 width="64%"}
+![Figure 19.4 — Continuity layers for sites: links, power, offline and manual procedures](../../assets/diagrams/rendered/ch19-sites.png){#fig-19-4 width="100%"}
 
 ### 19.4.1 Network Continuity
 
@@ -459,9 +459,9 @@ Decide how long stores must operate without central systems.
 
 ## 19.5 Proving Resilience {#sec-proving-resilience}
 
-Resilience is only real if tested. This section covers tests, measures and reporting.
+Resilience is only real if tested. This section covers tests, measures and reporting. Figure 19.5 orders the resilience tests from components to the whole enterprise.
 
-![Figure 19.5 — Resilience tests from components to the whole enterprise](../../assets/diagrams/rendered/ch19-prove.png){#fig-19-5 width="25%"}
+![Figure 19.5 — Resilience tests from components to the whole enterprise](../../assets/diagrams/rendered/ch19-prove.png){#fig-19-5 width="100%"}
 
 ### 19.5.1 Test Types
 
@@ -568,11 +568,13 @@ provider's status page gave no recovery estimate.
 | 3:20 | Click and collect running; stores back online with central systems |
 | 7:05 | Primary region recovered; failback planned for Tuesday night |
 
+: Timeline of the regional outage
+
 **Decisions.** Stores were told to stay in offline mode until 3:20, beyond the 2-hour design limit.
 Offline card limits were raised by the payment team for the afternoon after a risk decision. Store
-replenishment ran with a delay of six hours, within its 24-hour tolerance.
+replenishment ran with a delay of six hours, within its 24-hour tolerance. Figure 19.6 follows the Saturday outage: failover within tolerance, and the stores' offline limit exceeded.
 
-![Figure 19.6 — The Saturday region outage: failover within tolerance, with the stores' offline limit exceeded. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch19-outage.png){#fig-19-6 width="59%"}
+![Figure 19.6 — The Saturday region outage: failover within tolerance, with the stores' offline limit exceeded. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch19-outage.png){#fig-19-6 width="100%"}
 
 **Failure scenario.** Stores ran offline for 3 hours 20 minutes, beyond their 2-hour offline design.
 The store sales service stayed within its tolerance only because tills kept selling offline; the
@@ -619,8 +621,8 @@ exceeded, and funded the longer offline design. The 2-hour tolerance for store s
 
 ## 19.8 Further Reading
 
-- *Security Architecture Handbook*, Chapter 21 (Cyber Resilience Architecture) ({SEC:21}).
-- *Data Architecture Handbook*, Chapter 18 (Backup, Restore and Disaster Recovery) ({DA:18}).
-- *Solutions Architecture Handbook*, Chapter 12 (Infrastructure and Cloud Architecture) ({SA:12}),
+- *Security Architecture Handbook*, {SEC:21} (Cyber Resilience Architecture).
+- *Data Architecture Handbook*, {DA:18} (Backup, Restore and Disaster Recovery).
+- *Solutions Architecture Handbook*, {SA:12} (Infrastructure and Cloud Architecture),
   on availability designs.
 - [ISO 22301]{source=iso-22301}, *Business Continuity Management Systems — Requirements*.

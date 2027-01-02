@@ -32,9 +32,9 @@ network strategy decides how they are delivered.
 ## 10.1 The Network as a Capability {#sec-network-as-capability}
 
 A network strategy starts by describing what the network does for the business. This section frames
-the network as a capability.
+the network as a capability. Figure 10.1 shows the network services offered to users, sites, clouds and partners.
 
-![Figure 10.1 — The network as a capability: services offered to users, sites, clouds and partners](../../assets/diagrams/rendered/ch10-cap.png){#fig-10-1 width="90%"}
+![Figure 10.1 — The network as a capability: services offered to users, sites, clouds and partners](../../assets/diagrams/rendered/ch10-cap.png){#fig-10-1 width="100%"}
 
 ### 10.1.1 Network Services
 
@@ -130,9 +130,9 @@ Decide how the network is presented to the business.
 ## 10.2 Network Domains: Campus, Branch, Data Centre, Cloud {#sec-network-domains}
 
 The enterprise network consists of domains with different technologies and needs. This section
-describes them.
+describes them. Figure 10.2 shows the five network domains and how they connect.
 
-![Figure 10.2 — Network domains and the connections between them](../../assets/diagrams/rendered/ch10-domains.png){#fig-10-2 width="52%"}
+![Figure 10.2 — Network domains and the connections between them](../../assets/diagrams/rendered/ch10-domains.png){#fig-10-2 width="100%"}
 
 ### 10.2.1 Branch and Store
 
@@ -200,8 +200,8 @@ the internet and how traffic is inspected.
 **What it includes.** Internet links at hubs and sites. Cloud security services for web and SaaS
 traffic. Zero trust access for applications. Protection of public services against attacks (the
 *Cloud and Network Architecture Handbook* covers web application firewalls and DDoS protection).
-Security controls set by the *Security Architecture Handbook*, Chapter 11 (Network Security
-Architecture) ({SEC:11}).
+Security controls set by the *Security Architecture Handbook*, {SEC:11} (Network Security
+Architecture).
 
 **Why it is needed.** Most traffic now goes to the internet and SaaS. The security edge has become
 as important as the WAN, and often decides where traffic flows.
@@ -229,8 +229,9 @@ Decide how network domains are organized.
 ## 10.3 Principles and Target State {#sec-network-principles-target}
 
 A network strategy states principles and describes the target state. This section covers both.
+Figure 10.3 traces the move from hub-and-spoke to direct, identity-aware connectivity.
 
-![Figure 10.3 — From hub-and-spoke through the data centre to direct, identity-aware connectivity](../../assets/diagrams/rendered/ch10-target.png){#fig-10-3 width="52%"}
+![Figure 10.3 — From hub-and-spoke through the data centre to direct, identity-aware connectivity](../../assets/diagrams/rendered/ch10-target.png){#fig-10-3 width="100%"}
 
 ### 10.3.1 Network Principles
 
@@ -255,8 +256,7 @@ based on identity, device and context.
 
 **What it includes.** Access decisions by policy engines, as described in [NIST SP
 800-207]{source=nist-sp-800-207}. Application access without network-level access for users.
-Segmentation of sites and workloads. Continuous verification and logging. The *Security Architecture
-Handbook* sets the controls ({SEC:11}); the network strategy plans how traffic flows through them.
+Segmentation of sites and workloads. Continuous verification and logging. The *Security Architecture Handbook* sets the controls ({SEC:11}); the network strategy plans how traffic flows through them.
 
 **Why it is needed.** A user on the store network should not reach the finance system just because
 both are inside. Zero trust changes network design from perimeters to policy points.
@@ -327,9 +327,9 @@ Decide how fast to move from data centre hub to direct breakout.
 ## 10.4 Network Architecture Governance {#sec-network-governance}
 
 Network decisions need governance like other architecture decisions. This section describes what to
-govern and how.
+govern and how. Figure 10.4 places network governance inside the design authority.
 
-![Figure 10.4 — Network governance within the design authority](../../assets/diagrams/rendered/ch10-gov.png){#fig-10-4 width="50%"}
+![Figure 10.4 — Network governance within the design authority](../../assets/diagrams/rendered/ch10-gov.png){#fig-10-4 width="100%"}
 
 ### 10.4.1 What to Govern
 
@@ -420,9 +420,9 @@ Decide how network changes are made in the target state.
 
 ## 10.5 Network Roadmaps {#sec-network-roadmaps}
 
-A network roadmap plans changes over time. This section covers how to build one.
+A network roadmap plans changes over time. This section covers how to build one. Figure 10.5 shows the roadmap set by contract dates, migration waves and refresh.
 
-![Figure 10.5 — A network roadmap driven by contract dates, migration waves and refresh](../../assets/diagrams/rendered/ch10-road.png){#fig-10-5 width="36%"}
+![Figure 10.5 — A network roadmap driven by contract dates, migration waves and refresh](../../assets/diagrams/rendered/ch10-road.png){#fig-10-5 width="100%"}
 
 ### 10.5.1 Drivers of the Roadmap
 
@@ -523,11 +523,13 @@ in eight weeks, alongside the infrastructure strategy (Chapter 1).
 | Governance | Network architect on the design authority; standards and changes as code |
 | Roadmap | New WAN from year 1 in new and refurbished stores; full cut-over at contract end in year 2; hub to colocation by month 24 |
 
+: The retailer's network strategy
+
 **Decisions.** The retailer did not pay the early exit fee. It started the new WAN in the 40
 acquired stores, which had separate contracts ending in year 1, and in refurbished stores. The bulk
-moved at the end of the old contract.
+moved at the end of the old contract. Figure 10.6 shows the anchors, the target and the conflict with the migration plan.
 
-![Figure 10.6 — The network strategy: anchors, target and the conflict with the migration plan. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch10-net.png){#fig-10-6 width="29%"}
+![Figure 10.6 — The network strategy: anchors, target and the conflict with the migration plan. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch10-net.png){#fig-10-6 width="100%"}
 
 **Failure scenario.** The migration plan needed store-facing services in the cloud in wave 3, from
 month 9. Most stores would reach the cloud directly only after the old contract ended. The strategy
@@ -572,9 +574,9 @@ about 7.6 million euros a year. Capacity per store rose at least fivefold (Chapt
 
 ## 10.8 Further Reading
 
-- *Security Architecture Handbook*, Chapter 11 (Network Security Architecture) ({SEC:11}): controls
+- *Security Architecture Handbook*, {SEC:11} (Network Security Architecture): controls
   and zones.
 - [NIST SP 800-207]{source=nist-sp-800-207}, *Zero Trust Architecture*.
 - [NIST SP 800-215]{source=nist-sp-800-215}, *Guide to a Secure Enterprise Network Landscape*.
-- *Enterprise Architecture Handbook*, Chapter 13 (Technology Architecture and Standards) ({EA:13}):
+- *Enterprise Architecture Handbook*, {EA:13} (Technology Architecture and Standards):
   technology standards.

@@ -45,9 +45,7 @@ Standards and lifecycle, sustainability, AI capacity and measures.
 **Out of scope.** The design of one solution's compute, storage, networks and recovery, which the
 *Cloud and Network Architecture Handbook* covers. Infrastructure code, cluster operations and
 network engineering, which the *Infrastructure Engineering Handbook* covers. Security controls in
-depth, which the *Security Architecture Handbook* describes, with {SEC:11} on network security and
-{SEC:12} on cloud security. Data stores and their recovery, which the *Data Architecture Handbook*
-covers, with {DA:18} on backup and disaster recovery. Internal developer platforms, daily operations
+depth, which the *Security Architecture Handbook* describes, with {SEC:11} on network security and {SEC:12} on cloud security. Data stores and their recovery, which the *Data Architecture Handbook* covers, with {DA:18} on backup and disaster recovery. Internal developer platforms, daily operations
 and on-call, and day-to-day cost management belong to a later series on platforms. Product manuals
 are also excluded, since they age faster than a book.
 
@@ -73,8 +71,7 @@ the network standards and the resilience tiers. The *Cloud and Network Architect
 applies them to each solution. The *Infrastructure Engineering Handbook* builds them in code.
 Appendix C lists the seams.
 
-The series also goes deeper than the earlier books. The *Enterprise Architecture Handbook* gives the
-subject two chapters, {EA:13} on technology architecture and standards and {EA:14} on cloud and
+The series also goes deeper than the earlier books. The *Enterprise Architecture Handbook* gives the subject two chapters, {EA:13} on technology architecture and standards and {EA:14} on cloud and
 platform strategy. The *Solutions Architecture Handbook* gives one, {SA:12}. This book treats each
 of their topics in a chapter of its own and links back to them.
 
@@ -131,7 +128,7 @@ The chapters are grouped in five parts, each answering one question.
   capacity and the measurement of the estate.
 - **Conclusions** draw the principles together. **Appendices A–D** provide the worked cases with the
   canonical facts, artifact templates, reference models and a review checklist. **Appendices E–H**
-  provide patterns and anti-patterns, a decision catalog, the standards cited and the glossary.
+  provide patterns and anti-patterns, a decision catalog, the standards cited and the glossary. **Appendix I** answers the review questions.
   **References** list the sources.
 
 Every chapter follows the same anatomy. It opens with when to use it and a key takeaway. Its

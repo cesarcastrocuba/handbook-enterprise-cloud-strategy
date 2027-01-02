@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=LR; t [label="Track support\ndates"]; w [label="Warn 18-24\nmonths ahead"]; p [class="focal", label="Plan: upgrade,\nreplace, retire"]; a [label="Act before\nend of support"]; t -> w; w -> p; p -> a;
-}

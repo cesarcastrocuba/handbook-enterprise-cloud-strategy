@@ -1,0 +1,9 @@
+type: bands
+title: Common layers that make several places one estate
+alt: Common identity and access, automation, observability and security policy span the cloud regions, colocation and edge sites, so that they run as one estate.
+across: "One estate: cloud, colocation, edge"
+items:
+  - {label: Common identity and access, text: one workforce identity for administrators}
+  - {label: Common automation, text: infrastructure as code for every place}
+  - {label: Common observability, text: "metrics, logs, traces in shared tools"}
+  - {label: Common security policy, text: "same rules for configuration, patching, encryption, access"}

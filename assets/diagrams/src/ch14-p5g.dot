@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; r [label="Radio units\non site"]; c [class="focal", label="Core network:\non site or\nin the cloud"]; s [label="Spectrum: local\nlicence or operator"]; d [label="Devices with\nSIM or eSIM"]; d -> r; r -> c; s -> r [style=dotted];
+digraph G {
+ rankdir=TB;
+ d [class="titled", label="Devices\nSIM or eSIM: vehicles,\nrobots, scanners"];
+ r [class="titled", label="Radio units\nlarge indoor or\noutdoor areas"];
+ c [class="focal titled", label="Core functions\non site or hosted"];
+ n [class="titled", label="Site network\nsegments, policies,\ncommon monitoring"];
+ s [class="titled", label="Spectrum\nlocal licence, shared\nor operator"];
+ d -> r; r -> c; c -> n; s -> r [style=dotted];
 }

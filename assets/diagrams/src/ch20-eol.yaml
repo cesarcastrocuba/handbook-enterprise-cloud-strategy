@@ -1,0 +1,8 @@
+type: steps
+title: Managing end of life before the date
+alt: Track vendor support dates against inventory counts, plan upgrades and replacements 18 to 24 months ahead, buy extended support only with a dated exit plan and act before the end of support; the retailer found 118 servers past extended support in year 0.
+items:
+  - {label: Track support dates, text: "inventory counts per version"}
+  - {label: Plan 18 to 24 months ahead, text: "upgrade, replace during migration, retire", highlight: true}
+  - {label: Extended support, text: only with a dated exit plan}
+  - {label: Act before end of support, text: "year 0: 118 servers past it"}

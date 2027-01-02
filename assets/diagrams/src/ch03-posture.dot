@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- rankdir=TB; s [label="Single provider:\nsimplest,\nmost concentrated"]; p [class="focal", label="Primary provider\nplus exit plans"]; b [label="Best of breed:\nworkload chooses"]; a [label="Active multi-cloud:\nsame workload\non several"]; s -> p; p -> b; b -> a;
+digraph G {
+ rankdir=TB;
+ s [class="titled", label="Single provider\nrisk: highest\ncost: lowest"];
+ p [class="focal titled", label="Primary provider\nwith exit plans\nrisk: reduced for important\nservices; cost: moderate"];
+ b [class="titled", label="Best of breed\nrisk: spread, each\nworkload on one; cost: high"];
+ a [class="titled", label="Active multi-cloud\nrisk: lowest for covered\nservices; cost: very high"];
+ {rank=same; s p} {rank=same; b a} s -> b [style=invis]; p -> a [style=invis];
 }

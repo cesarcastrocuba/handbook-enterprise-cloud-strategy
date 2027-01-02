@@ -1,0 +1,9 @@
+type: steps
+title: Phases of a data centre exit
+alt: Decide and set the end date tied to the lease notice, place every workload, migrate in waves sequenced by dependency and risk, decommission and destroy data, and hand over the building.
+items:
+  - {label: Set the end date, text: "tied to lease notice, such as 18 months"}
+  - {label: Place every workload, text: "target place and owner (Chapter 5)"}
+  - {label: Migrate in waves, text: "by dependency and risk (Chapter 9)"}
+  - {label: Decommission, text: "data destroyed, with certificates", highlight: true}
+  - {label: Hand over the building}

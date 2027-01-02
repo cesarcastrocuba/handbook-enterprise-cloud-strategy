@@ -30,7 +30,7 @@ Placement is revisited when a workload changes, not only at migration.
 ## 5.1 Placement Criteria {#sec-placement-criteria}
 
 Placement is decided by a small number of criteria. This section describes each and how to weigh
-them.
+them. Figure 5.1 groups the placement criteria by what they protect, leading to one decision per workload.
 
 ![Figure 5.1 — Placement criteria grouped by what they protect, feeding one decision per workload](../../assets/diagrams/rendered/ch05-criteria.png){#fig-5-1 width="100%"}
 
@@ -149,9 +149,9 @@ Decide how strictly to apply placement criteria to new workloads.
 ## 5.2 Public, Private, Hybrid and Edge {#sec-public-private-hybrid-edge}
 
 The places available to a workload have different strengths. This section describes them briefly;
-later chapters cover each in depth.
+later chapters cover each in depth. Figure 5.2 orders the places a workload can run, from central to local.
 
-![Figure 5.2 — Places where workloads can run, from central to local](../../assets/diagrams/rendered/ch05-places.png){#fig-5-2 width="25%"}
+![Figure 5.2 — Places where workloads can run, from central to local](../../assets/diagrams/rendered/ch05-places.png){#fig-5-2 width="100%"}
 
 ### 5.2.1 Public Cloud Regions
 
@@ -248,9 +248,9 @@ Decide the default place for new enterprise workloads.
 ## 5.3 Placement by Workload Type {#sec-placement-by-workload-type}
 
 Most workloads fall into recognizable types with typical placements. This section gives a starting
-point for each.
+point for each. Figure 5.3 maps each workload type to its usual place, with the deciding criterion on the arrow; core systems follow the vendor's roadmap and licences.
 
-![Figure 5.3 — Typical placement by workload type, with the deciding criterion on each arrow](../../assets/diagrams/rendered/ch05-types.png){#fig-5-3 width="92%"}
+![Figure 5.3 — Typical placement by workload type, with the deciding criterion on each arrow](../../assets/diagrams/rendered/ch05-types.png){#fig-5-3 width="100%"}
 
 ### 5.3.1 Customer-Facing Digital Services
 
@@ -289,8 +289,7 @@ data.
 
 **What it includes.** Large data volumes, which are expensive to move between places. Bursty compute
 for processing and training. Specialized hardware for AI (Chapter 22). Data location rules. The
-*Data Architecture Handbook* covers storage in Chapter 4 (Storage Architecture) ({DA:4}) and data
-across regions in Chapter 10 (Distributed Data Systems) ({DA:10}).
+*Data Architecture Handbook* covers storage in {DA:4} (Storage Architecture) and data across regions in {DA:10} (Distributed Data Systems).
 
 **Why it is needed.** Data attracts processing. Splitting data and its processing across places
 creates transfer costs and latency. Placement decisions for analytics and AI follow where the main
@@ -348,9 +347,9 @@ Decide the target place for a core ERP system.
 ## 5.4 Repatriation and Moving Back {#sec-repatriation}
 
 Not every workload stays in the cloud. This section covers when moving workloads back to owned or
-dedicated infrastructure makes sense.
+dedicated infrastructure makes sense. Figure 5.4 shows the reasons to move a workload back and the checks before deciding.
 
-![Figure 5.4 — Reasons to move a workload back and the checks before deciding](../../assets/diagrams/rendered/ch05-repat.png){#fig-5-4 width="79%"}
+![Figure 5.4 — Reasons to move a workload back and the checks before deciding](../../assets/diagrams/rendered/ch05-repat.png){#fig-5-4 width="100%"}
 
 ### 5.4.1 What Repatriation Is
 
@@ -452,9 +451,9 @@ Decide what to do with a large, steady workload that costs more than expected in
 ## 5.5 A Placement Policy {#sec-placement-policy}
 
 A placement policy turns criteria into rules that teams apply without a meeting. This section
-describes its content and use.
+describes its content and use. Figure 5.5 shows how defaults, filters, exceptions and review make up the policy.
 
-![Figure 5.5 — A placement policy: defaults, filters, exceptions and review](../../assets/diagrams/rendered/ch05-policy.png){#fig-5-5 width="97%"}
+![Figure 5.5 — A placement policy: defaults, filters, exceptions and review](../../assets/diagrams/rendered/ch05-policy.png){#fig-5-5 width="100%"}
 
 ### 5.5.1 Defaults
 
@@ -569,14 +568,15 @@ core system.
 | Store and warehouse systems | 12 | Edge for till, stock and scanning; 5 move to cloud | Autonomy test decided |
 | Internal and supporting | 55 | 18 SaaS, 29 public cloud, 8 retired | Retirements found in discovery |
 
-**Decisions.** Retirement and SaaS removed 35 applications from the hosting plan. The ERP and two
-warehouse systems tied to it went to colocation; the ERP stays there until its retirement in year 3. The *Enterprise
-Architecture Handbook*, Chapter 19 (Enterprise Transformation and Modernization) ({EA:19}), retires
+: The retailer's placement of about 150 applications
+
+**Decisions.** Retirement and SaaS removed 35 applications from the hosting plan. In total, 105 applications went to public cloud, 27 to SaaS, 7 to the edge and 3 to colocation, and 8 were retired. The ERP and two
+warehouse systems tied to it went to colocation; the ERP stays there until its retirement in year 3. The *Enterprise Architecture Handbook*, {EA:19} (Enterprise Transformation and Modernization), retires
 it in three slices. Licence and vendor support rules made a cloud move before that retirement
 costly. Five store applications, such as store reporting, moved to the cloud because the autonomy
-test showed they did not need to run offline.
+test showed they did not need to run offline. Figure 5.6 follows 150 applications through filters, defaults and exceptions.
 
-![Figure 5.6 — Placing 150 applications: filters, then defaults, then exceptions. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch05-placing.png){#fig-5-6 width="55%"}
+![Figure 5.6 — Placing 150 applications: filters, then defaults, then exceptions. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch05-placing.png){#fig-5-6 width="100%"}
 
 **Failure scenario.** The price-label application was placed in the cloud because its owner answered
 the autonomy test for the application as a whole: price changes are planned centrally. In a store
@@ -623,11 +623,11 @@ strategy. The plan also fixed the colocation need after the data centre exit at 
 
 ## 5.8 Further Reading
 
-- *Enterprise Architecture Handbook*, Chapter 14 (Cloud and Platform Strategy) ({EA:14}): cloud
+- *Enterprise Architecture Handbook*, {EA:14} (Cloud and Platform Strategy): cloud
   adoption and placement at enterprise level.
-- *Data Architecture Handbook*, Chapter 10 (Distributed Data Systems) ({DA:10}): data across regions
+- *Data Architecture Handbook*, {DA:10} (Distributed Data Systems): data across regions
   and sites.
-- *Solutions Architecture Handbook*, Chapter 12 (Infrastructure and Cloud Architecture) ({SA:12}):
+- *Solutions Architecture Handbook*, {SA:12} (Infrastructure and Cloud Architecture):
   infrastructure choices for one solution.
 - [NIST SP 800-145]{source=nist-sp-800-145}, *The NIST Definition of Cloud Computing*: service and
   deployment models.

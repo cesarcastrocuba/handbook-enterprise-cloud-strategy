@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; d [label="Owned data\ncentre today"]; k [label="Keep and invest:\nsteady large load"]; c [label="Consolidate:\nseveral sites,\nlow use"]; o [label="Move to colocation:\nhardware stays"]; x [class="focal", label="Exit: workloads\nto cloud, SaaS,\ncolocation"]; d -> k; d -> c; d -> o; d -> x;
+digraph G {
+ rankdir=LR;
+ d [label="Owned data\ncentre today"];
+ k [class="titled", label="Keep and invest\nsteady large load; plant\nrefresh every 10 to 15 years"];
+ c [class="titled", label="Consolidate\nseveral sites\nwith low use"];
+ o [class="titled", label="Move to colocation\nhardware stays,\nthe building goes"];
+ x [class="focal titled", label="Exit\nworkloads to cloud,\nSaaS or colocation"];
+ d -> k; d -> c; d -> o; d -> x;
 }

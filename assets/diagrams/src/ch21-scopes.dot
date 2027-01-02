@@ -1,3 +1,3 @@
-digraph G { rankdir=LR;
- rankdir=TB; s2 [label="Scope 2: electricity\nfor owned facilities\nand offices"]; s3c [label="Scope 3: cloud and\ncolocation services"]; s3m [class="focal", label="Scope 3: manufacturing\nof devices and servers"]; t [label="Technology\nfootprint"]; s2 -> t; s3c -> t; s3m -> t;
+digraph G {
+ rankdir=TB; s1 [label="Scope 1: direct\nemissions, such as\ngenerator fuel"]; s2 [label="Scope 2: electricity\nfor owned facilities\nand offices"]; s3c [label="Scope 3: cloud and\ncolocation services"]; s3m [class="focal", label="Scope 3: manufacturing\nof devices and servers"]; t [label="Technology\nfootprint"]; s1 -> t; s2 -> t; s3c -> t; s3m -> t;
 }

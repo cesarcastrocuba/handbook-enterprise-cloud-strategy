@@ -1,0 +1,9 @@
+type: steps
+title: Reference designs per site type from standard components
+alt: Approved equipment and software versions make up reference designs for store sizes, warehouse, office, hub and cloud network landing zone, with segments mapped to the enterprise's zones; templates in the source of truth build the sites, and reports show sites per design version and drift.
+items:
+  - {label: Standard components, text: "approved models, versions, end-of-support dates"}
+  - {label: Reference designs, text: "store sizes, warehouse, office, hub, cloud landing zone", highlight: true}
+  - {label: Segmentation and naming, text: "zones mapped to segments; site codes"}
+  - {label: Templates, text: in the source of truth}
+  - {label: Sites built and checked, text: "sites per design version, drift"}
