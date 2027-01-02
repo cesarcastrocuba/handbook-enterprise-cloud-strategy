@@ -1,5 +1,5 @@
 {
-  "commit": "2f8d1eead14753a9f21699ff7d33d578fd51c0d3",
+  "commit": "12d9e9b345f440682ff46a3242acf34f072c87ab",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "alkira": {
@@ -364,6 +364,7 @@
       "category": "dns-dhcp-and-ip-address-management-suites",
       "licence": "proprietary",
       "name": "EfficientIP",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://efficientip.com/"
     },
@@ -387,6 +388,7 @@
       "category": "private-cellular-platforms",
       "licence": "proprietary",
       "name": "Ericsson Private 5G",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.ericsson.com/en/enterprise/private-5g"
     },
@@ -654,6 +656,7 @@
       "category": "commercial-virtualization-platforms",
       "licence": "proprietary",
       "name": "Microsoft Hyper-V",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://learn.microsoft.com/windows-server/virtualization/hyper-v/"
     },
@@ -661,6 +664,7 @@
       "category": "endpoint-management",
       "licence": "proprietary service",
       "name": "Microsoft Intune",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.microsoft.com/security/business/endpoint-management/microsoft-intune"
     },
@@ -668,6 +672,7 @@
       "category": "specialized-gpu-clouds",
       "licence": "proprietary service",
       "name": "Nebius",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://nebius.com/"
     },
@@ -675,6 +680,7 @@
       "category": "open-source-asset-and-infrastructure-records",
       "licence": "Apache-2.0",
       "name": "NetBox",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://github.com/netbox-community/netbox"
     },
@@ -693,6 +699,7 @@
       "category": "private-cellular-platforms",
       "licence": "proprietary",
       "name": "Nokia Digital Automation Cloud",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.nokia.com/private-wireless/"
     },
@@ -700,6 +707,7 @@
       "category": "global-colocation-and-interconnection",
       "licence": "proprietary service",
       "name": "NTT Global Data Centers",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://services.global.ntt/en-us/services-and-products/global-data-centers"
     },
@@ -707,6 +715,7 @@
       "category": "commercial-virtualization-platforms",
       "licence": "proprietary",
       "name": "Nutanix AHV",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.nutanix.com/products/ahv"
     },
@@ -714,6 +723,7 @@
       "category": "accelerators-in-hyperscaler-clouds",
       "licence": "proprietary hardware",
       "name": "NVIDIA data centre GPUs",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.nvidia.com/en-us/data-center/"
     },
@@ -721,6 +731,7 @@
       "category": "provider-dedicated-interconnects",
       "licence": "proprietary service",
       "name": "Oracle Cloud Infrastructure FastConnect",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.oracle.com/cloud/networking/fastconnect/"
     },
@@ -728,6 +739,7 @@
       "category": "provider-landing-zone-services-and-accelerators",
       "licence": "UPL-1.0",
       "name": "OCI Landing Zones",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://github.com/oci-landing-zones"
     },
@@ -735,6 +747,7 @@
       "category": "virtual-desktop-platforms",
       "licence": "proprietary",
       "name": "Omnissa Horizon",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.omnissa.com/products/horizon-8/"
     },
@@ -742,6 +755,7 @@
       "category": "endpoint-management",
       "licence": "proprietary service",
       "name": "Omnissa Workspace ONE",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.omnissa.com/products/workspace-one-uem/"
     },
@@ -749,6 +763,7 @@
       "category": "open-source-policy-engines-for-guardrails",
       "licence": "Apache-2.0",
       "name": "Open Policy Agent",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.openpolicyagent.org/"
     },
@@ -756,6 +771,7 @@
       "category": "open-source-cellular-cores",
       "licence": "AGPL-3.0",
       "name": "Open5GS",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://open5gs.org/"
     },
@@ -763,6 +779,7 @@
       "category": "virtual-machines-on-kubernetes",
       "licence": "proprietary subscription",
       "name": "Red Hat OpenShift Virtualization",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.redhat.com/en/technologies/cloud-computing/openshift/virtualization"
     },
@@ -770,6 +787,7 @@
       "category": "open-source-virtualization",
       "licence": "Apache-2.0",
       "name": "OpenStack",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.openstack.org/"
     },
@@ -777,6 +795,7 @@
       "category": "provider-stacks-on-premises",
       "licence": "proprietary service",
       "name": "Oracle Cloud@Customer",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.oracle.com/cloud/cloud-at-customer/"
     },
@@ -784,6 +803,7 @@
       "category": "global-hyperscalers",
       "licence": "proprietary service",
       "name": "Oracle Cloud Infrastructure",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.oracle.com/cloud/"
     },
@@ -791,6 +811,7 @@
       "category": "provider-cross-cloud-interconnects",
       "licence": "proprietary service",
       "name": "Oracle Interconnect for Microsoft Azure",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://docs.oracle.com/en-us/iaas/Content/Network/Concepts/azure.htm"
     },
@@ -806,6 +827,7 @@
       "category": "cloud-exchanges-and-naas-interconnection",
       "licence": "proprietary service",
       "name": "PacketFabric",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://packetfabric.com/"
     },
@@ -813,6 +835,7 @@
       "category": "open-source-source-of-truth-and-ipam",
       "licence": "GPL-3.0",
       "name": "phpIPAM",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://phpipam.net/"
     },
@@ -820,6 +843,7 @@
       "category": "security-service-edge-and-sase-platforms",
       "licence": "proprietary service",
       "name": "Prisma SASE",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.paloaltonetworks.com/sase"
     },
@@ -827,6 +851,7 @@
       "category": "sd-wan-platforms",
       "licence": "proprietary",
       "name": "Prisma SD-WAN",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.paloaltonetworks.com/sase/sd-wan"
     },
@@ -837,6 +862,7 @@
       "category": "open-source-virtualization",
       "licence": "AGPL-3.0",
       "name": "Proxmox Virtual Environment",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.proxmox.com/en/products/proxmox-virtual-environment/overview"
     },
@@ -844,6 +870,7 @@
       "category": "fleet-gitops-and-configuration",
       "licence": "Apache-2.0",
       "name": "Fleet",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://fleet.rancher.io/"
     },
@@ -851,6 +878,7 @@
       "category": "edge-platforms-from-vendors-and-providers",
       "licence": "proprietary subscription",
       "name": "Red Hat Device Edge",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.redhat.com/en/technologies/device-edge"
     },
@@ -858,6 +886,7 @@
       "category": "hardened-and-minimal-container-images",
       "licence": "proprietary (Project Hummingbird)",
       "name": "Red Hat Hardened Images",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.redhat.com/en/blog/red-hat-hardened-images"
     },
@@ -865,6 +894,7 @@
       "category": "enterprise-linux-distributions",
       "licence": "proprietary subscription",
       "name": "Red Hat Enterprise Linux",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux"
     },
@@ -888,6 +918,7 @@
       "category": "it-asset-and-discovery-suites",
       "licence": "proprietary",
       "name": "ServiceNow Discovery",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.servicenow.com/products/discovery.html"
     },
@@ -895,6 +926,7 @@
       "category": "enterprise-linux-distributions",
       "licence": "proprietary subscription",
       "name": "SUSE Linux Enterprise Server",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.suse.com/products/server/"
     },
@@ -902,6 +934,7 @@
       "category": "open-source-network-operating-systems",
       "licence": "Apache-2.0",
       "name": "SONiC",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://sonicfoundation.dev/"
     },
@@ -917,6 +950,7 @@
       "category": "edge-platforms-from-vendors-and-providers",
       "licence": "proprietary subscription (open-source components)",
       "name": "SUSE Edge",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.suse.com/solutions/edge/"
     },
@@ -924,13 +958,15 @@
       "category": "regional-and-european-providers",
       "licence": "proprietary service (verify name: formerly Open Telekom Cloud)",
       "name": "T Cloud Public",
+      "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://www.t-cloud.com/"
+      "url": "https://geschaeftskunden.telekom.de/business/loesungen/digitalisierung/t-cloud"
     },
     "telehouse": {
       "category": "european-colocation-operators",
       "licence": "proprietary service",
       "name": "Telehouse",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.telehouse.net/"
     },
@@ -938,6 +974,7 @@
       "category": "enterprise-linux-distributions",
       "licence": "open source (support by subscription)",
       "name": "Ubuntu",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://ubuntu.com/"
     },
@@ -945,6 +982,7 @@
       "category": "sd-wan-platforms",
       "licence": "proprietary (verify owner)",
       "name": "VeloCloud SD-WAN",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.arista.com/en/products/velocloud-sd-wan"
     },
@@ -952,6 +990,7 @@
       "category": "commercial-virtualization-platforms",
       "licence": "proprietary",
       "name": "VMware vSphere",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.vmware.com/products/cloud-infrastructure/vsphere"
     },
@@ -959,6 +998,7 @@
       "category": "desktop-as-a-service-from-cloud-providers",
       "licence": "proprietary service",
       "name": "Windows 365",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.microsoft.com/windows-365"
     },
@@ -966,6 +1006,7 @@
       "category": "open-source-virtualization",
       "licence": "GPL-2.0",
       "name": "XCP-ng",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://xcp-ng.org/"
     },
@@ -1137,6 +1178,7 @@
       ],
       "citation": "European Commission. *Proposal for a Cloud and AI Development Act*, COM(2026) 502. 3 June 2026.",
       "kind": "law",
+      "reviewed": "2027-01-01",
       "title": "Proposal for a Cloud and AI Development Act",
       "year": 2026
     },
@@ -1749,6 +1791,7 @@
         "governance-compliance"
       ],
       "definition": "The ability to decide independently on data, systems and suppliers, even under legal or political pressure.",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:18.4.3",
       "term": "Digital sovereignty"
     },
