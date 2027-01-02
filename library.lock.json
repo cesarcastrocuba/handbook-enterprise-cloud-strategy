@@ -1,5 +1,5 @@
 {
-  "commit": "b73e33fb4d5b17e240582ae2fb6202db9d3fe4cb",
+  "commit": "2f8d1eead14753a9f21699ff7d33d578fd51c0d3",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "alkira": {
@@ -46,6 +46,7 @@
       "category": "global-hyperscalers",
       "licence": "proprietary service",
       "name": "Amazon Web Services",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/"
     },
@@ -139,6 +140,14 @@
       "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://azure.microsoft.com/products/azure-arc"
+    },
+    "azure-carbon-optimization": {
+      "category": "provider-carbon-reporting-tools",
+      "licence": "proprietary service",
+      "name": "Azure carbon optimization",
+      "reviewed": "2027-01-02",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/carbon-optimization/overview"
     },
     "azure-database-migration-service": {
       "category": "database-migration-services",
@@ -291,6 +300,7 @@
       "category": "cloud-exchanges-and-naas-interconnection",
       "licence": "proprietary service",
       "name": "Console Connect",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.consoleconnect.com/"
     },
@@ -298,6 +308,7 @@
       "category": "specialized-gpu-clouds",
       "licence": "proprietary service",
       "name": "CoreWeave",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.coreweave.com/"
     },
@@ -305,6 +316,7 @@
       "category": "european-colocation-operators",
       "licence": "proprietary service",
       "name": "Data4",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.data4group.com/"
     },
@@ -312,6 +324,7 @@
       "category": "enterprise-linux-distributions",
       "licence": "open source (DFSG)",
       "name": "Debian",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.debian.org/"
     },
@@ -319,6 +332,7 @@
       "category": "sovereign-offerings-with-hyperscaler-technology",
       "licence": "proprietary service",
       "name": "Delos Cloud",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.deloscloud.de/"
     },
@@ -326,6 +340,7 @@
       "category": "global-colocation-and-interconnection",
       "licence": "proprietary service",
       "name": "Digital Realty",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.digitalrealty.com/"
     },
@@ -333,13 +348,15 @@
       "category": "open-source-minimal-images",
       "licence": "Apache-2.0",
       "name": "Distroless",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://github.com/GoogleContainerTools/distroless"
     },
     "docker-hardened-images": {
       "category": "hardened-and-minimal-container-images",
-      "licence": "proprietary (verify licence terms)",
+      "licence": "Apache-2.0 (Community tier); paid tiers proprietary",
       "name": "Docker Hardened Images",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.docker.com/products/hardened-images/"
     },
@@ -354,6 +371,7 @@
       "category": "global-colocation-and-interconnection",
       "licence": "proprietary service",
       "name": "Equinix",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.equinix.com/"
     },
@@ -361,6 +379,7 @@
       "category": "cloud-exchanges-and-naas-interconnection",
       "licence": "proprietary service",
       "name": "Equinix Fabric",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.equinix.com/products/digital-infrastructure-services/equinix-fabric"
     },
@@ -375,6 +394,7 @@
       "category": "it-asset-and-discovery-suites",
       "licence": "proprietary",
       "name": "Flexera One",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.flexera.com/flexera-one"
     },
@@ -390,6 +410,7 @@
       "category": "sd-wan-platforms",
       "licence": "proprietary",
       "name": "Fortinet Secure SD-WAN",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.fortinet.com/products/sd-wan"
     },
@@ -397,6 +418,7 @@
       "category": "open-source-cellular-cores",
       "licence": "Apache-2.0",
       "name": "free5GC",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://free5gc.org/"
     },
@@ -404,6 +426,7 @@
       "category": "open-source-asset-and-infrastructure-records",
       "licence": "GPL-3.0",
       "name": "GLPI",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://glpi-project.org/"
     },
@@ -411,6 +434,7 @@
       "category": "global-hyperscalers",
       "licence": "proprietary service",
       "name": "Google Cloud",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://cloud.google.com/"
     },
@@ -418,13 +442,15 @@
       "category": "cloud-native-inventories",
       "licence": "proprietary service",
       "name": "Google Cloud Asset Inventory",
+      "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://cloud.google.com/asset-inventory/docs/overview"
+      "url": "https://docs.cloud.google.com/asset-inventory/docs/asset-inventory-overview"
     },
     "google-cloud-carbon-footprint": {
       "category": "provider-carbon-reporting-tools",
       "licence": "proprietary service",
       "name": "Google Cloud Carbon Footprint",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://cloud.google.com/carbon-footprint"
     },
@@ -432,6 +458,7 @@
       "category": "database-migration-services",
       "licence": "proprietary service",
       "name": "Google Cloud Database Migration Service",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://cloud.google.com/database-migration"
     },
@@ -439,6 +466,7 @@
       "category": "provider-landing-zone-services-and-accelerators",
       "licence": "Apache-2.0",
       "name": "Google Cloud Foundation Fabric",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://github.com/GoogleCloudPlatform/cloud-foundation-fabric"
     },
@@ -446,20 +474,23 @@
       "category": "provider-dedicated-interconnects",
       "licence": "proprietary service",
       "name": "Google Cloud Interconnect",
+      "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://cloud.google.com/network-connectivity/docs/interconnect"
+      "url": "https://docs.cloud.google.com/network-connectivity/docs/interconnect"
     },
     "google-cloud-migration-center": {
       "category": "provider-migration-services",
       "licence": "proprietary service",
       "name": "Google Cloud Migration Center",
+      "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://cloud.google.com/migration-center/docs"
+      "url": "https://docs.cloud.google.com/migration-center/docs"
     },
     "google-cloud-tpu": {
       "category": "accelerators-in-hyperscaler-clouds",
       "licence": "proprietary service",
       "name": "Google Cloud TPU",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://cloud.google.com/tpu"
     },
@@ -467,27 +498,37 @@
       "category": "provider-cross-cloud-interconnects",
       "licence": "proprietary service",
       "name": "Google Cross-Cloud Interconnect",
+      "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://cloud.google.com/network-connectivity/docs/interconnect/concepts/cci-overview"
+      "url": "https://docs.cloud.google.com/network-connectivity/docs/interconnect/concepts/cci-overview"
     },
     "google-distributed-cloud": {
       "category": "provider-stacks-on-premises",
       "licence": "proprietary service",
       "name": "Google Distributed Cloud",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://cloud.google.com/distributed-cloud"
     },
     "hpe-aruba-central": {
+      "aliases": [
+        "HPE Aruba Networking Central"
+      ],
       "category": "cloud-managed-network-platforms-offered-as-a-service",
       "licence": "proprietary service",
-      "name": "HPE Aruba Networking Central",
+      "name": "HPE Aruba Central",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.hpe.com/us/en/aruba-central.html"
     },
     "hpe-aruba-edgeconnect": {
+      "aliases": [
+        "HPE Aruba Networking EdgeConnect"
+      ],
       "category": "sd-wan-platforms",
       "licence": "proprietary",
-      "name": "HPE Aruba Networking EdgeConnect",
+      "name": "HPE Networking EdgeConnect",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.hpe.com/us/en/aruba-edgeconnect-sd-wan.html"
     },
@@ -495,6 +536,7 @@
       "category": "dns-dhcp-and-ip-address-management-suites",
       "licence": "proprietary",
       "name": "Infoblox",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.infoblox.com/"
     },
@@ -513,6 +555,7 @@
       "category": "european-colocation-operators",
       "licence": "proprietary service",
       "name": "Iron Mountain Data Centers",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.ironmountain.com/data-centers"
     },
@@ -520,14 +563,18 @@
       "category": "endpoint-management",
       "licence": "proprietary service",
       "name": "Jamf Pro",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.jamf.com/products/jamf-pro/"
     },
     "juniper-mist": {
+      "aliases": [
+        "Juniper Mist"
+      ],
       "category": "cloud-managed-network-platforms-offered-as-a-service",
       "licence": "proprietary service",
-      "name": "Juniper Mist",
-      "reviewed": "2027-01-01",
+      "name": "HPE Mist",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.juniper.net/us/en/products/mist-ai.html"
     },
@@ -535,6 +582,7 @@
       "category": "lightweight-kubernetes-for-the-edge",
       "licence": "Apache-2.0",
       "name": "k0s",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://k0sproject.io/"
     },
@@ -550,6 +598,7 @@
       "category": "open-source-estimators",
       "licence": "Apache-2.0",
       "name": "Kepler",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://sustainable-computing.io/"
     },
@@ -557,6 +606,7 @@
       "category": "virtual-machines-on-kubernetes",
       "licence": "Apache-2.0",
       "name": "KubeVirt",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://kubevirt.io/"
     },
@@ -564,13 +614,15 @@
       "category": "specialized-gpu-clouds",
       "licence": "proprietary service",
       "name": "Lambda",
+      "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://lambda.ai/"
+      "url": "https://lambda.com/"
     },
     "lansweeper": {
       "category": "it-asset-and-discovery-suites",
       "licence": "proprietary",
       "name": "Lansweeper",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.lansweeper.com/"
     },
@@ -578,6 +630,7 @@
       "category": "cloud-exchanges-and-naas-interconnection",
       "licence": "proprietary service",
       "name": "Megaport",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.megaport.com/"
     },
@@ -585,22 +638,17 @@
       "category": "lightweight-kubernetes-for-the-edge",
       "licence": "Apache-2.0",
       "name": "MicroK8s",
+      "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://microk8s.io/"
+      "url": "https://canonical.com/microk8s"
     },
     "microsoft-azure": {
       "category": "global-hyperscalers",
       "licence": "proprietary service",
       "name": "Microsoft Azure",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://azure.microsoft.com/"
-    },
-    "microsoft-emissions-impact-dashboard": {
-      "category": "provider-carbon-reporting-tools",
-      "licence": "proprietary service",
-      "name": "Microsoft Emissions Impact Dashboard",
-      "status": "active",
-      "url": "https://www.microsoft.com/sustainability/emissions-impact-dashboard"
     },
     "microsoft-hyper-v": {
       "category": "commercial-virtualization-platforms",
@@ -1425,6 +1473,7 @@
         "SSD": "The image from which application images are built, providing operating system libraries and runtimes."
       },
       "definition": "A standard, hardened image from which servers or containers are built.",
+      "reviewed": "2027-01-02",
       "source": "book:ECS:20.2.2",
       "term": "Base image"
     },
@@ -1917,8 +1966,9 @@
       "book_definitions": {
         "DIR": "The software layer that runs virtual machines; its compromise exposes every machine on the host."
       },
-      "definition": "Software that runs virtual machines on physical servers and shares the hardware among them.",
-      "source": "book:ECS:7.1.4",
+      "definition": "Software that creates and runs virtual machines by sharing physical CPU, memory and devices among them.",
+      "reviewed": "2027-01-02",
+      "source": "book:INE:4.1.1",
       "term": "Hypervisor"
     },
     "immutable-copy": {

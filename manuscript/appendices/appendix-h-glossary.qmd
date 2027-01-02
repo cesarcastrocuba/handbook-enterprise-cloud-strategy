@@ -61,7 +61,7 @@ through the library's dictionary.
 | Hybrid stack | A public provider's services run on hardware in the enterprise's site and managed from the provider's cloud. | 5.2.3 |
 | Hyperconverged infrastructure | Infrastructure that combines compute and storage in each node, with software that pools storage across nodes. | 7.3.3 |
 | Hyperscaler | A cloud provider with a very broad catalogue of services, many regions worldwide and capacity at very large scale. | 3.1.1 |
-| Hypervisor | Software that runs virtual machines on physical servers and shares the hardware among them. | 7.1.4 |
+| Hypervisor | Software that creates and runs virtual machines by sharing physical CPU, memory and devices among them. | 7.1.4 |
 | Immutable copy | A backup that cannot be changed or deleted for a retention period, even by administrators. | 19.3.2 |
 | Impact tolerance | The maximum disruption that an important business service can bear, set by the business. | 19.1.1 |
 | Inference | Running a trained model to produce outputs for users or systems. | 22.1.3 |
