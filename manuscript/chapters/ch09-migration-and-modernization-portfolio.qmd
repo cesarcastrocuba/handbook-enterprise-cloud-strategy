@@ -382,7 +382,7 @@ Infrastructure as code for target environments. The table lists kinds.
 
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
-| Provider migration services | [AWS Application Migration Service]{product=aws-application-migration-service}, [Azure Migrate]{product=azure-migrate}, [Google Cloud Migration Center]{product=google-cloud-migration-center} | Discovery, assessment and replication into one provider's cloud |
+| Provider migration services | [AWS Transform MGN]{product=aws-application-migration-service}, [Azure Catalyst]{product=azure-migrate}, [Google Cloud Migration Center]{product=google-cloud-migration-center} | Discovery, assessment and replication into one provider's cloud |
 | Database migration services | [AWS Database Migration Service]{product=aws-database-migration-service}, [Azure Database Migration Service]{product=azure-database-migration-service}, [Google Cloud Database Migration Service]{product=google-cloud-database-migration-service} | Engines supported, online replication, schema conversion |
 
 : Market examples of migration services (December 2026)

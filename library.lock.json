@@ -1,11 +1,12 @@
 {
-  "commit": "46a00dfae4696c404a6a942410744494a52d113d",
+  "commit": "b73e33fb4d5b17e240582ae2fb6202db9d3fe4cb",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "alkira": {
       "category": "multicloud-network-platforms",
       "licence": "proprietary service",
       "name": "Alkira",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.alkira.com/"
     },
@@ -13,6 +14,7 @@
       "category": "cloud-provider-address-management",
       "licence": "proprietary service",
       "name": "Amazon VPC IP Address Manager",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://docs.aws.amazon.com/vpc/latest/ipam/"
     },
@@ -20,6 +22,7 @@
       "category": "desktop-as-a-service-from-cloud-providers",
       "licence": "proprietary service",
       "name": "Amazon WorkSpaces",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/workspaces/"
     },
@@ -27,15 +30,17 @@
       "category": "fleet-gitops-and-configuration",
       "licence": "GPL-3.0",
       "name": "Ansible",
+      "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://www.ansible.com/"
+      "url": "https://www.redhat.com/en/ansible-collaborative"
     },
     "aviatrix": {
       "category": "multicloud-network-platforms",
       "licence": "proprietary",
       "name": "Aviatrix",
+      "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://aviatrix.com/"
+      "url": "https://aviatrix.ai/"
     },
     "aws": {
       "category": "global-hyperscalers",
@@ -45,9 +50,13 @@
       "url": "https://aws.amazon.com/"
     },
     "aws-application-migration-service": {
+      "aliases": [
+        "AWS Application Migration Service"
+      ],
       "category": "provider-migration-services",
       "licence": "proprietary service",
-      "name": "AWS Application Migration Service",
+      "name": "AWS Transform MGN",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/application-migration-service/"
     },
@@ -55,6 +64,7 @@
       "category": "cloud-native-inventories",
       "licence": "proprietary service",
       "name": "AWS Config",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/config/"
     },
@@ -62,6 +72,7 @@
       "category": "provider-landing-zone-services-and-accelerators",
       "licence": "proprietary service",
       "name": "AWS Control Tower",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/controltower/"
     },
@@ -69,6 +80,7 @@
       "category": "provider-carbon-reporting-tools",
       "licence": "proprietary service",
       "name": "AWS Customer Carbon Footprint Tool",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/aws-cost-management/aws-customer-carbon-footprint-tool/"
     },
@@ -76,6 +88,7 @@
       "category": "database-migration-services",
       "licence": "proprietary service",
       "name": "AWS Database Migration Service",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/dms/"
     },
@@ -83,6 +96,7 @@
       "category": "provider-dedicated-interconnects",
       "licence": "proprietary service",
       "name": "AWS Direct Connect",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/directconnect/"
     },
@@ -90,6 +104,7 @@
       "category": "sovereign-offerings-with-hyperscaler-technology",
       "licence": "proprietary service (GA Jan 2026)",
       "name": "AWS European Sovereign Cloud",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://aws.amazon.com/compliance/europe-digital-sovereignty/"
     },
@@ -97,6 +112,7 @@
       "category": "provider-cross-cloud-interconnects",
       "licence": "proprietary service",
       "name": "AWS Interconnect – multicloud",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/interconnect/multicloud/"
     },
@@ -104,6 +120,7 @@
       "category": "provider-stacks-on-premises",
       "licence": "proprietary service",
       "name": "AWS Outposts",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/outposts/"
     },
@@ -111,6 +128,7 @@
       "category": "accelerators-in-hyperscaler-clouds",
       "licence": "proprietary",
       "name": "AWS Trainium",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/ai/machine-learning/trainium/"
     },
@@ -118,6 +136,7 @@
       "category": "edge-platforms-from-vendors-and-providers",
       "licence": "proprietary service",
       "name": "Azure Arc",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://azure.microsoft.com/products/azure-arc"
     },
@@ -125,6 +144,7 @@
       "category": "database-migration-services",
       "licence": "proprietary service",
       "name": "Azure Database Migration Service",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://azure.microsoft.com/products/database-migration"
     },
@@ -132,6 +152,7 @@
       "category": "provider-dedicated-interconnects",
       "licence": "proprietary service",
       "name": "Azure ExpressRoute",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://azure.microsoft.com/products/expressroute"
     },
@@ -139,6 +160,7 @@
       "category": "provider-landing-zone-services-and-accelerators",
       "licence": "MIT (reference code) / guidance",
       "name": "Azure Landing Zones",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/cloud-adoption-framework/ready/landing-zone/"
     },
@@ -146,20 +168,26 @@
       "category": "provider-stacks-on-premises",
       "licence": "proprietary service",
       "name": "Azure Local",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://azure.microsoft.com/products/local"
     },
     "azure-migrate": {
+      "aliases": [
+        "Azure Migrate"
+      ],
       "category": "provider-migration-services",
       "licence": "proprietary service",
-      "name": "Azure Migrate",
+      "name": "Azure Catalyst",
+      "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://azure.microsoft.com/products/azure-migrate"
+      "url": "https://azure.microsoft.com/products/catalyst"
     },
     "azure-resource-graph": {
       "category": "cloud-native-inventories",
       "licence": "proprietary service",
       "name": "Azure Resource Graph",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/governance/resource-graph/"
     },
@@ -167,6 +195,7 @@
       "category": "desktop-as-a-service-from-cloud-providers",
       "licence": "proprietary service",
       "name": "Azure Virtual Desktop",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://azure.microsoft.com/products/virtual-desktop"
     },
@@ -174,6 +203,7 @@
       "category": "cloud-provider-address-management",
       "licence": "proprietary service",
       "name": "Azure Virtual Network Manager",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/virtual-network-manager/"
     },
@@ -181,6 +211,7 @@
       "category": "sovereign-offerings-with-hyperscaler-technology",
       "licence": "proprietary service",
       "name": "Bleu",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.bleucloud.fr/"
     },
@@ -188,6 +219,7 @@
       "category": "dns-dhcp-and-ip-address-management-suites",
       "licence": "proprietary",
       "name": "BlueCat",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://bluecatnetworks.com/"
     },
@@ -195,6 +227,7 @@
       "category": "private-cellular-platforms",
       "licence": "proprietary",
       "name": "Celona",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.celona.io/"
     },
@@ -202,6 +235,7 @@
       "category": "hardened-and-minimal-container-images",
       "licence": "proprietary subscription",
       "name": "Chainguard Containers",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.chainguard.dev/containers"
     },
@@ -209,6 +243,7 @@
       "category": "sd-wan-platforms",
       "licence": "proprietary",
       "name": "Cisco Catalyst SD-WAN",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.cisco.com/site/us/en/solutions/networking/sdwan/index.html"
     },
@@ -216,13 +251,15 @@
       "category": "cloud-managed-network-platforms-offered-as-a-service",
       "licence": "proprietary service",
       "name": "Cisco Meraki",
+      "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://meraki.cisco.com/"
+      "url": "https://www.cisco.com/site/us/en/about/corporate-strategy-office/acquisitions/meraki/index.html"
     },
     "citrix-daas": {
       "category": "virtual-desktop-platforms",
       "licence": "proprietary service",
       "name": "Citrix DaaS",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.citrix.com/products/citrix-daas/"
     },
@@ -230,6 +267,7 @@
       "category": "open-source-estimators",
       "licence": "Apache-2.0",
       "name": "Cloud Carbon Footprint",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.cloudcarbonfootprint.org/"
     },
@@ -237,6 +275,7 @@
       "category": "open-source-policy-engines-for-guardrails",
       "licence": "Apache-2.0",
       "name": "Cloud Custodian",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://cloudcustodian.io/"
     },
@@ -343,6 +382,7 @@
       "category": "fleet-gitops-and-configuration",
       "licence": "Apache-2.0",
       "name": "Flux",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://fluxcd.io/"
     },
@@ -465,6 +505,7 @@
       "category": "regional-and-european-providers",
       "licence": "proprietary service",
       "name": "IONOS Cloud",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://cloud.ionos.com/"
     },
@@ -501,6 +542,7 @@
       "category": "lightweight-kubernetes-for-the-edge",
       "licence": "Apache-2.0",
       "name": "K3s",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://k3s.io/"
     },
@@ -708,6 +750,7 @@
       "category": "regional-and-european-providers",
       "licence": "proprietary service",
       "name": "OVHcloud",
+      "reviewed": "2026-12-31",
       "status": "active",
       "url": "https://www.ovhcloud.com/"
     },
@@ -781,6 +824,7 @@
       "category": "sovereign-offerings-with-hyperscaler-technology",
       "licence": "proprietary service",
       "name": "S3NS",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.s3ns.io/"
     },
@@ -788,6 +832,7 @@
       "category": "regional-and-european-providers",
       "licence": "proprietary service",
       "name": "Scaleway",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.scaleway.com/"
     },
@@ -816,8 +861,9 @@
       "category": "regional-and-european-providers",
       "licence": "proprietary service",
       "name": "STACKIT",
+      "reviewed": "2027-01-01",
       "status": "active",
-      "url": "https://www.stackit.de/en/"
+      "url": "https://stackit.com/"
     },
     "suse-edge": {
       "category": "edge-platforms-from-vendors-and-providers",
@@ -905,6 +951,7 @@
       ],
       "citation": "Amazon Web Services. *AWS Cloud Adoption Framework (AWS CAF)*. Consulted December 2026.",
       "kind": "framework",
+      "reviewed": "2026-12-19",
       "title": "AWS Cloud Adoption Framework (AWS CAF)",
       "url": "https://aws.amazon.com/cloud-adoption-framework/",
       "year": 2026
@@ -1064,6 +1111,7 @@
       ],
       "citation": "World Resources Institute and World Business Council for Sustainable Development. *The Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard*, revised edition. 2004.",
       "kind": "standard",
+      "reviewed": "2027-01-01",
       "title": "The Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard",
       "url": "https://ghgprotocol.org/corporate-standard",
       "year": 2004
@@ -1086,6 +1134,7 @@
       ],
       "citation": "Google Cloud. *Google Cloud Adoption Framework*. Consulted December 2026.",
       "kind": "framework",
+      "reviewed": "2026-10-25",
       "title": "Google Cloud Adoption Framework",
       "url": "https://cloud.google.com/adoption-framework",
       "year": 2026
@@ -1125,9 +1174,13 @@
       "year": 2017
     },
     "iso-iec-20000-1": {
+      "aliases": [
+        "ISO/IEC 20000-1"
+      ],
       "citation": "ISO/IEC 20000-1:2018. *Information Technology — Service Management — Part 1: Service Management System Requirements*.",
       "kind": "standard",
       "label": "ISO/IEC 20000-1:2018",
+      "reviewed": "2027-01-01",
       "title": "Information Technology — Service Management — Part 1: Service Management System Requirements",
       "url": "https://www.iso.org/standard/70636.html",
       "year": 2018
@@ -1139,6 +1192,7 @@
       "citation": "ISO/IEC 21031:2024. *Information Technology — Software Carbon Intensity (SCI) Specification*.",
       "kind": "standard",
       "label": "ISO/IEC 21031:2024",
+      "reviewed": "2027-01-01",
       "title": "Information Technology — Software Carbon Intensity (SCI) Specification",
       "url": "https://www.iso.org/standard/86612.html",
       "year": 2024
@@ -1217,6 +1271,7 @@
       ],
       "citation": "Microsoft. *Cloud Adoption Framework for Azure*. Microsoft Learn, consulted December 2026.",
       "kind": "framework",
+      "reviewed": "2027-01-01",
       "title": "Cloud Adoption Framework for Azure",
       "url": "https://learn.microsoft.com/azure/cloud-adoption-framework/",
       "year": 2026
@@ -1255,6 +1310,7 @@
       "citation": "OpenTelemetry Authors. *OpenTelemetry Specification*. Cloud Native Computing Foundation.",
       "kind": "standard",
       "label": "OpenTelemetry Authors",
+      "reviewed": "2027-01-01",
       "title": "OpenTelemetry Specification",
       "url": "https://opentelemetry.io/docs/specs/otel/"
     },
@@ -1456,6 +1512,7 @@
       },
       "definition": "Configuration management database",
       "full_name": "Configuration management database",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:15.4.1",
       "term": "CMDB"
     },
@@ -1528,6 +1585,7 @@
         "SA": "The services that manage tenants, such as onboarding, configuration, tier changes and offboarding, as distinct from those serving tenant workloads."
       },
       "definition": "The management functions of a platform that create, change and monitor resources, as distinct from the resources that run workloads.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:7.4.3",
       "term": "Control plane"
     },
@@ -1589,6 +1647,7 @@
         "SA": "The allocation of who may decide a class of architecture question, who must be consulted and who is accountable for the outcome."
       },
       "definition": "The written split of who proposes, decides and is consulted for each kind of decision.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:15.5.5",
       "term": "Decision rights"
     },
@@ -1621,6 +1680,7 @@
         "EA": "A standing forum that takes architecture decisions on initiatives and cross-domain questions within delegated limits."
       },
       "definition": "The forum that applies the infrastructure strategy to proposals, decides on exceptions within its mandate and keeps the roadmap current.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:1.5.3",
       "term": "Design authority"
     },
@@ -1665,6 +1725,7 @@
         "SA": "Digital Operational Resilience Act (EU Regulation 2022/2554): ICT risk and resilience obligations for financial entities."
       },
       "definition": "DevOps Research and Assessment; also the Digital Operational Resilience Act of the European Union",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:3.1.5",
       "term": "DORA"
     },
@@ -1777,6 +1838,7 @@
         "SA": "The practice that links cloud consumption to accountable teams and business value through cost allocation, optimization and forecasting."
       },
       "definition": "The practice of making technology cost visible, assigning it and steering it together with those who cause it.",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:4.5",
       "term": "FinOps"
     },
@@ -1790,6 +1852,7 @@
       },
       "definition": "General Data Protection Regulation",
       "full_name": "General Data Protection Regulation",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:11.3",
       "term": "GDPR"
     },
@@ -2186,6 +2249,7 @@
         "EA": "A team that provides internal services that reduce the cognitive load of stream-aligned teams."
       },
       "definition": "A team that builds and runs shared foundations, such as landing zones, networks and identity integration, as products for other teams.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:15.1.3",
       "term": "Platform team"
     },
@@ -2549,6 +2613,7 @@
         "EA": "The published list of technology and practice standards with their lifecycle status."
       },
       "definition": "The list of approved infrastructure technologies, each with its lifecycle state, owner and dates.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:20.1.1",
       "term": "Infrastructure standards catalogue"
     },
@@ -2619,6 +2684,7 @@
         "EA": "A stable, valuable intermediate state between baseline and target architectures."
       },
       "definition": "A stable state on the way to a target that brings benefit by itself.",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:23.2.3",
       "term": "Transition architecture"
     },
