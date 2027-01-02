@@ -203,7 +203,7 @@ automation interfaces. Device lifecycle and licensing. The table lists main prod
 
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
-| SD-WAN platforms | [Cisco Catalyst SD-WAN]{product=cisco-catalyst-sd-wan}, [Fortinet Secure SD-WAN]{product=fortinet-secure-sd-wan}, [HPE Aruba Networking EdgeConnect]{product=hpe-aruba-edgeconnect}, [Prisma SD-WAN]{product=prisma-sd-wan}, [VeloCloud SD-WAN]{product=velocloud-sd-wan} | Integrated security, cloud on-ramps, management and licensing |
+| SD-WAN platforms | [Cisco Catalyst SD-WAN]{product=cisco-catalyst-sd-wan}, [Fortinet Secure SD-WAN]{product=fortinet-secure-sd-wan}, [HPE Networking EdgeConnect]{product=hpe-aruba-edgeconnect}, [Prisma SD-WAN]{product=prisma-sd-wan}, [VeloCloud SD-WAN]{product=velocloud-sd-wan} | Integrated security, cloud on-ramps, management and licensing |
 
 : Market examples of SD-WAN platforms (December 2026)
 

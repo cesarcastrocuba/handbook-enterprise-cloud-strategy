@@ -206,7 +206,7 @@ change is frequent and buys capacity where scale dominates.
 
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
-| Cloud-managed network platforms offered as a service | [Cisco Meraki]{product=cisco-meraki}, [HPE Aruba Networking Central]{product=hpe-aruba-central}, [Juniper Mist]{product=juniper-mist} | Device range, AI-assisted operations, subscription terms |
+| Cloud-managed network platforms offered as a service | [Cisco Meraki]{product=cisco-meraki}, [HPE Aruba Central]{product=hpe-aruba-central}, [HPE Mist]{product=juniper-mist} | Device range, AI-assisted operations, subscription terms |
 | Open-source network operating systems | [SONiC]{product=sonic} | Disaggregated switching on standard hardware; mostly data centre and large campus use |
 
 : Market examples of cloud-managed and open-source network platforms (December 2026)
