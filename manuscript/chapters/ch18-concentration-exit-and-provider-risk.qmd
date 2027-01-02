@@ -32,7 +32,7 @@ and a time, and those plans are tested. Portability is applied where exit risk j
 ## 18.1 Concentration Risk {#sec-concentration-risk}
 
 Concentration risk is the exposure from many important services depending on one provider, region or
-service. This section shows how to measure and treat it. Figure 18.1 maps business services to the providers, regions and services they depend on.
+service. This section shows how to measure and treat it. In Figure 18.1, note that concentration shows at the level of provider, region and managed service, not at the level of applications.
 
 ![Figure 18.1 — Mapping concentration: from business services to providers, regions and services](../../assets/diagrams/rendered/ch18-conc.png){#fig-18-1 width="100%"}
 
@@ -130,7 +130,7 @@ Decide how to treat concentration on the primary provider.
 ## 18.2 Third-Party Risk for Infrastructure Providers {#sec-third-party-risk-providers}
 
 Infrastructure providers are third parties whose risks the enterprise inherits. This section covers
-managing them. Figure 18.2 shows the third-party risk lifecycle for a provider.
+managing them. In Figure 18.2, note the first step: 7 of 63 contracts are tier 1 and reassessed yearly.
 
 ![Figure 18.2 — The third-party risk lifecycle for infrastructure providers](../../assets/diagrams/rendered/ch18-tpr.png){#fig-18-2 width="100%"}
 
@@ -227,7 +227,7 @@ Decide how deeply to assess the primary cloud provider.
 ## 18.3 Exit Strategies and Exit Plans {#sec-exit-strategies-plans}
 
 An exit strategy states how the enterprise would leave a provider; an exit plan makes it executable.
-This section covers both. Figure 18.3 sets out an exit plan's trigger, target, data path, steps and time.
+This section covers both. In Figure 18.3, note the time box: a stressed exit is planned in weeks, a planned exit in months.
 
 ![Figure 18.3 — An exit plan: trigger, target, data path, steps and time](../../assets/diagrams/rendered/ch18-exit.png){#fig-18-3 width="100%"}
 
@@ -324,7 +324,7 @@ Decide the target environment for stressed exit of important services.
 ## 18.4 Portability in Practice {#sec-portability-practice}
 
 Portability makes exit and placement changes affordable. This section covers where and how to apply
-it. Figure 18.4 stacks the portability layers, from data to operations.
+it. In Figure 18.4, the highlighted data layer comes first: open formats and regular exports.
 
 ![Figure 18.4 — Portability layers, from data to operations](../../assets/diagrams/rendered/ch18-port.png){#fig-18-4 width="100%"}
 
@@ -416,7 +416,7 @@ Decide the portability requirement for a new important service.
 
 ## 18.5 Testing an Exit {#sec-testing-exit}
 
-An exit plan is only credible if tested. This section covers how. Figure 18.5 orders the exit tests from paper exercise to full move.
+An exit plan is only credible if tested. This section covers how. In Figure 18.5, note the first data restore: 31 hours against a 24-hour target.
 
 ![Figure 18.5 — Kinds of exit test, from paper to full move](../../assets/diagrams/rendered/ch18-test.png){#fig-18-5 width="100%"}
 
@@ -513,7 +513,7 @@ accepted concentration with exit plans as a condition (Chapter 3).
 
 **Approach.** The head of cloud platform owned the exit strategy. Each important service had an exit
 plan owner. The team used DORA's practices as a reference, though the retailer was not a financial
-entity.
+entity. Table 18.1 summarizes the exit strategy, from the register of 7 tier 1 providers to the yearly tests.
 
 | Element | Content |
 | :--- | :--- |
@@ -527,7 +527,7 @@ entity.
 : The retailer's provider exit strategy
 
 **Decisions.** The European provider was contracted for a minimal standing environment and storage.
-The order platform was rebuilt there in year 2 as the first rebuild test. Figure 18.6 follows the register, plans, data path and tests of the exit plan.
+The order platform was rebuilt there in year 2 as the first rebuild test. In Figure 18.6, follow the dashed arrows: the provider-specific secrets service was found in a test, and a portable secrets store went into the design.
 
 ![Figure 18.6 — The exit plan: register, plans, data path and tests. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch18-exitplan.png){#fig-18-6 width="100%"}
 

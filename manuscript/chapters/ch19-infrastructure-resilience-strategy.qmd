@@ -32,7 +32,7 @@ with measured times.
 ## 19.1 Resilience Tiers for the Enterprise {#sec-resilience-tiers}
 
 Resilience tiers group services by the protection they need. This section defines them and links
-them to business services. Figure 19.1 leads from impact tolerances to resilience tiers and standard designs.
+them to business services. In Figure 19.1, note the tier 0 box: identity, transit hubs, DNS and key management are recovered first.
 
 ![Figure 19.1 — From business impact tolerances to resilience tiers and standard designs](../../assets/diagrams/rendered/ch19-tiers.png){#fig-19-1 width="100%"}
 
@@ -133,7 +133,7 @@ Decide who sets recovery objectives for applications.
 ## 19.2 Regions, Zones and Provider Outages {#sec-regions-zones-outages}
 
 Cloud resilience relies on zones and regions. This section covers how to use them and what they do
-not protect against. Figure 19.2 shows the zone, region and provider failure domains and the protection each needs.
+not protect against. In Figure 19.2, the highlighted global layer asks for static stability: no control plane calls during failover.
 
 ![Figure 19.2 — Failure domains: zone, region, provider and the protection each needs](../../assets/diagrams/rendered/ch19-zones.png){#fig-19-2 width="100%"}
 
@@ -242,7 +242,7 @@ Decide the regional design for tier 1 services.
 ## 19.3 Ransomware and Isolated Recovery {#sec-ransomware-isolated-recovery}
 
 Destructive attacks require a different kind of resilience. This section covers isolated recovery at
-enterprise level. Figure 19.3 shows immutable copies in a separate domain restored into a clean room.
+enterprise level. In Figure 19.3, read the arrow: copies flow one way, from production into the separate vault.
 
 ![Figure 19.3 — Isolated recovery: immutable copies in a separate domain, restored into a clean room](../../assets/diagrams/rendered/ch19-vault.png){#fig-19-3 width="100%"}
 
@@ -354,7 +354,7 @@ Decide where the isolated recovery environment runs.
 
 ## 19.4 Continuity of Sites and Networks {#sec-continuity-sites-networks}
 
-Sites and networks need their own continuity plans. This section covers them. Figure 19.4 stacks the continuity layers of a site, from links to manual procedures.
+Sites and networks need their own continuity plans. This section covers them. In Figure 19.4, the highlighted manual procedures, a printed card and handhelds, are the last layer when everything else fails.
 
 ![Figure 19.4 — Continuity layers for sites: links, power, offline and manual procedures](../../assets/diagrams/rendered/ch19-sites.png){#fig-19-4 width="100%"}
 
@@ -459,7 +459,7 @@ Decide how long stores must operate without central systems.
 
 ## 19.5 Proving Resilience {#sec-proving-resilience}
 
-Resilience is only real if tested. This section covers tests, measures and reporting. Figure 19.5 orders the resilience tests from components to the whole enterprise.
+Resilience is only real if tested. This section covers tests, measures and reporting. In Figure 19.5, note the first regional failover test: 5 h 40 min against 4 hours.
 
 ![Figure 19.5 — Resilience tests from components to the whole enterprise](../../assets/diagrams/rendered/ch19-prove.png){#fig-19-5 width="100%"}
 
@@ -556,7 +556,7 @@ before the holiday season.
 
 **Response.** The on-call platform engineer declared a major incident 18 minutes after the first
 alerts. The incident commander decided to fail over tier 1 services after 45 minutes, when the
-provider's status page gave no recovery estimate.
+provider's status page gave no recovery estimate. Table 19.1 gives the timeline of the outage, from the first alert to recovery of the primary region.
 
 | Time from first alert | Event |
 | :--- | :--- |
@@ -572,7 +572,7 @@ provider's status page gave no recovery estimate.
 
 **Decisions.** Stores were told to stay in offline mode until 3:20, beyond the 2-hour design limit.
 Offline card limits were raised by the payment team for the afternoon after a risk decision. Store
-replenishment ran with a delay of six hours, within its 24-hour tolerance. Figure 19.6 follows the Saturday outage: failover within tolerance, and the stores' offline limit exceeded.
+replenishment ran with a delay of six hours, within its 24-hour tolerance. In Figure 19.6, follow the dashed arrows: stores were offline for 3 h 20 min, so the offline limit became 4 hours with an earlier failover trigger.
 
 ![Figure 19.6 — The Saturday region outage: failover within tolerance, with the stores' offline limit exceeded. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch19-outage.png){#fig-19-6 width="100%"}
 

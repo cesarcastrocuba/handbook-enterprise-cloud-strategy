@@ -1,5 +1,5 @@
 {
-  "commit": "12d9e9b345f440682ff46a3242acf34f072c87ab",
+  "commit": "7e1cca6847cbbe286b23725a1812d372ecec8935",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "alkira": {
@@ -78,17 +78,22 @@
       "url": "https://aws.amazon.com/controltower/"
     },
     "aws-customer-carbon-footprint-tool": {
+      "aliases": [
+        "AWS Customer Carbon Footprint Tool"
+      ],
       "category": "provider-carbon-reporting-tools",
       "licence": "proprietary service",
-      "name": "AWS Customer Carbon Footprint Tool",
+      "name": "AWS Sustainability Console",
+      "notes": "Builds on the Customer Carbon Footprint Tool, whose page now presents the console.",
       "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://aws.amazon.com/aws-cost-management/aws-customer-carbon-footprint-tool/"
+      "url": "https://aws.amazon.com/sustainability/tools/console/"
     },
     "aws-database-migration-service": {
       "category": "database-migration-services",
       "licence": "proprietary service",
       "name": "AWS Database Migration Service",
+      "notes": "DMS Fleet Advisor support ended 20 May 2026; the core service continues.",
       "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/dms/"
@@ -1061,6 +1066,7 @@
       ],
       "citation": "Briggs, B. and Kassner, E. *Enterprise Cloud Strategy*, 2nd edition. Microsoft Press, 2017.",
       "kind": "book",
+      "reviewed": "2027-01-02",
       "title": "Enterprise Cloud Strategy",
       "year": 2017
     },
@@ -1078,6 +1084,7 @@
       "citation": "CENELEC. EN 50600 series, *Information Technology — Data Centre Facilities and Infrastructures* (also ISO/IEC 22237 series).",
       "kind": "standard",
       "label": "EN 50600",
+      "reviewed": "2027-01-02",
       "title": "Information Technology — Data Centre Facilities and Infrastructures",
       "url": "https://www.cenelec.eu/"
     },
@@ -1089,7 +1096,8 @@
       "citation": "Directive (EU) 2022/2464 of the European Parliament and of the Council of 14 December 2022 as regards corporate sustainability reporting (CSRD), as amended by the Omnibus I Directive published on 26 February 2026.",
       "kind": "law",
       "label": "Directive (EU) 2022/2464",
-      "reviewed": "2027-01-01",
+      "notes": "Amended by Directive (EU) 2026/470 (Omnibus I), which narrowed its scope.",
+      "reviewed": "2027-01-02",
       "url": "https://eur-lex.europa.eu/eli/dir/2022/2464/oj",
       "year": 2022
     },
@@ -1112,6 +1120,7 @@
       "citation": "Directive (EU) 2023/1791 of the European Parliament and of the Council of 13 September 2023 on energy efficiency (Energy Efficiency Directive).",
       "kind": "law",
       "label": "Directive (EU) 2023/1791",
+      "reviewed": "2027-01-02",
       "url": "https://eur-lex.europa.eu/eli/dir/2023/1791/oj",
       "year": 2023
     },
@@ -1154,7 +1163,8 @@
       "citation": "Commission Delegated Regulation (EU) 2024/1364 of 14 March 2024 on the first phase of the establishment of a common Union rating scheme for data centres.",
       "kind": "law",
       "label": "Delegated Regulation (EU) 2024/1364",
-      "reviewed": "2027-01-01",
+      "notes": "First phase (reporting). The Commission adopted the second-phase rating scheme in September 2026 (Council doc ST 13444/2026).",
+      "reviewed": "2027-01-02",
       "url": "https://eur-lex.europa.eu/eli/reg_del/2024/1364/oj",
       "year": 2024
     },
@@ -1446,7 +1456,7 @@
       ],
       "citation": "Storment, J.R. and Fuller, M. *Cloud FinOps*. O'Reilly Media, 2nd edition, 2023.",
       "kind": "book",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Cloud FinOps",
       "year": 2023
     }

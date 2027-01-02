@@ -34,7 +34,7 @@ an owner and a yearly review it becomes another document nobody uses.
 ## 1.1 What an Infrastructure Strategy Decides {#sec-what-infrastructure-strategy-decides}
 
 An infrastructure strategy is a small set of decisions that shape thousands of later ones. This
-section names those decisions and separates them from the work of architects and engineers. Figure 1.1 places the strategy between business strategy above and solution designs below.
+section names those decisions and separates them from the work of architects and engineers. In Figure 1.1, note that the strategy sits above the solution designs and the built estate, each covered by a sister book.
 
 ![Figure 1.1 — The decisions an infrastructure strategy holds, between business strategy and solution design](../../assets/diagrams/rendered/ch01-decides.png){#fig-1-1 width="100%"}
 
@@ -72,7 +72,7 @@ cloud, data centre, edge or software as a service. Sourcing says from whom the e
 infrastructure and on which terms. Connectivity says how sites, people, partners and clouds reach
 each other. The operating model says who builds, runs and pays for each part. Risk posture says
 which risks of concentration, sovereignty and resilience the enterprise accepts. Each decision has a
-short statement, the reasons behind it and the conditions under which it would be revisited.
+short statement, the reasons behind it and the conditions under which it would be revisited. Table 1.1 pairs each core decision with the question it answers and a typical statement.
 
 | Decision | Question it answers | Typical statement |
 | :--- | :--- | :--- |
@@ -166,7 +166,7 @@ Decide how broad the infrastructure strategy should be.
 
 An infrastructure strategy that does not start from the business strategy optimizes for the wrong
 things. This section shows how business goals, risk appetite and constraints become infrastructure
-objectives. Figure 1.2 links each objective to its driver and measure, and all of them to the five core decisions.
+objectives. In Figure 1.2, note that every objective carries both its business driver and the measure that proves it.
 
 ![Figure 1.2 — Business drivers become infrastructure objectives through explicit links](../../assets/diagrams/rendered/ch01-drivers.png){#fig-1-2 width="100%"}
 
@@ -198,7 +198,7 @@ to support the business drivers.
 capacity for five times normal order volume without manual work; recovery of each important business
 service within its impact tolerance; infrastructure cost per online order down by a fifth; new
 environments available in under a day; emissions per order down by a third. Objectives are few,
-usually four to seven. Each names its owner.
+usually four to seven. Each names its owner. Table 1.2 links each business driver to its objective and to the measure that tracks it.
 
 | Driver | Objective | Measure |
 | :--- | :--- | :--- |
@@ -268,7 +268,7 @@ decision still holds or was made for a reason that no longer exists. Links make 
 maintainable.
 
 **Example.** The retailer's business strategy had three goals: double online sales, compete on
-delivery reliability and stock availability, and cut IT cost per order by a fifth. The
+delivery reliability and stock availability, and cut infrastructure cost per online order by a fifth. The
 infrastructure group translated them, with sustainability reporting, into five objectives with
 measures: elastic peak capacity, lower cost per order, environments on demand, reliable delivery
 and store systems, and lower emissions per order. NIS2 required business
@@ -294,7 +294,7 @@ Decide where infrastructure objectives come from.
 ## 1.3 Principles for Cloud and Infrastructure {#sec-principles-cloud-infrastructure}
 
 Principles turn the strategy into rules that teams can apply without asking. This section shows how
-to write infrastructure principles that settle real choices. Figure 1.3 lists seven typical principles, each with its main implication.
+to write infrastructure principles that settle real choices. In Figure 1.3, read the implication under each principle: managed before self-run, for example, conflicts with a designed exit.
 
 ![Figure 1.3 — Seven typical infrastructure principles and the main implication of each](../../assets/diagrams/rendered/ch01-principles.png){#fig-1-3 width="100%"}
 
@@ -323,7 +323,7 @@ placement, sourcing, automation, resilience, security and cost.
 **Purpose.** They give a starting set that the enterprise adapts rather than invents.
 
 **What it includes.** The table lists common principles. Each must be adapted: a manufacturer with
-plants may need an edge principle stronger than a bank does.
+plants may need an edge principle stronger than a bank does. Table 1.3 gives each principle's statement and the implication that makes it more than a slogan.
 
 | Principle | Statement | Implication |
 | :--- | :--- | :--- |
@@ -411,7 +411,7 @@ Decide how strict the cloud-by-default principle should be.
 ## 1.4 The Strategy Document and Its Horizon {#sec-strategy-document-horizon}
 
 The strategy must be written down in a form that people read. This section describes the document,
-its horizon and how it relates to roadmaps and standards. Figure 1.4 shows the short core document and the living parts it points to.
+its horizon and how it relates to roadmaps and standards. In Figure 1.4, note that the strategy document stays at four to six pages because the roadmap and scorecard change more often.
 
 ![Figure 1.4 — The strategy document is short and points to living parts that change more often](../../assets/diagrams/rendered/ch01-document.png){#fig-1-4 width="100%"}
 
@@ -520,7 +520,7 @@ Decide the horizon of the infrastructure strategy.
 ## 1.5 Roles: Who Owns the Strategy {#sec-roles-strategy-ownership}
 
 A strategy needs owners who write it, approve it, apply it and measure it. This section describes
-the roles and how they work together. Figure 1.5 shows who approves, owns, applies and follows the strategy.
+the roles and how they work together. In Figure 1.5, follow the feedback arrow: platform teams report back where the easy path does not fit.
 
 ![Figure 1.5 — Roles around the infrastructure strategy, from approval to application](../../assets/diagrams/rendered/ch01-roles.png){#fig-1-5 width="100%"}
 
@@ -634,7 +634,7 @@ cycle.
 **Approach.** The group gathered inputs in four weeks: the business strategy, the risk appetite
 statements approved by the board, a first inventory extract (Chapter 2), contract dates and cost figures. It
 interviewed twelve leaders from business units, operations and finance. It wrote the five core
-decisions first, then the principles, then the target state.
+decisions first, then the principles, then the target state. Table 1.4 shows the spend of about 41 million euros a year and the contract dates that shaped the timeline.
 
 | Spend area | Annual cost at start | Main contract end |
 | :--- | :--- | :--- |
@@ -653,7 +653,7 @@ the second provider kept for the analytics platform until its contract ends in y
 internet transport under software-defined control, with dedicated links from colocation to the
 primary cloud. Operating model: platform teams run shared infrastructure as products with
 charge-back. Risk posture: concentration on the primary provider accepted; important services keep
-tested exit plans and recover from a separate recovery vault. Figure 1.6 puts the retailer's strategy on one page and marks the store gap found in review.
+tested exit plans and recover from a separate recovery vault. In Figure 1.6, follow the dashed arrows: the review found that stores need offline operation, and an edge principle and store kit closed the gap.
 
 ![Figure 1.6 — The retailer's infrastructure strategy on one page, and the store gap found in review. Dashed arrows: the gap and its fix](../../assets/diagrams/rendered/ch01-strategy.png){#fig-1-6 width="100%"}
 

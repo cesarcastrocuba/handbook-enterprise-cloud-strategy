@@ -31,7 +31,7 @@ business, tracked yearly and included in the enterprise's sustainability report.
 ## 21.1 Measuring Infrastructure Emissions {#sec-measuring-infrastructure-emissions}
 
 Emissions must be measured before they can be managed. This section describes what to measure and
-how. Figure 21.1 shows where emissions arise and which reporting scope each falls in.
+how. In Figure 21.1, note that cloud services and device manufacturing both fall in scope 3.
 
 ![Figure 21.1 — Where infrastructure emissions arise and in which reporting scope](../../assets/diagrams/rendered/ch21-scopes.png){#fig-21-1 width="100%"}
 
@@ -131,7 +131,7 @@ Decide the method for cloud emissions in the footprint.
 ## 21.2 Energy and Data Centre Efficiency {#sec-energy-data-centre-efficiency}
 
 Facilities and the equipment in them use energy. This section covers efficiency for those the
-enterprise controls. Figure 21.2 shows the sources of energy savings in facilities and estates.
+enterprise controls. In Figure 21.2, note the starting PUE of 1.9, and the 22 unused servers switched off.
 
 ![Figure 21.2 — Sources of energy savings in facilities and estates](../../assets/diagrams/rendered/ch21-eff.png){#fig-21-2 width="100%"}
 
@@ -223,7 +223,7 @@ Decide the main lever to cut facility emissions.
 ## 21.3 Cloud Carbon and Provider Data {#sec-cloud-carbon-provider-data}
 
 Cloud emissions depend on providers' facilities and energy. This section covers how to use provider
-data. Figure 21.3 shows provider data, region choice and efficient use lowering cloud emissions.
+data. In Figure 21.3, note that moving analytics to a lower-carbon region cut its emissions by about 40 %.
 
 ![Figure 21.3 — Cloud emissions: provider data, region choice and efficient use](../../assets/diagrams/rendered/ch21-cloudc.png){#fig-21-3 width="100%"}
 
@@ -240,7 +240,7 @@ Delays of one to three months. The table lists provider tools.
 
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
-| Provider carbon reporting tools | [AWS Customer Carbon Footprint Tool]{product=aws-customer-carbon-footprint-tool}, [Google Cloud Carbon Footprint]{product=google-cloud-carbon-footprint}, [Azure carbon optimization]{product=azure-carbon-optimization} | Scopes covered, location or market method, granularity and delay |
+| Provider carbon reporting tools | [AWS Sustainability Console]{product=aws-customer-carbon-footprint-tool}, [Google Cloud Carbon Footprint]{product=google-cloud-carbon-footprint}, [Azure carbon optimization]{product=azure-carbon-optimization} | Scopes covered, location or market method, granularity and delay |
 | Open-source estimators | [Cloud Carbon Footprint]{product=cloud-carbon-footprint}, [Kepler]{product=kepler} | Usage-based estimates across providers; Kepler measures Kubernetes workloads |
 
 : Market examples of carbon reporting tools and estimators (December 2026)
@@ -328,7 +328,7 @@ Decide whether to place flexible workloads by grid intensity.
 ## 21.4 Hardware Lifecycle and Circularity {#sec-hardware-lifecycle-circularity}
 
 Manufacturing is a large share of hardware emissions. This section covers keeping hardware longer
-and reusing it. Figure 21.4 orders the circular choices: longer life, reuse, refurbish, recycle.
+and reusing it. In Figure 21.4, note the exit figures: 30 % of hardware resold and 10 % kept as spares.
 
 ![Figure 21.4 — Circular hardware: longer life, reuse, refurbish, recycle](../../assets/diagrams/rendered/ch21-circ.png){#fig-21-4 width="100%"}
 
@@ -421,7 +421,7 @@ Decide the laptop refresh cycle.
 ## 21.5 Reporting and Targets {#sec-reporting-targets}
 
 Infrastructure emissions feed the enterprise's sustainability report and targets. This section
-covers both. Figure 21.5 leads from measurement to targets and reporting.
+covers both. In Figure 21.5, note that targets are set both in total and per online order.
 
 ![Figure 21.5 — From measurement to targets and reporting](../../assets/diagrams/rendered/ch21-rep.png){#fig-21-5 width="100%"}
 
@@ -521,7 +521,7 @@ sustainability report.
 
 **Approach.** The sustainability team and the infrastructure strategy owner set a four-year target.
 Technology emissions per online order would halve, and total technology emissions would fall by a
-third.
+third. Table 21.2 gives each lever's action and its estimated effect on the technology footprint.
 
 | Lever | Action | Estimated effect on the technology footprint |
 | :--- | :--- | :--- |
@@ -534,7 +534,7 @@ third.
 : Levers of the retailer's technology footprint target
 
 **Decisions.** Both location-based and market-based figures were reported. AI workloads were tracked
-separately, with their own efficiency measures. Figure 21.6 shows the levers that cut emissions per order by about 45 % and the AI growth that offset part of the gain.
+separately, with their own efficiency measures. In Figure 21.6, follow the dashed arrows: AI growth offset part of the gain, answered by model size and serving efficiency.
 
 ![Figure 21.6 — Towards halving emissions per order: the levers, about 45 % lower by year 3, and the AI growth that offset part of the gain. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch21-emis.png){#fig-21-6 width="100%"}
 

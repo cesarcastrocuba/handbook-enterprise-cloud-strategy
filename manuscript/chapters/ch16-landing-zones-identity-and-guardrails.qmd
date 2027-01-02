@@ -32,7 +32,7 @@ the landing zone makes them the default.
 ## 16.1 What a Landing Zone Holds {#sec-what-landing-zone-holds}
 
 A landing zone combines several foundations. This section lists them and how they fit together.
-Figure 16.1 shows the landing zone parts that every workload inherits.
+In Figure 16.1, note that the workload account inherits every part; teams do not rebuild them.
 
 ![Figure 16.1 — The parts of a landing zone and how workloads inherit them](../../assets/diagrams/rendered/ch16-lz.png){#fig-16-1 width="100%"}
 
@@ -142,7 +142,7 @@ Decide how to build the first landing zone.
 ## 16.2 Account and Subscription Hierarchy {#sec-account-hierarchy}
 
 The hierarchy of accounts or subscriptions determines how policies, access and costs apply. This
-section covers its design. Figure 16.2 shows accounts arranged by environment and sensitivity.
+section covers its design. In Figure 16.2, note that payment-related accounts sit in their own branch, apart from production and non-production.
 
 ![Figure 16.2 — An account hierarchy by environment and sensitivity](../../assets/diagrams/rendered/ch16-hier.png){#fig-16-2 width="100%"}
 
@@ -238,7 +238,7 @@ Decide the granularity of accounts.
 ## 16.3 Organization Identity and Privileged Access {#sec-identity-privileged-access}
 
 Identity is the main control plane of the cloud. This section covers identity for people and
-workloads in the landing zone. Figure 16.3 shows federation, roles and just-in-time privilege in the landing zone.
+workloads in the landing zone. In Figure 16.3, note that privileged access is just in time, with approval, time limits and session logging.
 
 ![Figure 16.3 — Identity in the landing zone: federation, roles and just-in-time privilege](../../assets/diagrams/rendered/ch16-id.png){#fig-16-3 width="100%"}
 
@@ -334,7 +334,7 @@ Decide how administrators gain privileged cloud access.
 ## 16.4 Guardrails and Policies at Scale {#sec-guardrails-policies}
 
 Guardrails apply controls to every account automatically. This section covers preventive and
-detective guardrails. Figure 16.4 sorts the guardrails into preventive, detective and corrective.
+detective guardrails. In Figure 16.4, note that exceptions are read by the policy engine itself, with an expiry.
 
 ![Figure 16.4 — Preventive, detective and corrective guardrails](../../assets/diagrams/rendered/ch16-guard.png){#fig-16-4 width="100%"}
 
@@ -429,7 +429,7 @@ Decide how new guardrails are introduced.
 ## 16.5 Account Vending and Lifecycle {#sec-account-vending-lifecycle}
 
 Account vending creates accounts with the landing zone built in. This section covers vending and the
-account lifecycle. Figure 16.5 follows an account from request to ready, with all foundations in place.
+account lifecycle. In Figure 16.5, note the first step: non-production accounts are vended automatically.
 
 ![Figure 16.5 — Account vending: request to ready account with all foundations](../../assets/diagrams/rendered/ch16-vend.png){#fig-16-5 width="100%"}
 
@@ -531,7 +531,7 @@ move in year 2. Payment-related systems needed the strictest controls.
 
 **Approach.** The cloud foundation team took ownership of the landing zone as a product. It rebuilt
 it in code on the provider's accelerator, with the enterprise's hierarchy, network landing zone and
-policies.
+policies. Table 16.2 shows how the landing zone grew from the end of wave 1 to year 3.
 
 | Element | End of wave 1 | Year 3 |
 | :--- | :--- | :--- |
@@ -546,7 +546,7 @@ policies.
 
 **Decisions.** A sixth group was added in year 2 for AI workloads that used customer data, with
 policies on model endpoints and data egress. The landing zone was copied in principle, not in code,
-to the second provider only for the six months before the analytics move. Figure 16.6 follows the landing zone becoming a product with a pipeline and versions.
+to the second provider only for the six months before the analytics move. In Figure 16.6, follow the dashed arrows: a policy update broke a batch in 14 accounts, and rollouts became staged by group.
 
 ![Figure 16.6 — Growing the landing zone: product, pipeline and versions. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch16-lz120.png){#fig-16-6 width="100%"}
 
