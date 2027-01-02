@@ -1,5 +1,5 @@
 {
-  "commit": "eb7f3695b3b051d15624dbd2061187a42a351811",
+  "commit": "94e0eb14cf58e05268f308eff11aa829a3878409",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "alkira": {
@@ -78,12 +78,16 @@
       "url": "https://aws.amazon.com/controltower/"
     },
     "aws-customer-carbon-footprint-tool": {
+      "aliases": [
+        "AWS Customer Carbon Footprint Tool"
+      ],
       "category": "provider-carbon-reporting-tools",
       "licence": "proprietary service",
-      "name": "AWS Customer Carbon Footprint Tool",
+      "name": "AWS Sustainability Console",
+      "notes": "Builds on the Customer Carbon Footprint Tool, whose page now presents the console.",
       "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://aws.amazon.com/aws-cost-management/aws-customer-carbon-footprint-tool/"
+      "url": "https://aws.amazon.com/sustainability/tools/console/"
     },
     "aws-database-migration-service": {
       "category": "database-migration-services",

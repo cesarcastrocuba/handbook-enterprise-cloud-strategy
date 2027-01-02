@@ -240,7 +240,7 @@ Delays of one to three months. The table lists provider tools.
 
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
-| Provider carbon reporting tools | [AWS Customer Carbon Footprint Tool]{product=aws-customer-carbon-footprint-tool}, [Google Cloud Carbon Footprint]{product=google-cloud-carbon-footprint}, [Azure carbon optimization]{product=azure-carbon-optimization} | Scopes covered, location or market method, granularity and delay |
+| Provider carbon reporting tools | [AWS Sustainability Console]{product=aws-customer-carbon-footprint-tool}, [Google Cloud Carbon Footprint]{product=google-cloud-carbon-footprint}, [Azure carbon optimization]{product=azure-carbon-optimization} | Scopes covered, location or market method, granularity and delay |
 | Open-source estimators | [Cloud Carbon Footprint]{product=cloud-carbon-footprint}, [Kepler]{product=kepler} | Usage-based estimates across providers; Kepler measures Kubernetes workloads |
 
 : Market examples of carbon reporting tools and estimators (December 2026)
