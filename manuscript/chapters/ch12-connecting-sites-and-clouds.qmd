@@ -32,7 +32,7 @@ identity, not by joining the network.
 ## 12.1 Dedicated Interconnects {#sec-dedicated-interconnects}
 
 Dedicated interconnects link the enterprise's network privately to a cloud provider. This section
-covers what they are and how to use them. Figure 12.1 shows the design that survives the loss of one provider location.
+covers what they are and how to use them. In Figure 12.1, note the dashed paths: encrypted internet tunnels are the backup path behind the paired links.
 
 ![Figure 12.1 — A resilient interconnect design: two locations, two links each](../../assets/diagrams/rendered/ch12-inter.png){#fig-12-1 width="100%"}
 
@@ -159,7 +159,7 @@ Decide the interconnect design for important services.
 ## 12.2 Cloud Exchanges and Colocation Hubs {#sec-cloud-exchanges-hubs}
 
 Colocation facilities are where carriers, clouds and partners meet. This section covers hubs and
-cloud exchanges. Figure 12.2 shows carriers, clouds and partners meeting at one colocation hub.
+cloud exchanges. In Figure 12.2, note the cloud exchange, which sets up virtual connections in minutes.
 
 ![Figure 12.2 — A colocation hub: one place where carriers, clouds and partners meet](../../assets/diagrams/rendered/ch12-hub.png){#fig-12-2 width="100%"}
 
@@ -263,7 +263,7 @@ Decide how to connect to clouds and partners after the data centre closes.
 ## 12.3 Transit Hubs and Network Landing Zones {#sec-transit-network-landing-zones}
 
 Inside each cloud, a transit hub connects workload networks to each other and to the outside. This
-section describes it as part of the landing zone. Figure 12.3 shows traffic passing from the transit hub through inspection to workload networks.
+section describes it as part of the landing zone. In Figure 12.3, read the label: traffic between zones and to the internet goes through inspection.
 
 ![Figure 12.3 — A network landing zone: transit hub, inspection, shared services and workload networks](../../assets/diagrams/rendered/ch12-transit.png){#fig-12-3 width="100%"}
 
@@ -381,7 +381,7 @@ Decide where traffic between cloud workloads is inspected.
 ## 12.4 Multicloud Networking {#sec-multicloud-networking}
 
 When workloads run in more than one cloud, their networks must connect. This section covers the
-options. Figure 12.4 compares the options for connecting two clouds.
+options. In Figure 12.4, note the trade-off under each option: reuse through the hub, speed through direct interconnect, low cost through tunnels.
 
 ![Figure 12.4 — Options for connecting two clouds](../../assets/diagrams/rendered/ch12-multi.png){#fig-12-4 width="100%"}
 
@@ -484,7 +484,7 @@ Decide how to connect a second cloud with modest traffic.
 ## 12.5 Remote Access for People and Partners {#sec-remote-access}
 
 People and partners need access to applications from anywhere. This section covers the options.
-Figure 12.5 shows VPN access retired in favour of access by identity per application.
+In Figure 12.5, read the arrow: the network VPN is retired in favour of access per application and user group.
 
 ![Figure 12.5 — Remote access: from network VPN to application access by identity](../../assets/diagrams/rendered/ch12-access.png){#fig-12-5 width="100%"}
 
@@ -585,7 +585,7 @@ interconnect to the primary cloud. The second cloud, used for online analytics, 
 internet tunnels. The data centre would close in month 30.
 
 **Approach.** The network lead moved all hub roles to the existing colocation site and added a
-second colocation facility in another metro for resilience.
+second colocation facility in another metro for resilience. Table 12.4 shows each hub role before the exit and after month 24.
 
 | Role | Before | After (month 24) |
 | :--- | :--- | :--- |
@@ -600,7 +600,7 @@ second colocation facility in another metro for resilience.
 **Decisions.** Interconnects used link-layer encryption on the dedicated ports, following the policy
 that all WAN links are encrypted ({SEC:11}). Network-layer tunnels would have needed many tunnels
 per link at 10 Gbit/s. Partners were contacted in month 2 with a deadline of month
-20. Figure 12.6 follows the network hub from the data centre to two colocation hubs.
+20. In Figure 12.6, follow the dashed arrows: the payment processor's exchange link came late, so a temporary tunnel ran until month 27.
 
 ![Figure 12.6 — Moving the network hub: from the data centre to two colocation hubs. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch12-hub6.png){#fig-12-6 width="100%"}
 

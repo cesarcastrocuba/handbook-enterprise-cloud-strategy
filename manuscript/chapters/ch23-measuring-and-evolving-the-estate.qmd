@@ -31,7 +31,7 @@ shortens work under human control.
 ## 23.1 Indicators for Infrastructure {#sec-indicators-infrastructure}
 
 Indicators turn strategy into numbers that leaders can follow. This section describes a balanced
-set. Figure 23.1 shows the scorecard's six dimensions.
+set. In Figure 23.1, note that cost is measured per business unit, one of six equal dimensions.
 
 ![Figure 23.1 — A balanced infrastructure scorecard across six dimensions](../../assets/diagrams/rendered/ch23-scorecard.png){#fig-23-1 width="100%"}
 
@@ -124,7 +124,7 @@ Decide the shape of the infrastructure scorecard.
 ## 23.2 Unit Costs and Benchmarks {#sec-unit-costs-benchmarks}
 
 Unit costs make infrastructure economics comparable. This section covers how to build and use them.
-Figure 23.2 follows bills through tags and drivers to unit costs.
+In Figure 23.2, the highlighted unit costs, per online order, store and employee, are what placement and business cases use.
 
 ![Figure 23.2 — From bills to unit costs: allocation through tags and drivers](../../assets/diagrams/rendered/ch23-unit.png){#fig-23-2 width="100%"}
 
@@ -214,7 +214,7 @@ Decide what to compare infrastructure costs against.
 ## 23.3 AI in Infrastructure Operations {#sec-ai-infrastructure-operations}
 
 AI tools now assist infrastructure work. This section covers where they help and the controls they
-need. Figure 23.3 shows where AI assists operations and where people decide.
+need. In Figure 23.3, note that AI actions go through the same pipelines and approvals as any other change.
 
 ![Figure 23.3 — AI assistance in infrastructure operations under human control](../../assets/diagrams/rendered/ch23-aiops.png){#fig-23-3 width="100%"}
 
@@ -304,7 +304,7 @@ Decide how far AI may act on infrastructure.
 
 ## 23.4 Reviews and Roadmap Updates {#sec-reviews-roadmap-updates}
 
-Measures are useful only if they lead to decisions. This section covers the review cycle. Figure 23.4 shows the quarterly loop and the yearly review that feeds it each January.
+Measures are useful only if they lead to decisions. This section covers the review cycle. In Figure 23.4, read the dashed arrow: the yearly strategy review feeds the quarterly loop once a year.
 
 ![Figure 23.4 — The quarterly review loop, with the yearly strategy review each January](../../assets/diagrams/rendered/ch23-cycle.png){#fig-23-4 width="100%"}
 
@@ -389,7 +389,7 @@ Decide how often to review infrastructure strategy.
 ## 23.5 Signals to Watch {#sec-signals-to-watch}
 
 A few external signals can change an infrastructure strategy. This section lists the ones to track.
-Figure 23.5 shows the external signals that can change the strategy.
+In Figure 23.5, note that every external signal points at the strategy review, not at direct changes.
 
 ![Figure 23.5 — External signals that can change infrastructure strategy](../../assets/diagrams/rendered/ch23-signals.png){#fig-23-5 width="100%"}
 
@@ -481,7 +481,7 @@ infrastructure strategy had delivered what the year 0 business case promised. Th
 had been completed in month 30. The board wanted one page for its three-year report.
 
 **Approach.** The infrastructure strategy owner and finance built a scorecard of 12 indicators with
-year 0 baselines and year 3 values.
+year 0 baselines and year 3 values. Table 23.1 shows the 12 indicators of the scorecard, year 0 against year 3.
 
 | Dimension | Indicator | Year 0 | Year 3 |
 | :--- | :--- | :--- | :--- |
@@ -503,7 +503,7 @@ year 0 baselines and year 3 values.
 **Decisions.** The committee accepted the results and set year 4 targets. It approved the yearly
 review's proposals: keep the primary provider, deepen the European provider for the sovereign
 workloads, and keep the quarterly AI capacity review. Retirements, SaaS consolidation and the ERP's
-retirement had cut the portfolio by about 29 applications. Figure 23.6 shows the scorecard after three years and the misleading indicator that was fixed.
+retirement had cut the portfolio by about 29 applications. In Figure 23.6, follow the dashed arrows: total cost up 12 % alarmed the board until cost per order became the headline.
 
 ![Figure 23.6 — Scorecard after three years: most targets met; the indicator that was misleading and its fix. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch23-score3.png){#fig-23-6 width="100%"}
 
@@ -513,7 +513,8 @@ about 30 % in the same period. The report had led with total cost instead of cos
 made cost per order the headline, with total cost and volume beside it.
 
 **Outcome.** The board read the corrected scorecard as a success. Cost per order fell by about 14 %,
-and resilience and security improved measurably. Emissions per order fell by about 45 %. The
+short of the one-fifth target set in year 0; the committee carried the gap into the year 4
+targets. Resilience and security improved measurably. Emissions per order fell by about 45 %. The
 scorecard kept the new headline in every quarterly report.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Measuring and Evolving the Estate"}

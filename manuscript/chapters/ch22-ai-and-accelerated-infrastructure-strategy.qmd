@@ -32,7 +32,7 @@ infrastructure strategy secures the capacity and terms underneath.
 
 ## 22.1 Demand for Accelerated Compute {#sec-demand-accelerated-compute}
 
-AI demand comes in different shapes. This section describes them and how to forecast them. Figure 22.1 compares the kinds of AI demand by infrastructure profile.
+AI demand comes in different shapes. This section describes them and how to forecast them. In Figure 22.1, the highlighted inference demand is steady and follows the business, unlike bursty training.
 
 ![Figure 22.1 — Kinds of AI demand and their infrastructure profile](../../assets/diagrams/rendered/ch22-demand.png){#fig-22-1 width="100%"}
 
@@ -126,7 +126,7 @@ Decide how to forecast AI capacity.
 ## 22.2 Buying, Renting or Using Services {#sec-buy-rent-use}
 
 Accelerated capacity can be owned, rented or consumed as a service. This section compares the
-options. Figure 22.2 orders the capacity channels from most control and commitment to least.
+options. In Figure 22.2, read the arrows: each channel to the right gives less control and asks for less commitment.
 
 ![Figure 22.2 — Four channels for accelerated capacity, from most control and commitment to least, with edge accelerators beside them](../../assets/diagrams/rendered/ch22-brs.png){#fig-22-2 width="100%"}
 
@@ -227,7 +227,7 @@ Decide the channel for a steady, high-volume inference workload.
 ## 22.3 Specialized and Sovereign AI Clouds {#sec-specialized-sovereign-ai-clouds}
 
 New providers specialize in accelerated compute, and some offer sovereign AI capacity. This section
-covers them. Figure 22.3 shows the sources of accelerated capacity beyond the primary cloud.
+covers them. In Figure 22.3, note that every extra source is assessed as a provider: security, finances, exit and data movement.
 
 ![Figure 22.3 — Sources of accelerated capacity beyond the primary cloud](../../assets/diagrams/rendered/ch22-neo.png){#fig-22-3 width="100%"}
 
@@ -334,7 +334,7 @@ Decide where to obtain training capacity when the primary cloud is short.
 ## 22.4 Access to Models through the Clouds {#sec-access-models-clouds}
 
 Clouds offer catalogues of models from many developers. This section covers what infrastructure
-strategy decides about them. Figure 22.4 shows cloud model catalogues reached through the enterprise gateway.
+strategy decides about them. In Figure 22.4, note that the developer's own service is reached only with egress through inspection.
 
 ![Figure 22.4 — Model access: catalogues in the clouds behind the enterprise gateway](../../assets/diagrams/rendered/ch22-access.png){#fig-22-4 width="100%"}
 
@@ -347,7 +347,8 @@ provider's APIs and contracts.
 
 **What it includes.** Models from the provider and from third-party developers. Regional
 availability per model. Private networking to model endpoints (Chapter 12). Identity and logging
-from the cloud. Billing under the enterprise agreement and commitments (Chapter 4).
+from the cloud. Billing under the enterprise agreement and commitments (Chapter 4). Published retirement dates for
+model versions, with time to test and move to successors before each date.
 
 **Why it is needed.** Catalogues simplify contracts and controls. The newest models may arrive later
 than through their developers.
@@ -430,7 +431,7 @@ Decide how applications reach models.
 ## 22.5 Capacity, Power and Siting {#sec-capacity-power-siting}
 
 Accelerators change power and siting needs. This section covers capacity planning and facility
-constraints. Figure 22.5 shows power, cooling and data location deciding where accelerated compute runs.
+constraints. In Figure 22.5, note that power and cooling of tens to over 100 kW per rack limit where accelerated compute can go.
 
 ![Figure 22.5 — Siting accelerated compute by power, cooling and data location](../../assets/diagrams/rendered/ch22-power.png){#fig-22-5 width="100%"}
 
@@ -533,7 +534,7 @@ processing. The store
 kit (Chapter 8) had a small accelerator.
 
 **Approach.** The AI platform owner and the head of cloud platform planned capacity per workload and
-channel.
+channel. Table 22.2 shows the demand, channel and siting chosen for each AI workload.
 
 | Workload | Demand | Channel | Siting |
 | :--- | :--- | :--- | :--- |
@@ -549,7 +550,7 @@ when spot capacity was scarce. Retraining used 8 accelerators for about 6 hours 
 the hours in a week. That is far below the break-even utilization at which owning pays (Section
 22.2). The platform team put that break-even at about half of all hours in use, with a three-year
 purchase, colocation power and space, and the staff to run the cluster. Even the copilot's base load
-would not have reached it with owned accelerators. Figure 22.6 gives each workload its channel and follows the December quota problem.
+would not have reached it with owned accelerators. In Figure 22.6, follow the dashed arrows: the December regional quota left the copilot about two hours without suggestions, fixed by a higher quota and a route to the second EU region.
 
 ![Figure 22.6 — Capacity for three AI workloads: channel per workload, and the December quota problem. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch22-ai3.png){#fig-22-6 width="100%"}
 

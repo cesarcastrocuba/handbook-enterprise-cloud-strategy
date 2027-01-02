@@ -31,7 +31,7 @@ are timed with the network roadmap.
 ## 14.1 Carriers and Telecom Contracts {#sec-carriers-telecom-contracts}
 
 Carriers supply the links that connect sites and hubs. This section covers how to buy from them.
-Figure 14.1 compares the carrier sourcing models for many sites.
+In Figure 14.1, note the terms box: whatever the model, the contract must allow sites to be added, moved and cancelled.
 
 ![Figure 14.1 — Carrier sourcing models for many sites](../../assets/diagrams/rendered/ch14-carriers.png){#fig-14-1 width="100%"}
 
@@ -128,7 +128,7 @@ Decide how to source store links across nine countries.
 ## 14.2 Managed Network Services and Network as a Service {#sec-managed-network-naas}
 
 Many enterprises buy network operation as a service. This section covers the models and what to
-keep. Figure 14.2 shows who is responsible for what in each sourcing model.
+keep. In Figure 14.2, note the top box: whatever the model, the enterprise keeps architecture, standards and the source of truth.
 
 ![Figure 14.2 — Responsibility split in network sourcing models](../../assets/diagrams/rendered/ch14-naas.png){#fig-14-2 width="100%"}
 
@@ -237,7 +237,7 @@ Decide the sourcing model for store networks.
 ## 14.3 Wi-Fi in Stores, Warehouses and Offices {#sec-wifi-sites}
 
 Wireless is the main access network in most sites. This section covers its design and lifecycle.
-Figure 14.3 shows the Wi-Fi design derived from devices and coverage needs.
+In Figure 14.3, note that warehouses get an on-site survey, while other sites can use a predictive design.
 
 ![Figure 14.3 — Designing Wi-Fi from devices and coverage needs](../../assets/diagrams/rendered/ch14-wifi.png){#fig-14-3 width="100%"}
 
@@ -334,7 +334,7 @@ Decide when to refresh store Wi-Fi.
 ## 14.4 Private Cellular Networks {#sec-private-cellular}
 
 Private 4G and 5G networks offer an alternative to Wi-Fi for some sites. This section covers when
-they fit. Figure 14.4 shows the components of a private cellular network.
+they fit. In Figure 14.4, note that the core functions can run on site or hosted, and that spectrum can be a local licence, shared or the operator's.
 
 ![Figure 14.4 — Private cellular network components](../../assets/diagrams/rendered/ch14-p5g.png){#fig-14-4 width="100%"}
 
@@ -438,7 +438,7 @@ Decide the wireless technology for a large warehouse with robots.
 ## 14.5 Measuring Network Suppliers {#sec-measuring-network-suppliers}
 
 Network suppliers deliver most of the network's quality. This section covers how to measure them.
-Figure 14.5 orders the supplier measures from delivery to experience.
+In Figure 14.5, the highlighted experience row measures what staff feel: loss, latency, jitter and surveys.
 
 ![Figure 14.5 — Supplier measures from delivery to experience](../../assets/diagrams/rendered/ch14-msup.png){#fig-14-5 width="100%"}
 
@@ -534,7 +534,7 @@ They ended at the end of year 2 for 180 stores, and in year 1 for the 40 acquire
 opening hours meant installation windows were tight.
 
 **Approach.** Procurement and the network lead ran a tender with three lots: fixed access per
-country, cellular backup across all countries, and the managed SD-WAN service.
+country, cellular backup across all countries, and the managed SD-WAN service. Table 14.3 shows each lot's bidders, the choice and the reason for it.
 
 | Lot | Bidders | Choice | Reason |
 | :--- | :--- | :--- | :--- |
@@ -547,7 +547,7 @@ country, cellular backup across all countries, and the managed SD-WAN service.
 **Decisions.** Contracts set co-terminus dates for all sites and cancellation rights. These covered
 closed stores and repeated breaches of the repair time. Contracts also set a time to repair of
 eight hours for store links, and exit assistance. The retailer kept its source of
-truth, address plan and SD-WAN policy. Figure 14.6 follows the three lots and the lead-time problem in two countries.
+truth, address plan and SD-WAN policy. In Figure 14.6, follow the dashed arrows: fibre took over 90 days in two countries, so cellular served as primary until fibre arrived.
 
 ![Figure 14.6 — Choosing carriers: three lots, and the lead time problem found in two countries. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch14-carriers6.png){#fig-14-6 width="100%"}
 

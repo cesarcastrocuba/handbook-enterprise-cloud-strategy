@@ -32,7 +32,7 @@ swap.
 ## 7.1 Virtualization after the Market Changes {#sec-virtualization-market-changes}
 
 Server virtualization runs most on-premises workloads. This section describes what changed and the
-options enterprises now have. Figure 7.1 orders the responses to a price change, from staying to leaving.
+options enterprises now have. In Figure 7.1, note that measuring exposure comes first: hosts, cores and the cost to stay or leave.
 
 ![Figure 7.1 — Responses to a virtualization price change, from staying to leaving](../../assets/diagrams/rendered/ch07-virt.png){#fig-7-1 width="100%"}
 
@@ -147,7 +147,7 @@ Decide the response to a large virtualization renewal increase.
 ## 7.2 Private Cloud Platforms {#sec-private-cloud-platforms}
 
 A private cloud adds self-service, automation and metering to dedicated infrastructure. This section
-covers what makes it worth the effort. Figure 7.2 stacks the layers a private cloud adds above virtualization.
+covers what makes it worth the effort. In Figure 7.2, the highlighted self-service catalogue with quotas is what turns virtualization into a private cloud.
 
 ![Figure 7.2 — Layers of a private cloud above virtualization](../../assets/diagrams/rendered/ch07-private.png){#fig-7-2 width="100%"}
 
@@ -249,7 +249,7 @@ Decide how to offer infrastructure for workloads that stay on premises.
 ## 7.3 Hyperconverged and Converged Infrastructure {#sec-hyperconverged-converged}
 
 Hardware for on-premises platforms has changed too. This section describes converged and
-hyperconverged options. Figure 7.3 compares three-tier, converged and hyperconverged designs.
+hyperconverged options. In Figure 7.3, note how storage moves from separate arrays into each node, and then apart again in disaggregated designs.
 
 ![Figure 7.3 — Three-tier, converged and hyperconverged designs](../../assets/diagrams/rendered/ch07-hci.png){#fig-7-3 width="100%"}
 
@@ -344,7 +344,7 @@ Decide the hardware design for a small, long-lived on-premises estate.
 ## 7.4 Hybrid Stacks from Public Providers {#sec-hybrid-stacks-public-providers}
 
 Public providers sell their stacks for installation in customers' sites. This section covers what
-they offer and when they fit. Figure 7.4 shows provider hardware or software on site, managed from the provider's cloud.
+they offer and when they fit. In Figure 7.4, note that the control plane stays in the provider's region while the hardware sits in the enterprise's site.
 
 ![Figure 7.4 — A hybrid stack: provider hardware or software on site, managed from the provider's cloud](../../assets/diagrams/rendered/ch07-hybrid.png){#fig-7-4 width="100%"}
 
@@ -450,7 +450,7 @@ Decide whether to use a provider's hybrid stack in a data centre.
 ## 7.5 Operating One Estate across Places {#sec-one-estate-across-places}
 
 Workloads run in several places. This section covers how to keep operations consistent across them.
-Figure 7.5 shows the common layers that join several places into one estate.
+In Figure 7.5, note that each layer is the same for every place: one identity, one automation, one observability, one policy.
 
 ![Figure 7.5 — Common layers that make several places one estate](../../assets/diagrams/rendered/ch07-one.png){#fig-7-5 width="100%"}
 
@@ -547,7 +547,7 @@ times, to about 1.9 million euros a year. It required a three-year minimum term.
 980 virtual machines in the primary data centre, due to close in month 30 (Chapter 6), and 140 in
 colocation. After migrations, fewer than 60 workloads would remain on premises.
 
-**Options.** The team compared three options over three years.
+**Options.** The team compared three options over three years. Table 7.3 compares the three renewal options by licence cost, migration effort and risk.
 
 | Option | Three-year licence cost | Migration effort | Risk |
 | :--- | :--- | :--- | :--- |
@@ -561,7 +561,7 @@ colocation. After migrations, fewer than 60 workloads would remain on premises.
 centre hosts only, at about 1.2 million euros. The colocation estate moved to a hyperconverged
 cluster with another hypervisor in year 1. Data centre workloads left through the migration waves,
 which ran through year 2. The renewal was extended in short steps for the hosts still needed until
-the last data centre server left in month 29. Figure 7.6 follows the short renewal and the early move of the remaining estate.
+the last data centre server left in month 29. In Figure 7.6, follow the dashed arrows: the backup tool lacked support for the new hypervisor and had to be replaced first.
 
 ![Figure 7.6 — Leaving the virtualization contract: short renewal, early move of the remaining estate. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch07-leave.png){#fig-7-6 width="100%"}
 

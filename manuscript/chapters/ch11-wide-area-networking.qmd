@@ -31,7 +31,7 @@ needs. The design starts from site types and their tolerance to outages, not fro
 ## 11.1 From MPLS to Internet Transport {#sec-mpls-to-internet}
 
 The transport of the WAN has shifted from private carrier networks to the internet. This section
-explains why and what remains. Figure 11.1 orders the transport options from private circuits to cellular.
+explains why and what remains. In Figure 11.1, read the arrow: cost and capacity drive the move from private circuits to business internet.
 
 ![Figure 11.1 — Transport options for site links, from private circuits to cellular](../../assets/diagrams/rendered/ch11-transport.png){#fig-11-1 width="100%"}
 
@@ -128,7 +128,7 @@ Decide the standard transport for stores.
 ## 11.2 SD-WAN {#sec-sd-wan}
 
 Software-defined WAN manages many links and sites from a central controller. This section describes
-how it works and what to decide. Figure 11.2 shows the controller setting policy and the edge devices steering traffic.
+how it works and what to decide. In Figure 11.2, note that the store edge device steers each traffic class, payment, till, voice and guest, to its own best link.
 
 ![Figure 11.2 — SD-WAN: a central controller sets policy; edge devices steer traffic across links](../../assets/diagrams/rendered/ch11-sdwan.png){#fig-11-2 width="100%"}
 
@@ -236,7 +236,7 @@ Decide how to operate SD-WAN.
 ## 11.3 Local Internet Breakout {#sec-local-internet-breakout}
 
 Local breakout sends internet and SaaS traffic from each site directly to the internet. This section
-covers how to do it safely. Figure 11.3 compares the store's traffic paths before and after local breakout.
+covers how to do it safely. In Figure 11.3, compare the dashed path through the data centre with the direct path after local breakout.
 
 ![Figure 11.3 — Traffic paths from a store: before and after local breakout](../../assets/diagrams/rendered/ch11-breakout.png){#fig-11-3 width="100%"}
 
@@ -333,7 +333,7 @@ Decide where breakout traffic is inspected.
 ## 11.4 SASE and Security Service Edge as Architecture Choices {#sec-sase-sse-choices}
 
 SASE and security service edge combine network and security services delivered from the cloud. This
-section treats them as architecture choices, not products. Figure 11.4 shows SD-WAN joined with security functions delivered from the cloud.
+section treats them as architecture choices, not products. In Figure 11.4, note that SASE sets one policy by identity and device, enforced from points of presence in many regions.
 
 ![Figure 11.4 — SASE combines SD-WAN with security service edge functions delivered from the cloud](../../assets/diagrams/rendered/ch11-sase.png){#fig-11-4 width="100%"}
 
@@ -439,7 +439,7 @@ Decide whether to source SD-WAN and security service edge together.
 ## 11.5 Branch Resilience and Offline Operation {#sec-branch-resilience}
 
 Sites must keep working when their links fail. This section covers resilience for branches and
-stores. Figure 11.5 stacks the layers of branch resilience, from links to offline applications.
+stores. In Figure 11.5, the highlighted offline operation layer keeps tills and payment working when both links fail.
 
 ![Figure 11.5 — Layers of branch resilience, from links to offline applications](../../assets/diagrams/rendered/ch11-resil.png){#fig-11-5 width="100%"}
 
@@ -538,7 +538,7 @@ million euros. Store traffic went through the data centre, which would close in 
 to sell for 2 hours without the network.
 
 **Approach.** The network lead designed a standard store WAN with security and store operations.
-Payment paths were designed with the deputy CISO and the payment card compliance lead.
+Payment paths were designed with the deputy CISO and the payment card compliance lead. Table 11.3 shows the standard store WAN, from transport to monthly failover tests.
 
 | Element | Standard |
 | :--- | :--- |
@@ -551,7 +551,7 @@ Payment paths were designed with the deputy CISO and the payment card compliance
 : The retailer's standard store WAN
 
 **Rollout.** The 40 acquired stores moved first in year 1, then 60 stores early for wave 3 (Chapter
-10), then refurbished stores. The remaining stores moved in the last four months of year 2. Figure 11.6 follows the phased rollout and the failure found in the first stores.
+10), then refurbished stores. The remaining stores moved in the last four months of year 2. In Figure 11.6, follow the dashed arrows: cellular backup failed indoors, and a site survey with external antennas fixed it.
 
 ![Figure 11.6 — Replacing the store network: phased rollout and the failure found in the first stores. Dashed arrows: the failure path and its fix](../../assets/diagrams/rendered/ch11-wan.png){#fig-11-6 width="100%"}
 
